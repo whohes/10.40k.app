@@ -45,6 +45,6 @@ python3 -m http.server 8000
 ## Новая фракция
 
 1. Выгрузи её через `scrape.js` и положи в `tools/raw/<slug>.json` (slug — как в адресе на 40k.app).
-2. Добавь её в словарь `FACTIONS` в `tools/build.py` (английское и русское название).
+2. Добавь её в словарь `FACTIONS` в `tools/build.py`: английское и русское название и `color` — цвет фракции (полоса на карточке армии, вкладка фракции).
 3. Запусти `python3 tools/build.py`, переведи тексты из `tools/untranslated.json`.
 4. Добавь `data/<slug>.json` в список файлов в `sw.js` и подними `VERSION`.

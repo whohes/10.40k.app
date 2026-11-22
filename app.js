@@ -47,7 +47,7 @@ const UI = {
     dataSource: 'Датащиты, детачи и стратагемы — с 10.40k.app; основные стратагемы Core и часть расшифровок ключевых слов — по базовым правилам, сверяй с актуальной версией.',
     backupHint: 'Армии хранятся только в этом браузере. Время от времени сохраняй резервную копию.', exportAll: 'Резервная копия всех армий',
     tapKw: 'Нажми на подсвеченное ключевое слово, чтобы увидеть расшифровку.', other: 'Другое значение', models: 'моделей',
-    pickDet: 'Выбери детач', open: 'Открыть', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
+    pickDet: 'Выбери детач', open: 'Открыть', weapons: 'Оружие', abilities: 'Способности', composition: 'Состав', sections: 'Разделы', statsShort: 'Профиль', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
     issues: {
       over: (p, l) => `Перебор очков: ${p} из ${l}`, rule3: n => `«${n}»: больше 3 одинаковых датащитов`,
       rule6: n => `«${n}»: больше 6 одинаковых датащитов`, epic: n => `«${n}»: эпический герой может быть только один`,
@@ -76,7 +76,7 @@ const UI = {
     dataSource: 'Datasheets, detachments and stratagems from 10.40k.app; Core stratagems and some keyword definitions follow the core rules — check them against the current version.',
     backupHint: 'Armies are stored only in this browser. Make a backup from time to time.', exportAll: 'Backup of all armies',
     tapKw: 'Tap a highlighted keyword to see what it does.', other: 'Other', models: 'models',
-    pickDet: 'Pick a detachment', open: 'Open', lang: 'Rules language', untranslated: '',
+    pickDet: 'Pick a detachment', open: 'Open', weapons: 'Weapons', abilities: 'Abilities', composition: 'Composition', sections: 'Sections', statsShort: 'Profile', lang: 'Rules language', untranslated: '',
     issues: {
       over: (p, l) => `Over the limit: ${p} of ${l}`, rule3: n => `“${n}”: more than 3 of the same datasheet`,
       rule6: n => `“${n}”: more than 6 of the same datasheet`, epic: n => `“${n}”: Epic Heroes are limited to one`,
@@ -108,6 +108,8 @@ const DB = {};              // все фракции по id
 let FACTIONS = [];          // [{id, name, ru}]
 const TEXTS = {}, GLOSS = {};
 const factionName = id => { const f = FACTIONS.find(x => x.id === id); return f ? (lang === 'ru' ? f.ru : f.name) : id; };
+const facColor = id => (FACTIONS.find(x => x.id === id) || {}).color || '#5fd396';
+const facOf = d => (FACTIONS.find(f => DB[f.id] === d) || {}).id;
 function useFaction(id) { DATA = DB[id] || DB[FACTIONS[0].id]; return DATA; }
 /** находит фракцию, где есть юнит/детач с таким id */
 function findFaction(kind, id) { return FACTIONS.map(f => DB[f.id]).find(d => d[kind].some(x => x.id === id)); }
@@ -194,7 +196,7 @@ function kwRegex() {
 function linkKeywords(root, skipKey) {
   const re = kwRegex();
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-    acceptNode: n => (n.parentElement.closest('.kw, button, a') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+    acceptNode: n => (n.parentElement.closest('.kw, button, a, summary') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
   });
   const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
   for (const n of nodes) {
@@ -253,10 +255,10 @@ document.addEventListener('click', e => {
 function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 1600); }
 
 /* ---------------- каркас: шапка и навигация ---------------- */
-function setBar({ title, back, actions = '' }) {
+function setBar({ title, sub, back, actions = '' }) {
   $('#bar').innerHTML = `
     ${back ? `<button class="icon-btn bar__back" id="backBtn" aria-label="Назад">${I.back}</button>` : ''}
-    <div class="bar__title">${esc(title)}</div>
+    <div class="bar__title"><div class="bar__name">${esc(title)}</div>${sub ? `<div class="bar__sub">${esc(sub)}</div>` : ''}</div>
     <div class="lang" role="group" aria-label="${L().lang}">
       <button data-lang="ru" class="${lang === 'ru' ? 'on' : ''}">RU</button><button data-lang="en" class="${lang === 'en' ? 'on' : ''}">EN</button>
     </div>${actions}`;
@@ -269,6 +271,28 @@ function setNav(active) {
 }
 function go(hash) { location.hash = hash; }
 
+/* Быстрые переходы по разделам длинной страницы: липкая полоса чипов, текущий раздел подсвечивается при прокрутке. */
+const jumpBar = items => items.length < 2 ? '' :
+  `<nav class="jump" aria-label="${L().sections}">${items.map(([id, label, color]) =>
+    `<button class="jump__chip" data-to="${id}"${color ? ` style="--dot:${color}"` : ''}>${color ? '<i></i>' : ''}${esc(label)}</button>`).join('')}</nav>`;
+function bindJump(root) {
+  window.onscroll = null;
+  const bar = $('.jump', root); if (!bar) return;
+  const chips = $$('.jump__chip', bar);
+  chips.forEach(c => c.onclick = () => { const el = document.getElementById(c.dataset.to); if (el) el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+  let last = null;
+  const mark = () => {
+    const y = bar.getBoundingClientRect().bottom + 16;
+    let cur = chips[0];
+    chips.forEach(c => { const el = document.getElementById(c.dataset.to); if (el && el.getBoundingClientRect().top <= y) cur = c; });
+    if (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = chips[chips.length - 1];
+    if (cur === last) return; last = cur;
+    chips.forEach(c => c.classList.toggle('on', c === cur));
+    bar.scrollTo({ left: cur.offsetLeft - 12, behavior: 'smooth' });
+  };
+  window.onscroll = mark; mark();
+}
+
 /* ---------------- экраны ---------------- */
 function viewArmies() {
   setBar({ title: '10k.app', actions: `<button class="icon-btn" onclick="go('#/settings')" aria-label="${L().settings}">${I.gear}</button>` });
@@ -280,9 +304,10 @@ function viewArmies() {
     v.innerHTML = `<div class="unit-list">${armies.map(a => {
       useFaction(a.faction);
       const p = armyPts(a), d = detById(a.det), bad = validate(a).some(x => x[0] === 'error');
-      return `<a class="unit-card role-line" href="#/army/${a.id}">
-        <div class="grow"><div class="unit-card__name">${esc(a.name)}</div>
-        <div class="unit-card__sub"><span>${esc(factionName(a.faction))}</span><span>${d ? esc(d.name) : '—'}</span><span>${L().unitsCount(a.units.length)}</span>${bad ? `<span class="badge badge--danger">!</span>` : ''}</div></div>
+      return `<a class="unit-card army-card" href="#/army/${a.id}" style="--role:${facColor(a.faction)}">
+        <div class="grow"><div class="army-card__fac">${esc(factionName(a.faction))}</div><div class="unit-card__name">${esc(a.name)}</div>
+        <div class="unit-card__sub"><span>${d ? esc(d.name) : L().pickDet}</span><span>${L().unitsCount(a.units.length)}</span>${bad ? `<span class="badge badge--danger">${I.warn}</span>` : ''}</div>
+        <div class="pts-bar pts-bar--mini ${p > a.limit ? 'over' : ''}"><i style="width:${Math.min(100, a.limit ? (p / a.limit) * 100 : 0)}%"></i></div></div>
         <div class="unit-card__pts">${p}<small>/ ${a.limit}</small></div></a>`;
     }).join('')}</div>`;
   }
@@ -377,12 +402,13 @@ function groupByCat(list) {
 
 function viewArmy(a) {
   const tab = ui.armyTab[a.id] || 'roster';
-  setBar({ title: a.name, back: '#/', actions: `<button class="icon-btn" onclick="go('#/army/${a.id}/edit')" aria-label="${L().edit}">${I.dots}</button>` });
+  const d = detById(a.det);
+  setBar({ title: a.name, sub: factionName(a.faction) + (d ? ' · ' + d.name : ''), back: '#/', actions: `<button class="icon-btn" onclick="go('#/army/${a.id}/edit')" aria-label="${L().edit}">${I.dots}</button>` });
   setNav('armies');
-  const p = armyPts(a), d = detById(a.det), issues = validate(a);
+  const p = armyPts(a), issues = validate(a);
   const v = $('#view');
   v.innerHTML = `
-    <div class="card army-head">
+    <div class="card army-head" style="--fac:${facColor(a.faction)}">
       <h2 class="army-head__name">${esc(a.name)}</h2>
       <button class="army-head__det" id="detBtn"><span><span class="muted small">${L().detachment}</span><br><b>${d ? esc(d.name) : L().pickDet}</b></span>${I.right}</button>
       <div class="pts-line"><span><b>${p}</b> <span class="muted">/ ${a.limit} ${L().pts}</span></span><span class="muted small">${L().unitsCount(a.units.length)}</span></div>
@@ -402,7 +428,7 @@ function viewArmy(a) {
     if (!a.units.length) body.innerHTML = `<div class="empty">${I.ankh}<h3>${L().empty}</h3><p>${L().emptyHint}</p></div>`;
     else {
       body.innerHTML = groupByCat(a.units.map(e => ({ e, u: unitById(e.id) })).filter(x => x.u)).map(([cat, list]) => `
-        <div class="section-title">${esc(catName(cat))}</div>
+        <div class="section-title">${esc(catName(cat))}<span class="section-title__n">${list.reduce((s, x) => s + entryPts(x.e), 0)} ${L().pts}</span></div>
         <div class="unit-list">${list.map(({ e, u }) => {
           const c = u.costs[e.size || 0];
           return `<a class="unit-card ${ROLE[u.cat] || ''}" href="#/army/${a.id}/u/${e.uid}">
@@ -426,15 +452,17 @@ const dmgLabel = u => { const r = (u.damaged.name.match(/\d+-\d+/) || [''])[0]; 
 const sizeLabel = l => lang === 'ru' ? l.replace(/(\d+) models?/, (_, n) => `${n} ${plural(+n, 'модель', 'модели', 'моделей')}`) : l;
 
 function viewPicker(a) {
-  setBar({ title: L().add, back: '#/army/' + a.id }); setNav('armies');
+  const pickSub = () => `${a.name} · ${armyPts(a)} / ${a.limit} ${L().pts}`;
+  setBar({ title: L().add, sub: pickSub(), back: '#/army/' + a.id }); setNav('armies');
   const v = $('#view');
   v.innerHTML = `<div class="search">${I.search}<input id="q" type="search" placeholder="${L().search}" value="${esc(ui.pickSearch)}" autocomplete="off"></div><div id="list"></div>`;
   const draw = () => {
     const q = ui.pickSearch.trim().toLowerCase();
     const counts = {}; a.units.forEach(e => counts[e.id] = (counts[e.id] || 0) + 1);
     const list = DATA.units.filter(u => !q || u.name.toLowerCase().includes(q) || u.keywords.some(k => k.toLowerCase().includes(q))).map(u => ({ u }));
-    $('#list').innerHTML = groupByCat(list).map(([cat, l]) => `
-      <div class="section-title">${esc(catName(cat))}</div>
+    const groups = groupByCat(list);
+    $('#list').innerHTML = catJump(groups) + groups.map(([cat, l]) => `
+      <div class="section-title" id="${catId(cat)}">${esc(catName(cat))}</div>
       <div class="unit-list">${l.map(({ u }) => `
         <div class="unit-card picker-item ${ROLE[u.cat] || ''}">
           <a class="grow" href="#/unit/${u.id}"><div class="unit-card__name">${esc(u.name)}</div>
@@ -444,8 +472,10 @@ function viewPicker(a) {
     $$('[data-add]').forEach(b => b.onclick = () => {
       const u = unitById(b.dataset.add);
       a.units.push({ uid: uid(), id: u.id, size: 0, enh: null, warlord: false });
-      a.updated = Date.now(); saveArmies(); toast(`${L().added}: ${u.name}`); draw();
+      a.updated = Date.now(); saveArmies(); toast(`${L().added}: ${u.name}`);
+      const y = scrollY; draw(); scrollTo(0, y); $('.bar__sub').textContent = pickSub();
     });
+    bindJump($('#view'));
   };
   $('#q').oninput = e => { ui.pickSearch = e.target.value; draw(); };
   draw();
@@ -453,7 +483,7 @@ function viewPicker(a) {
 
 function viewArmyUnit(a, e) {
   const u = unitById(e.id); if (!u) return go('#/army/' + a.id);
-  setBar({ title: u.name, back: '#/army/' + a.id, actions: `<button class="icon-btn" id="toSettings" aria-label="${L().settingsUnit}">${I.gear}</button>` }); setNav('armies');
+  setBar({ title: u.name, sub: a.name, back: '#/army/' + a.id, actions: `<button class="icon-btn" id="toSettings" aria-label="${L().settingsUnit}">${I.gear}</button>` }); setNav('armies');
   const d = detById(a.det);
   const enhs = d ? d.enhancements : [];
   const canEnh = u.character && !u.epic;
@@ -478,13 +508,14 @@ function viewArmyUnit(a, e) {
   if ($('#wl')) $('#wl').onclick = () => { const on = !e.warlord; a.units.forEach(x => x.warlord = false); e.warlord = on; save(); };
   $('#dup').onclick = () => { const c = { ...e, uid: uid(), warlord: false, enh: null }; a.units.splice(a.units.indexOf(e) + 1, 0, c); a.updated = Date.now(); saveArmies(); toast(L().added); location.replace(`#/army/${a.id}/u/${c.uid}`); };
   $('#rm').onclick = () => { a.units = a.units.filter(x => x !== e); a.updated = Date.now(); saveArmies(); history.back(); };
-  renderDatasheet($('#ds'), u, { entry: e, army: a });
+  renderDatasheet($('#ds'), u, { entry: e, army: a, extraJump: [['unitSettings', L().settingsUnit]] });
+  bindJump($('#view'));
 }
 
 function factionSeg(onChange) {
   if (FACTIONS.length < 2) return '';
   setTimeout(() => $$('#facSeg button').forEach(b => b.onclick = () => { ui.faction = b.dataset.f; store.set('faction', ui.faction); onChange(); }));
-  return `<div class="seg" id="facSeg" style="margin-top:0">${FACTIONS.map(f => `<button data-f="${f.id}" class="${ui.faction === f.id ? 'on' : ''}">${esc(lang === 'ru' ? f.ru : f.name)}</button>`).join('')}</div>`;
+  return `<div class="seg seg--fac" id="facSeg">${FACTIONS.map(f => `<button data-f="${f.id}" style="--fac:${f.color}" class="${ui.faction === f.id ? 'on' : ''}">${esc(lang === 'ru' ? f.ru : f.name)}</button>`).join('')}</div>`;
 }
 function viewUnits() {
   setBar({ title: L().units }); setNav('units');
@@ -494,21 +525,27 @@ function viewUnits() {
     const q = ui.unitSearch.trim().toLowerCase();
     const list = DATA.units.filter(u => !q || u.name.toLowerCase().includes(q) || u.keywords.some(k => k.toLowerCase().includes(q))
       || u.ranged.concat(u.melee).some(w => w.name.toLowerCase().includes(q))).map(u => ({ u }));
-    $('#list').innerHTML = groupByCat(list).map(([cat, l]) => `
-      <div class="section-title">${esc(catName(cat))}</div>
+    const groups = groupByCat(list);
+    $('#list').innerHTML = catJump(groups) + groups.map(([cat, l]) => `
+      <div class="section-title" id="${catId(cat)}">${esc(catName(cat))}</div>
       <div class="unit-list">${l.map(({ u }) => `<a class="unit-card ${ROLE[u.cat] || ''}" href="#/unit/${u.id}">
         <div class="grow"><div class="unit-card__name">${esc(u.name)}</div>
         <div class="unit-card__sub"><span>${statLine(u)}</span></div></div>
         <div class="unit-card__pts">${u.costs[0] ? u.costs[0].pts : ''}</div></a>`).join('')}</div>`).join('') || `<div class="empty">—</div>`;
+    bindJump($('#view'));
   };
   $('#q').oninput = e => { ui.unitSearch = e.target.value; draw(); };
   draw();
 }
+const catId = c => 'cat-' + c.toLowerCase().replace(/[^a-z]+/g, '-');
+const ROLE_COLOR = { 'role-epic': '#ff9b73', 'role-char': '#f3c969', 'role-line': '#5fd396', 'role-inf': '#7fb8ff', 'role-mount': '#5fd3c8', 'role-veh': '#c99bff', 'role-air': '#a8c2d6', 'role-titan': '#ff7fb0', 'role-trans': '#b5d47a' };
+const catJump = groups => jumpBar(groups.map(([c]) => [catId(c), catName(c), ROLE_COLOR[ROLE[c]]]));
 const statLine = u => { const m = u.models[0]; if (!m) return ''; const s = m.stats; return `M ${s[0]} · T ${s[1]} · Sv ${s[2]}${u.invuln ? `/${u.invuln}` : ''} · W ${s[3]}`; };
 
 function viewUnit(u) {
-  setBar({ title: u.name, back: '#/units' }); setNav('units');
+  setBar({ title: u.name, sub: factionName(facOf(DATA)) + ' · ' + catName(u.cat), back: '#/units' }); setNav('units');
   renderDatasheet($('#view'), u, {});
+  bindJump($('#view'));
 }
 
 /* ---------------- датащит ---------------- */
@@ -529,13 +566,23 @@ function renderDatasheet(el, u, ctx) {
   const order = ['Unit Abilities', 'Wargear', 'Rules', 'Unit Composition', 'Wargear Options'];
   sections.sort((a, b) => order.indexOf(a.title) - order.indexOf(b.title));
   const enhObj = e && e.enh ? findEnh(e.enh) : null;
+  const ABIL = ['Unit Abilities', 'Wargear', 'Rules'];
+  const abilSecs = sections.filter(s => ABIL.includes(s.title)), compSecs = sections.filter(s => !ABIL.includes(s.title));
+  const hasAbil = u.core.length || u.faction.length || abilSecs.length || u.damaged || leads.length;
+  const jump = [['ds-top', L().statsShort]];
+  if (u.ranged.length || u.melee.length) jump.push(['ds-weapons', L().weapons]);
+  if (hasAbil) jump.push(['ds-abil', L().abilities]);
+  if (compSecs.length) jump.push(['ds-comp', L().composition]);
+  jump.push(['ds-kw', L().keywords], ...(ctx.extraJump || []));
+  const secHtml = s => `<div class="block"><div class="block__title">${esc(secName(s.title))}</div>${sec(s)}</div>`;
 
   el.insertAdjacentHTML('beforeend', `
-    <div class="ds-head ${ROLE[u.cat] || ''}">
+    <div class="ds-head ${ROLE[u.cat] || ''}" id="ds-top">
       <h1>${esc(u.name)}</h1>
       <div class="ds-head__pts">${pts}<div>${L().pts}</div></div>
     </div>
     <div class="ds-cat">${esc(catName(u.cat))}${!e && u.costs.length > 1 ? ' · ' + u.costs.map(c => `${sizeLabel(c.label)}: ${c.pts}`).join(', ') : ''}</div>
+    ${jumpBar(jump)}
     <div class="stats">${u.models.map(m => `
       ${u.models.length > 1 ? `<div><div class="stat-model__name">${esc(m.name)}</div>` : '<div>'}
       <div class="stat-row">${m.stats.map((s, i) => `<div class="stat"><span>${statHead[i]}</span><b>${esc(s)}</b></div>`).join('')}</div></div>`).join('')}
@@ -545,16 +592,20 @@ function renderDatasheet(el, u, ctx) {
       ${u.damaged ? `<button class="badge badge--warn" id="dmgBtn">${esc(dmgLabel(u))}</button>` : ''}
     </div>` : ''}
     ${enhObj ? `<div class="block"><div class="block__title">${L().enh}</div><div class="ability" style="border-color:var(--accent)"><div class="ability__name">${esc(e.enh)} · +${enhObj.pts}</div><div class="ability__body">${t(enhObj.t)}</div></div></div>` : ''}
+    <div id="ds-weapons" class="anchor"></div>
     ${u.ranged.length ? `<div class="block"><div class="block__title">${L().ranged}</div><div class="weapons">${u.ranged.map(w => wProf(w, false)).join('')}</div></div>` : ''}
     ${u.melee.length ? `<div class="block"><div class="block__title">${L().melee}</div><div class="weapons">${u.melee.map(w => wProf(w, true)).join('')}</div></div>` : ''}
+    <div id="ds-abil" class="anchor"></div>
     ${u.core.length || u.faction.length ? `<div class="block">
       ${u.core.length ? `<div class="block__title">${L().coreAb}</div><div class="chip-row">${u.core.map(k => kwChip(k)).join('')}</div>` : ''}
       ${u.faction.length ? `<div class="block__title" style="margin-top:14px">${L().factionAb}</div><div class="chip-row">${u.faction.map(k => kwChip(k)).join('')}</div>` : ''}
     </div>` : ''}
     ${leads.length ? `<div class="block"><div class="block__title">${L().leads}</div><div class="links">${leads.join('')}</div></div>` : ''}
-    ${sections.map(s => `<div class="block"><div class="block__title">${esc(secName(s.title))}</div>${sec(s)}</div>`).join('')}
+    ${abilSecs.map(secHtml).join('')}
     ${u.damaged ? `<div class="block"><div class="block__title">${L().damaged}</div><div class="ability"><div class="ability__name">${esc(dmgLabel(u))}</div><div class="ability__body">${t(u.damaged.t)}</div></div></div>` : ''}
-    <div class="block"><div class="block__title">${L().keywords}</div><div class="chip-row">${u.keywords.map(k => `<span class="kw-chip kw-chip--plain">${esc(k.toUpperCase())}</span>`).join('')}</div></div>
+    <div id="ds-comp" class="anchor"></div>
+    ${compSecs.map(secHtml).join('')}
+    <div class="block" id="ds-kw"><div class="block__title">${L().keywords}</div><div class="chip-row">${u.keywords.map(k => `<span class="kw-chip kw-chip--plain">${esc(k.toUpperCase())}</span>`).join('')}</div></div>
     <p class="note">${L().tapKw}</p>`);
   linkKeywords(el);
   const dmg = $('#dmgBtn', el); if (dmg) dmg.onclick = () => openSheet(dmgLabel(u), t(u.damaged.t));
@@ -610,21 +661,22 @@ function renderDetachment(el, d) {
 function viewRules() {
   setBar({ title: L().rules }); setNav('rules');
   const v = $('#view');
+  document.documentElement.style.setProperty('--fac', facColor(facOf(DATA)));
   const gl = Object.entries(DATA.glossary).sort((a, b) => a[1].name.localeCompare(b[1].name));
   v.innerHTML = `${factionSeg(() => render(true))}
     <div class="section-title">${L().armyRule}</div>
-    ${DATA.army.map(r => `<div class="ability"><div class="ability__name">${esc(r.name)}</div><div class="ability__body">${t(r.t)}</div></div>`).join('')}
+    ${DATA.army.map(r => `<details class="ability fold"><summary class="ability__name">${esc(r.name)}${I.chev}</summary><div class="ability__body">${t(r.t)}</div></details>`).join('')}
     <div class="section-title">${L().detachments}</div>
-    <div class="unit-list">${DATA.detachments.map(d => `<a class="unit-card role-line" href="#/det/${d.id}"><div class="grow"><div class="unit-card__name">${esc(d.name)}</div>
-      <div class="unit-card__sub"><span>${esc(d.rules[0]?.name || '')}</span></div></div>${I.right}</a>`).join('')}
-      <a class="unit-card role-air" href="#/core"><div class="grow"><div class="unit-card__name">${esc(L().core)}</div><div class="unit-card__sub"><span>${DATA.core.length}</span></div></div>${I.right}</a>
+    <div class="unit-list">${DATA.detachments.map(d => `<a class="unit-card" style="--role:var(--fac)" href="#/det/${d.id}"><div class="grow"><div class="unit-card__name">${esc(d.name)}</div>
+      <div class="unit-card__sub"><span>${esc(d.rules[0]?.name || '')}</span><span>${L().strats}: ${d.stratagems.length}</span></div></div>${I.right}</a>`).join('')}
+      <a class="unit-card role-air" href="#/core"><div class="grow"><div class="unit-card__name">${esc(L().core)}</div><div class="unit-card__sub"><span>${L().strats}: ${DATA.core.length}</span></div></div>${I.right}</a>
     </div>
     <div class="section-title">${L().glossary}</div>
     <div class="chip-row">${gl.map(([k, g]) => `<button class="kw-chip" data-kw="${k}">${esc(g.name)}</button>`).join('')}</div>`;
   linkKeywords(v);
 }
-function viewDet(d) { setBar({ title: d.name, back: '#/rules' }); setNav('rules'); renderDetachment($('#view'), d); }
-function viewCore() { setBar({ title: L().core, back: '#/rules' }); setNav('rules'); renderStrats($('#view'), DATA.core, false); }
+function viewDet(d) { setBar({ title: d.name, sub: factionName(facOf(DATA)) + ' · ' + L().det, back: '#/rules' }); setNav('rules'); renderDetachment($('#view'), d); }
+function viewCore() { setBar({ title: L().core, sub: L().rules, back: '#/rules' }); setNav('rules'); renderStrats($('#view'), DATA.core, false); }
 
 function viewSettings() {
   setBar({ title: L().settings, back: '#/' }); setNav('armies');
@@ -664,6 +716,7 @@ function render(keepScroll) {
   if (!DATA) return;
   const y = window.scrollY;
   closeSheet(true);
+  window.onscroll = null;
   const h = location.hash.replace(/^#\/?/, '');
   const p = h.split('/').filter(Boolean);
   $('#view').innerHTML = '';
@@ -691,7 +744,7 @@ function render(keepScroll) {
 window.addEventListener('hashchange', () => { if (!history.state || !history.state.inApp) history.replaceState({ inApp: true }, ''); render(); });
 window.addEventListener('popstate', () => { if ($('.sheet') && !(history.state && history.state.sheet)) closeSheet(true); });
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 async function boot() {
   document.documentElement.lang = lang;
   history.replaceState({ inApp: false }, '');

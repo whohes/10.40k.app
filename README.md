@@ -4,7 +4,7 @@
 
 Пока есть **Некроны** и **Тысяча Сынов**.
 
-**[→ Открыть приложение](https://whohes.github.io/10k.app/)**
+**[→ Открыть приложение](https://whohes.github.io/10.40k.app/)**
 
 <p>
   <img src="docs/army.png" width="220" alt="Ростер армии">

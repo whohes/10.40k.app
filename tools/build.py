@@ -15,8 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "data"
 FACTIONS = {
-    "necrons": {"name": "Necrons", "ru": "Некроны"},
-    "thousand-sons": {"name": "Thousand Sons", "ru": "Тысяча Сынов"},
+    "necrons": {"name": "Necrons", "ru": "Некроны", "color": "#5fd396"},
+    "thousand-sons": {"name": "Thousand Sons", "ru": "Тысяча Сынов", "color": "#5cb8f0"},
 }
 CAT_ORDER = ["Epic heroes", "Epic Heroes", "Leaders & Characters", "Characters", "Battleline", "Mounted",
              "Infantry, Swarms, Beasts", "Infantry", "Beasts", "Aircraft", "Titanic", "Dedicated Transports",
@@ -129,7 +129,7 @@ built = []
 for slug, meta in FACTIONS.items():
     if (ROOT / "raw" / f"{slug}.json").exists():
         missing.update(build(slug, meta))
-        built.append({"id": slug, "name": meta["name"], "ru": meta["ru"], "file": f"data/{slug}.json"})
+        built.append({"id": slug, "name": meta["name"], "ru": meta["ru"], "color": meta.get("color", "#5fd396"), "file": f"data/{slug}.json"})
 (OUT / "index.json").write_text(json.dumps({"factions": built}, ensure_ascii=False))
 (ROOT / "untranslated.json").write_text(json.dumps(missing, ensure_ascii=False, indent=0))
 print("untranslated total:", len(missing))

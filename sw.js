@@ -1,5 +1,5 @@
 /* Офлайн-кэш. Сначала сеть (чтобы обновления приходили сразу), без сети — из кэша. */
-const VERSION = '10k-v4';
+const VERSION = '10k-v5';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'data/index.json', 'data/necrons.json', 'data/thousand-sons.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
