@@ -1,0 +1,70 @@
+df953431|<ul> <li>Voidreaver Felarch может быть вооружён: ◦ 1 mistshield</li> </ul>
+3206ca8e|<ul> <li>Shuriken pistol у Voidreaver Felarch можно заменить на одно из следующего: ◦ 1 neuro disruptor ◦ 1 shuriken rifle</li> </ul>
+0832dd4c|<ul> <li>Если в отряде 10 моделей, shuriken rifle одного Corsair Voidreaver можно заменить на одно из следующего: ◦ 1 shuriken cannon ◦ 1 wraithcannon</li> </ul>
+ee7ba6b5|<ul> <li>Любое количество Corsair Voidreavers в этом отряде может заменить shuriken pistol и power sword на 1 shuriken rifle.</li> </ul>
+4c182a71|<ul> <li>На каждые 5 моделей в отряде power sword или shuriken rifle одного Corsair Voidreaver можно заменить на одно из следующего: ◦ 1 blaster ◦ 1 shredder</li> </ul>
+72585893|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1. Если цель атаки находится в радиусе маркера цели, вместо этого ты можешь перебросить бросок на попадание.</p>
+87708a64|<ul> <li><strong>10 Guardian Defenders</strong></li> <li><strong>1 Heavy Weapon Platform</strong></li> </ul> <p><strong>Каждый Guardian Defender вооружён:</strong> shuriken catapult; close combat weapon.</p> <p><strong>Heavy Weapon Platform вооружена:</strong> shuriken cannon; close combat weapon.</p>
+3f17d8a4|<p>Guardian Defenders: 28,5 мм; Heavy Weapon Platform: 40 мм</p>
+29bbe836|<ul> <li>Heavy Weapon Platform может заменить shuriken cannon на одно из следующего: ◦ 1 missile launcher ◦ 1 bright lance ◦ 1 scatter laser ◦ 1 starcannon</li> </ul>
+fb842477|<p>Когда уничтожена последняя модель Guardian Defender в этом отряде, все оставшиеся модели Heavy Weapon Platform этого отряда тоже уничтожаются.</p>
+c53dae7c|<p>Этот отряд может выполнить Agile Manoeuvre Fade Back, не тратя жетон Battle Focus. Он может сделать это, даже если другие отряды уже выполнили этот манёвр в этой фазе, и это не мешает другим отрядам выполнить тот же манёвр в той же фазе.</p>
+7caf888a|<ul> <li><strong>10 Storm Guardians</strong></li> <li><strong>1 Serpent’s Scale Platform</strong></li> </ul> <p><strong>Каждый Storm Guardian вооружён:</strong> shuriken pistol; close combat weapon.</p> <p><strong>Serpent’s Scale Platform вооружена:</strong> close combat weapon; Serpent shield.</p>
+58379225|<p>Storm Guardians: 28,5 мм; Serpent Scale Platform: 40 мм</p>
+2e7839c7|<ul> <li>До 2 Storm Guardians могут заменить shuriken pistol на 1 fusion gun.</li> </ul>
+e40f3e41|<ul> <li>До 2 Storm Guardians могут заменить Guardian combat weapon на 1 power sword.</li> </ul>
+f01d6001|<ul> <li>До 2 Storm Guardians могут заменить shuriken pistol на 1 flamer.</li> </ul>
+ac555e52|<p>В конце твоей командной фазы, если этот отряд находится в радиусе маркера цели, который ты контролируешь, этот маркер остаётся под твоим контролем, пока уровень контроля противника над ним не станет выше твоего в конце какой-либо фазы.</p>
+6e86cd45|<p>Когда уничтожена последняя модель Storm Guardian в этом отряде, все оставшиеся модели Serpent’s Scale Platform этого отряда тоже уничтожаются.</p>
+bbac666c|<p>Модели отряда носителя имеют инвульнерабельный спасбросок 5+.</p>
+ff26c4d0|<ul> <li><strong>1 Sybarite</strong></li> <li><strong>9 Kabalite Warriors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> splinter rifle; close combat weapon.</p>
+c23f8bba|<ul> <li>Sybarite может быть вооружён 1 phantasm grenade launcher.</li> </ul>
+4c8c29e0|<ul> <li>Splinter rifle у Sybarite можно заменить на одно из следующего: ◦ 1 blast pistol ◦ 1 splinter pistol</li> </ul>
+a43c5318|<ul> <li>Splinter rifle одного Kabalite Warrior можно заменить на 1 shredder.</li> </ul>
+543efeb1|<ul> <li>Splinter rifle одного Kabalite Warrior можно заменить на 1 dark lance.</li> </ul>
+41b58d78|<ul> <li>Splinter rifle одного Kabalite Warrior можно заменить на 1 blaster.</li> </ul>
+ca7b2d2e|<ul> <li>Splinter rifle одного Kabalite Warrior можно заменить на 1 splinter cannon.</li> </ul>
+cc9628f2|<ul> <li>Close combat weapon у Sybarite можно заменить на 1 Sybarite weapon.</li> </ul>
+fc4706c3|<p>В конце твоей командной фазы, если ты контролируешь маркер цели, в радиусе которого находится этот отряд (или <strong>TRANSPORT</strong>, в котором он едет), этот маркер остаётся под твоим контролем, пока уровень контроля противника над ним не станет выше твоего в конце какой-либо фазы.</p>
+2a30169e|<p>Отряд носителя получает ключевое слово <strong>GRENADES</strong>.</p>
+baf09605|<ul> <li><strong>1 Hekatrix</strong></li> <li><strong>9 Wyches</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> splinter pistol; Hekatarii blade.</p>
+7505875b|<ul> <li>Splinter pistol у Hekatrix можно заменить на 1 blast pistol.</li> </ul>
+bfa1c53e|<p>Каждый раз, когда вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) в зоне ближнего боя одного или нескольких отрядов твоей армии с этой способностью выбран для отступления (Fall Back), его модели должны проходить проверки отчаянного бегства (Desperate Escape), как если бы отряд был в боевом шоке. Если этот вражеский отряд и так в боевом шоке по другим причинам, вычитай 1 из каждой такой проверки.</p>
+990d41d9|<ul> <li><strong>1 Shining Spear Exarch</strong></li> <li><strong>2-5 Shining Spears</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> laser lance; twin shuriken catapult.</p>
+5849323b|<ul> <li>Shining Spear Exarch может быть вооружён 1 shimmershield.</li> </ul>
+7cd6f207|<ul> <li>Laser lance у Shining Spear Exarch можно заменить на одно из следующего: ◦ 1 paragon sabre ◦ 1 star lance</li> </ul>
+5c9d13b4|<ul> <li>Twin shuriken catapult у Shining Spear Exarch можно заменить на 1 shuriken cannon.</li> </ul>
+83ce5f9c|<p>Каждый раз, когда этот отряд делает обычное движение, рывок, отступление или чардж, не учитывай расстояние по вертикали при подсчёте расстояния, пройденного моделями отряда.</p>
+9f47f73e|<ul> <li><strong>3-6 Shroud Runners</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> long rifle; scatter laser; shuriken pistol; close combat weapon.</p>
+8f5d8139|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько атак из long rifle. До конца фазы этот отряд не может получать преимущество укрытия.</p>
+f1df361a|<ul> <li><strong>2-4 Skyweavers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> shuriken cannon; star bolas; close combat weapon.</p>
+2ae41ed5|<ul> <li>Любое количество моделей может заменить star bolas на 1 zephyrglaive.</li> </ul>
+f874219f|<ul> <li>Любое количество моделей может заменить shuriken cannon на 1 Skyweaver haywire cannon.</li> </ul>
+fe079a07|<p>Каждый раз, когда этот отряд атакуют, вычитай 1 из броска на попадание.</p>
+89d5d830|<ul> <li><strong>1-2 Warlock Skyrunners</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Destructor; shuriken pistol; twin shuriken catapult; witchblade.</p>
+8ae243cd|<ul> <li>Любое количество моделей может заменить witchblade на 1 singing spear.</li> </ul>
+261ffc55|<p>В начале шага объявления боевых построений (Declare Battle Formations), если этот отряд не является присоединённым, он может присоединиться к одному отряду <strong>WINDRIDERS</strong> твоей армии (к отряду нельзя присоединить больше одного отряда <strong>WARLOCK SKYRUNNERS</strong>). Тогда до конца битвы каждая модель этого отряда считается частью того отряда телохранителей, и его начальная численность соответственно увеличивается.</p>
+b2c7a667|<p>Каждый раз, когда этот отряд выбран для стрельбы, для каждой модели <strong>WARLOCK</strong> в нём до конца фазы прибавь 1 к характеристикам Атак и Силы её оружия Destructor за каждую другую дружественную модель <strong>AELDARI PSYKER</strong> в пределах 6" от неё (максимум +2).</p>
+95acbc65|<p>Оружие моделей этого отряда имеет способность [<strong>IGNORES COVER</strong>].</p>
+2e41f7d2|<ul> <li><strong>3-6 Windriders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> twin shuriken catapult; close combat weapon.</p>
+a650d572|<ul> <li>Любое количество моделей может заменить twin shuriken catapult на одно из следующего: ◦ 1 scatter laser ◦ 1 shuriken cannon</li> </ul>
+c51acf24|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1. Если цель атаки — ближайшая доступная цель, вместо этого ты можешь перебросить бросок на попадание.</p>
+dda5a66a|<ul> <li><strong>1 Arena Champion</strong></li> <li><strong>2-5 Reavers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> splinter pistol; splinter rifle; bladevanes.</p>
+cfbe8a95|<ul> <li>На каждые 3 модели в отряде одна модель может быть вооружена одним из следующего: ◦ 1 grav-talon ◦ 1 cluster caltrops</li> </ul>
+469c4745|<ul> <li>Arena Champion может быть вооружён 1 agoniser.</li> </ul>
+37980cf3|<ul> <li>На каждые 3 модели в отряде splinter rifle одной модели можно заменить на одно из следующего: ◦ 1 blaster ◦ 1 heat lance</li> </ul>
+2a6eccc7|<p>Каждый раз, когда этот отряд заканчивает обычное движение, ты можешь выбрать один вражеский отряд (кроме отрядов <strong>MONSTER</strong> и <strong>VEHICLE</strong>), через который он прошёл во время этого движения. Тогда брось по одному D6 за каждую модель этого отряда: за каждый результат 4+ этот вражеский отряд получает 1 смертельную рану.</p>
+5dcc502e|<p>Оружие ближнего боя носителя имеет способность <strong>[LANCE]</strong>.</p>
+975c4fc7|<p>Каждый раз, когда ты бросаешь кубики на нанесение ран способностью Eviscerating Fly-by этого отряда, ты можешь перебросить по одному D6 за каждую модель отряда, вооружённую cluster caltrops.</p>
+49f8c6ac|<ul> <li><strong>1 Skyreaver Felarch</strong></li> <li><strong>4-9 Skyreavers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> shuriken pistol; Corsair blade.</p>
+94a0887b|<ul> <li>Skyreaver Felarch может заменить shuriken pistol на одно из следующего: ◦ 1 blast pistol ◦ 1 neuro disruptor</li> </ul>
+9220e18c|<ul> <li>На каждые 5 моделей в отряде до 2 моделей Skyreaver могут заменить shuriken pistol и Corsair blade на одно из следующего*:</li> </ul> <p>◦ 1 blaster и 1 close combat weapon ◦ 1 flamer и 1 close combat weapon ◦ 1 fusion gun и 1 close combat weapon ◦ 1 shredder и 1 close combat weapon</p> <ul> <li>Один и тот же вариант нельзя выбрать больше одного раза на отряд, если в нём не 10 моделей; в этом случае одно и то же оружие нельзя выбрать больше двух раз на отряд.</li> </ul>
+1ad9f74c|<p>В конце фазы боя, если этот отряд мог сражаться в этой фазе и не находится в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до D3+3". Иначе, если этот отряд мог сражаться в этой фазе, он может сделать отступление (Fall Back) до D3+3".</p>
+8cf8de90|<p>В этом отряде может быть не больше 10 моделей.</p> <ul> <li><strong>1 Voidscarred Felarch</strong></li> <li><strong>4-9 Corsair Voidscarred</strong></li> <li><strong>0-1 Shade Runner</strong></li> <li><strong>0-1 Soul Weaver</strong></li> <li><strong>0-1 Way Seeker</strong></li> </ul> <p><strong>Каждый Corsair Voidscarred и Voidscarred Felarch вооружён:</strong> shuriken pistol; power sword; close combat weapon. <strong>Shade Runner вооружён:</strong> shuriken pistol; close combat weapon; paired Hekatarii blades. <strong>Soul Weaver вооружён:</strong> shuriken pistol; power sword; close combat weapon; channeller stones. <strong>Way Seeker вооружён:</strong> shuriken pistol; Executioner; close combat weapon; witch staff.</p>
+fb9f686b|<ul> <li>Если в отряде 10 моделей, shuriken rifle одного Corsair Voidscarred можно заменить на одно из следующего: ◦ 1 shuriken cannon ◦ 1 wraithcannon</li> </ul>
+e87d3c7b|<ul> <li>Voidscarred Felarch может быть вооружён 1 mistshield.</li> </ul>
+3130e279|<ul> <li>Одна модель Corsair Voidscarred, вооружённая shuriken pistol и power sword, может получить 1 Faolchú.</li> </ul>
+a5c16684|<ul> <li>Если в отряде 10 моделей, power sword одного Corsair Voidscarred можно заменить на 1 fusion pistol.</li> </ul>
+30e2357b|<ul> <li>На каждые 5 моделей в отряде shuriken rifle одного Corsair Voidscarred можно заменить на одно из следующего: ◦ 1 blaster ◦ 1 shredder</li> </ul>
+d6a0780f|<ul> <li>Shuriken pistol у Voidscarred Felarch можно заменить на одно из следующего: ◦ 1 neuro disruptor ◦ 1 shuriken rifle</li> </ul>
+09e2765e|<ul> <li>Если в отряде 10 моделей, shuriken rifle одного Corsair Voidscarred можно заменить на 1 long rifle.</li> </ul>

@@ -14,26 +14,28 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "data"
+# group: imperium | space-marines | chaos | xenos — как фракции разложены на 10.40k.app
 FACTIONS = {
-    "necrons": {"name": "Necrons", "ru": "Некроны", "color": "#5fd396"},
-    "thousand-sons": {"name": "Thousand Sons", "ru": "Тысяча Сынов", "color": "#5cb8f0"},
+    "necrons": {"name": "Necrons", "ru": "Некроны", "color": "#5fd396", "group": "xenos"},
+    "thousand-sons": {"name": "Thousand Sons", "ru": "Тысяча Сынов", "color": "#5cb8f0", "group": "chaos"},
+    "aeldari": {"name": "Aeldari", "ru": "Эльдары", "color": "#e8c15a", "group": "xenos"},
 }
 CAT_ORDER = ["Epic heroes", "Epic Heroes", "Leaders & Characters", "Characters", "Battleline", "Mounted",
              "Infantry, Swarms, Beasts", "Infantry", "Beasts", "Aircraft", "Titanic", "Dedicated Transports",
              "Vehicles, Monsters", "Vehicles", "Monsters", "Fortifications", "Allied Units", "Other"]
 
-extra = json.loads((ROOT / "core_extra.json").read_text())
-kw_site = json.loads((ROOT / "kw_site.json").read_text())
+extra = json.loads((ROOT / "core_extra.json").read_text(encoding="utf-8"))
+kw_site = json.loads((ROOT / "kw_site.json").read_text(encoding="utf-8"))
 ru = {}
 for f in sorted((ROOT / "ru").glob("*.txt")):
-    for line in f.read_text().splitlines():
+    for line in f.read_text(encoding="utf-8").splitlines():
         if "|" in line:
             k, v = line.split("|", 1)
             ru[k.strip()] = v.strip()
 
 
 def build(slug, meta):
-    raw = json.loads((ROOT / "raw" / f"{slug}.json").read_text())
+    raw = json.loads((ROOT / "raw" / f"{slug}.json").read_text(encoding="utf-8"))
     texts = {}
 
     def T(html):
@@ -118,7 +120,7 @@ def build(slug, meta):
     data = {"id": slug, "faction": meta["name"], "ru": meta["ru"], "source": "10.40k.app", "army": army,
             "glossary": glossary, "units": units, "detachments": detachments, "core": core, "texts": texts}
     path = OUT / f"{slug}.json"
-    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{slug}: units={len(units)} detachments={len(detachments)} texts={len(texts)} untranslated={len(missing)} ({path.stat().st_size // 1024} KB)")
     return missing
 
@@ -129,7 +131,8 @@ built = []
 for slug, meta in FACTIONS.items():
     if (ROOT / "raw" / f"{slug}.json").exists():
         missing.update(build(slug, meta))
-        built.append({"id": slug, "name": meta["name"], "ru": meta["ru"], "color": meta.get("color", "#5fd396"), "file": f"data/{slug}.json"})
-(OUT / "index.json").write_text(json.dumps({"factions": built}, ensure_ascii=False))
-(ROOT / "untranslated.json").write_text(json.dumps(missing, ensure_ascii=False, indent=0))
+        built.append({"id": slug, "name": meta["name"], "ru": meta["ru"], "color": meta.get("color", "#5fd396"),
+                      "group": meta.get("group", "xenos"), "file": f"data/{slug}.json"})
+(OUT / "index.json").write_text(json.dumps({"factions": built}, ensure_ascii=False), encoding="utf-8")
+(ROOT / "untranslated.json").write_text(json.dumps(missing, ensure_ascii=False, indent=0), encoding="utf-8")
 print("untranslated total:", len(missing))

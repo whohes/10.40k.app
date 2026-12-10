@@ -1,0 +1,63 @@
+9e41f450|<ul> <li><strong>1 Crimson Hunter</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 starcannons; pulse laser; wraithbone hull.</p>
+6bed250c|<ul> <li>2 starcannons этой модели можно заменить на 2 bright lances.</li> </ul>
+0c4a2f62|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, который может <strong>FLY</strong>, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+a7f8ac5f|<ul> <li><strong>1 Hemlock Wraithfighter</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 heavy D-scythes; wraithbone hull.</p>
+fe1f3bcc|<p>Пока вражеский отряд находится в пределах 9" от этой модели, вычитай 1 из проверок боевого шока и Лидерства этого отряда.</p>
+16d9c4d0|<p>Пока у этой модели осталось 1–16 ран, вычти 10 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+9fa4c7e6|<ul> <li><strong>1 Phantom Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> D-bombard; Phantom pulsar; Phantom starcannon; voidstorm missile launcher; Phantom feet.</p>
+ae9bc8e3|<p>Phantom pulsar этой модели можно заменить на одно из следующего: ◦ 1 D-bombard ◦ 2 Phantom starcannons и 1 wraith glaive ◦ 1 Phantom starcannon, 1 pulse laser и 1 wraith glaive ◦ 2 pulse lasers и 1 wraith glaive</p>
+5b009518|<p>D-bombard этой модели можно заменить на одно из следующего: ◦ 2 Phantom starcannons и 1 wraith glaive ◦ 1 Phantom starcannon, 1 pulse laser и 1 wraith glaive ◦ 2 pulse lasers и 1 wraith glaive ◦ 1 Phantom pulsar</p>
+320a9b58|<p>Phantom starcannon этой модели можно заменить на 1 pulse laser.</p>
+3928910e|<p>Эта модель может стрелять и объявлять чардж в ходу, в котором она отступила.</p>
+1bb33e8e|<p>Каждый раз, когда ты выбираешь эту модель целью стратагемы, тратишь втрое больше CP, чем указано в стратагеме.</p>
+6c8a076d|<p>Пока у этой модели осталось 1–10 ран, вычти 8 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+ac6e1e37|<ul> <li><strong>1 Revenant Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> cloudburst missile launcher; Revenant pulsar; sonic lance; Revenant feet.</p>
+ac447842|<p>Revenant pulsar этой модели можно заменить на 1 sonic lance.</p>
+fdbb61f2|<p>Sonic lance этой модели можно заменить на 1 Revenant pulsar</p>
+5825dfc1|<p>Каждый раз, когда ты выбираешь эту модель целью стратагемы, тратишь вдвое больше CP, чем указано в стратагеме.</p>
+08c1a6d6|<p>Каждый раз, когда эта модель делает рывок, бросок на рывок за неё не делается. Вместо этого до конца фазы прибавь 8" к её характеристике Движения.</p>
+536539f3|<p>Пока у этой модели осталось 1–6 ран, вычти 5 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+2729c085|<ul> <li><strong>1 Wraithknight</strong></li> </ul> <p><strong>Модель вооружена:</strong> suncannon; titanic feet; scattershield.</p>
+3dcd41b8|<ul> <li>Эта модель может быть вооружена не более чем двумя из следующего: ◦ 1 scatter laser ◦ 1 shuriken cannon ◦ 1 starcannon</li> </ul>
+a6758c0d|<ul> <li>Scattershield этой модели можно заменить на 1 heavy wraithcannon.</li> </ul>
+eac25ccc|<ul> <li>Suncannon этой модели можно заменить на 1 heavy wraithcannon.</li> </ul>
+3fab0a99|<p>Каждый раз, когда эта модель делает обычное движение, рывок или отступление, она может проходить сквозь модели (кроме моделей <strong>TITANIC</strong>) и сквозь части элементов местности высотой 4" или меньше. При этом:</p> <ul> <li>Она может проходить через зону ближнего боя вражеских моделей, но не может заканчивать в ней движение.</li> <li>Она может проходить и сквозь части элементов местности выше 4", но тогда после движения брось один D6: на 1 эта модель оказывается в боевом шоке.</li> </ul>
+42b4d7cf|<p>Каждый раз, когда heavy wraithcannon или suncannon этой модели атакует отряд в пределах половины дальности, ты можешь перебросить кубики, определяющие число атак.</p>
+297a4626|<p>Носитель имеет инвульнерабельный спасбросок 4+, и каждый раз, когда атака распределена на носителя, вычитай 1 из характеристики Урона этой атаки.</p>
+cb04620a|<ul> <li><strong>1 Wraithknight</strong></li> </ul> <p><strong>Модель вооружена:</strong> titanic ghostglaive; scattershield.</p>
+75baccee|<p>Каждый раз, когда эта модель делает обычное движение, рывок или отступление, она может проходить сквозь модели и элементы местности. При этом она может проходить через зону ближнего боя вражеских моделей, но не может заканчивать в ней движение.</p>
+a3194c22|<ul> <li><strong>1 Starweaver</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 shuriken cannons; close combat weapon.</p>
+f34a901f|<p>Вместимость этой модели — 6 моделей <strong>HARLEQUINS INFANTRY</strong>.</p>
+5f1b1dc2|<p>В конце фазы боя, если в этом <strong>TRANSPORT</strong> сейчас нет моделей, ты можешь выбрать один дружественный отряд <strong>HARLEQUINS INFANTRY</strong> из 6 моделей или меньше, полностью находящийся в пределах 6" от этого <strong>TRANSPORT</strong>. Если этот отряд не в зоне ближнего боя вражеских отрядов, он может сесть в этот <strong>TRANSPORT</strong>.</p>
+9b4f3aab|<ul> <li><strong>1 Wave Serpent</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin shuriken cannon; twin shuriken catapult; wraithbone hull.</p>
+4ad2087f|<ul> <li>Twin shuriken cannon этой модели можно заменить на одно из следующего: ◦ 1 twin missile launcher ◦ 1 twin bright lance ◦ 1 twin scatter laser ◦ 1 twin starcannon</li> </ul>
+066fba49|<ul> <li>Twin shuriken catapult этой модели можно заменить на 1 shuriken cannon.</li> </ul>
+c70b7c1a|<p>Вместимость этой модели — 12 моделей <strong>AELDARI INFANTRY</strong>. Каждая модель <strong>WRAITH CONSTRUCT</strong> занимает место 2 моделей. Нельзя перевозить модели <strong>JUMP PACK</strong> и модели <strong>YNNARI</strong> (кроме моделей <strong>ASURYANI</strong>, <strong>YVRAINE</strong> и <strong>THE VISARCH</strong>).</p>
+b2254789|<p>Каждый раз, когда эту модель атакуют стрелковой атакой, если характеристика Силы атаки больше характеристики Стойкости этой модели, вычитай 1 из броска на ранение.</p>
+9b9ae1e3|<ul> <li><strong>1 Raider</strong></li> </ul> <p><strong>Модель вооружена:</strong> dark lance; bladevanes.</p>
+498b1845|<ul> <li>Dark lance этой модели можно заменить на 1 disintegrator cannon.</li> </ul>
+a34d8dbc|<p>Вместимость этой модели — 11 моделей из следующих отрядов: <strong>THE VISARCH</strong>, <strong>YNNARI ARCHON</strong>, <strong>YNNARI INCUBI</strong>, <strong>YNNARI KABALITE WARRIORS</strong>, <strong>YNNARI SUCCUBUS</strong>, <strong>YNNARI WYCHES</strong>, <strong>YVRAINE</strong></p>
+08ad6283|<p>Каждый раз, когда эта модель делает рывок, бросок на рывок за неё не делается. Вместо этого до конца фазы прибавь 6" к её характеристике Движения.</p>
+3a733a3d|<ul> <li><strong>1 Venom</strong></li> </ul> <p><strong>Модель вооружена:</strong> splinter cannon; twin splinter rifle; bladevanes.</p>
+3d8a4bae|<ul> <li>Twin splinter rifle этой модели можно заменить на 1 splinter cannon.</li> </ul>
+ed6a90cc|<p>Вместимость этой модели — 6 моделей из следующих отрядов: <strong>THE VISARCH</strong>, <strong>YNNARI ARCHON</strong>, <strong>YNNARI INCUBI</strong>, <strong>YNNARI KABALITE WARRIORS</strong>, <strong>YNNARI SUCCUBUS</strong>, <strong>YNNARI WYCHES</strong>, <strong>YVRAINE</strong></p> <p>До битвы, в начале шага объявления боевых построений (Declare Battle Formations), ты можешь выбрать один отряд <strong>YNNARI KABALITE WARRIORS</strong> или <strong>YNNARI WYCHES</strong> своей армии, который ещё не разделён. Тогда этот отряд делится на два отряда с как можно более равным числом моделей (при этом запиши, какие модели входят в каждый из новых отрядов). Один из этих отрядов должен начать битву в этом <strong>TRANSPORT</strong>; другой может начать битву в другом <strong>TRANSPORT</strong> или быть выставлен как отдельный отряд.</p>
+55e68acb|<p>В конце фазы боя, если в этом <strong>TRANSPORT</strong> сейчас нет моделей, ты можешь выбрать один дружественный отряд <strong>YNNARI INFANTRY</strong>, состоящий только из моделей отрядов, перечисленных в разделе Transport этого отряда, из 6 моделей или меньше и полностью находящийся в пределах 6" от этого <strong>TRANSPORT</strong>. Если этот отряд не в зоне ближнего боя вражеских отрядов, он может сесть в этот <strong>TRANSPORT</strong>.</p>
+9aef814d|<ul> <li><strong>1 Falcon</strong></li> </ul> <p><strong>Модель вооружена:</strong> pulse laser; scatter laser; twin shuriken catapult; wraithbone hull.</p>
+a8d58d48|<ul> <li>Scatter laser этой модели можно заменить на одно из следующего: ◦ 1 missile launcher ◦ 1 bright lance ◦ 1 shuriken cannon ◦ 1 starcannon</li> </ul>
+8acd28fc|<p>Вместимость этой модели — 6 моделей <strong>AELDARI INFANTRY</strong>. Каждая модель <strong>WRAITH CONSTRUCT</strong> занимает место 2 моделей. Нельзя перевозить модели <strong>JUMP PACK</strong> и модели <strong>YNNARI</strong> (кроме моделей <strong>ASURYANI</strong>, <strong>YVRAINE</strong> и <strong>THE VISARCH</strong>).</p>
+c6ae8158|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца хода каждый раз, когда дружественная модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот вражеский отряд, ты можешь перебросить бросок на ранение.</p>
+38934ecf|<ul> <li><strong>1 Fire Prism</strong></li> </ul> <p><strong>Модель вооружена:</strong> prism cannon; twin shuriken catapult; wraithbone hull.</p>
+7803524d|<p>Каждый раз, когда эта модель выбрана для стрельбы, при разыгрывании этих атак ты можешь перебросить один бросок на попадание и один бросок на ранение.</p>
+01afd406|<ul> <li><strong>1 Night Spinner</strong></li> </ul> <p><strong>Модель вооружена:</strong> doomweaver; twin shuriken catapult; wraithbone hull.</p>
+4607d941|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если одна или несколько атак из её doomweaver попали во вражеский отряд, до начала твоего следующего хода этот отряд прижат. Пока отряд прижат, вычитай 2 из его характеристики Движения и 2 из его бросков на чардж.</p>
+f61ec1f8|<ul> <li><strong>1-2 Starfangs</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> disintegrator cannon; Starfang grenade launcher; wraithbone hull.</p>
+2cd5184a|<p>В начале фазы стрельбы противника этот отряд может использовать эту способность. Тогда выбери один отряд <strong>AELDARI INFANTRY</strong> своей армии, видимый этому отряду и в пределах 36" от него: до конца фазы тот отряд имеет способность Stealth.</p>
+7a65d06a|<ul> <li><strong>1 Voidweaver</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 shuriken cannons; Voidweaver haywire cannon; close combat weapon.</p>
+7e60bf9f|<ul> <li>Voidweaver haywire cannon этой модели можно заменить на 1 prismatic cannon.</li> </ul>
+583220f4|<p>Этот отряд можно выбрать целью стрелковой атаки, только если атакующая модель находится в пределах 18".</p>
+ea49b776|<ul> <li><strong>1-2 Vypers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> shuriken cannon; bright lance; wraithbone hull.</p>
+f4474f2d|<ul> <li>Любое количество моделей может заменить shuriken cannon на 1 missile launcher.</li> </ul>
+98793427|<ul> <li>Любое количество моделей может заменить bright lance на одно из следующего: ◦ 1 scatter laser ◦ 1 starcannon</li> </ul>
+7abfd0a2|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До начала твоего следующего хода этот отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+d385bef5|<ul> <li><strong>1-2 War Walkers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 2 shuriken cannons; War Walker feet.</p>
+cb6bc040|<ul> <li>Каждая модель может заменить каждую свою shuriken cannon на одно из следующего: ◦ 1 missile launcher ◦ 1 bright lance ◦ 1 scatter laser ◦ 1 starcannon</li> </ul>

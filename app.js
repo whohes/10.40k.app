@@ -20,6 +20,7 @@ const I = {
   right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M9 6l6 6-6 6"/></svg>',
   warn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>',
   info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M5 12l5 5 9-10"/></svg>',
   crown: '<svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M3 18h18l-1.5-10-5 4L12 5l-2.5 7-5-4z"/></svg>',
   ankh: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="32" cy="32" r="22"/><path d="M32 16v32M24 22v20M40 22v20"/></svg>',
 };
@@ -47,7 +48,7 @@ const UI = {
     dataSource: 'Датащиты, детачи и стратагемы — с 10.40k.app; основные стратагемы Core и часть расшифровок ключевых слов — по базовым правилам, сверяй с актуальной версией.',
     backupHint: 'Армии хранятся только в этом браузере. Время от времени сохраняй резервную копию.', exportAll: 'Резервная копия всех армий',
     tapKw: 'Нажми на подсвеченное ключевое слово, чтобы увидеть расшифровку.', other: 'Другое значение', models: 'моделей',
-    pickDet: 'Выбери детач', open: 'Открыть', weapons: 'Оружие', abilities: 'Способности', composition: 'Состав', sections: 'Разделы', statsShort: 'Профиль', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
+    pickDet: 'Выбери детач', open: 'Открыть', weapons: 'Оружие', abilities: 'Способности', composition: 'Состав', sections: 'Разделы', statsShort: 'Профиль', change: 'Сменить', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
     issues: {
       over: (p, l) => `Перебор очков: ${p} из ${l}`, rule3: n => `«${n}»: больше 3 одинаковых датащитов`,
       rule6: n => `«${n}»: больше 6 одинаковых датащитов`, epic: n => `«${n}»: эпический герой может быть только один`,
@@ -76,7 +77,7 @@ const UI = {
     dataSource: 'Datasheets, detachments and stratagems from 10.40k.app; Core stratagems and some keyword definitions follow the core rules — check them against the current version.',
     backupHint: 'Armies are stored only in this browser. Make a backup from time to time.', exportAll: 'Backup of all armies',
     tapKw: 'Tap a highlighted keyword to see what it does.', other: 'Other', models: 'models',
-    pickDet: 'Pick a detachment', open: 'Open', weapons: 'Weapons', abilities: 'Abilities', composition: 'Composition', sections: 'Sections', statsShort: 'Profile', lang: 'Rules language', untranslated: '',
+    pickDet: 'Pick a detachment', open: 'Open', weapons: 'Weapons', abilities: 'Abilities', composition: 'Composition', sections: 'Sections', statsShort: 'Profile', change: 'Change', lang: 'Rules language', untranslated: '',
     issues: {
       over: (p, l) => `Over the limit: ${p} of ${l}`, rule3: n => `“${n}”: more than 3 of the same datasheet`,
       rule6: n => `“${n}”: more than 6 of the same datasheet`, epic: n => `“${n}”: Epic Heroes are limited to one`,
@@ -86,6 +87,12 @@ const UI = {
   },
 };
 function plural(n, a, b, c) { const m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? a : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? b : c; }
+
+/* Группы фракций, как на 10.40k.app. Ключ group задаётся в tools/build.py. */
+const GROUPS = {
+  imperium: { ru: 'Империум', en: 'Imperium' }, 'space-marines': { ru: 'Космодесант', en: 'Space Marines' },
+  chaos: { ru: 'Хаос', en: 'Chaos' }, xenos: { ru: 'Ксеносы', en: 'Xenos' },
+};
 
 const CAT_RU = {
   'Epic heroes': 'Эпические герои', 'Leaders & Characters': 'Лидеры и персонажи', 'Battleline': 'Линейные',
@@ -105,7 +112,7 @@ const PH_KEYS = ['command', 'movement', 'shooting', 'charge', 'fight'];
 /* ---------------- состояние ---------------- */
 let DATA = null;            // текущая фракция
 const DB = {};              // все фракции по id
-let FACTIONS = [];          // [{id, name, ru}]
+let FACTIONS = [];          // [{id, name, ru, color, group, file}]
 const TEXTS = {}, GLOSS = {};
 const factionName = id => { const f = FACTIONS.find(x => x.id === id); return f ? (lang === 'ru' ? f.ru : f.name) : id; };
 const facColor = id => (FACTIONS.find(x => x.id === id) || {}).color || '#5fd396';
@@ -317,8 +324,10 @@ function viewArmies() {
 function armyForm(a) {
   const limits = [500, 1000, 2000, 3000];
   return `
-    <div class="field"><label>${L().faction}</label><div class="opts" id="fFaction">
-      ${FACTIONS.map(f => `<button class="opt ${a.faction === f.id ? 'on' : ''}" data-v="${f.id}">${esc(lang === 'ru' ? f.ru : f.name)}</button>`).join('')}
+    <div class="field"><label>${L().faction}</label><div id="fFaction">
+      ${factionGroups().map(([g, list]) => `<div class="opts-group">${esc(groupName(g))}</div><div class="opts">
+        ${list.map(f => `<button class="opt opt--fac ${a.faction === f.id ? 'on' : ''}" data-v="${f.id}" style="--fac:${f.color}">${facDot(f)}${esc(factionName(f.id))}</button>`).join('')}
+      </div>`).join('')}
     </div></div>
     <div class="field"><label>${L().name}</label><input class="input" id="fName" maxlength="60" value="${esc(a.name)}" placeholder="${lang === 'ru' ? 'Например: Лист на 500' : 'e.g. 500 pts list'}"></div>
     <div class="field"><label>${L().limit}</label><div class="opts" id="fLimit">
@@ -512,10 +521,25 @@ function viewArmyUnit(a, e) {
   bindJump($('#view'));
 }
 
+/** Фракции, разложенные по группам в порядке GROUPS: [[groupKey, [faction...]], ...] */
+const factionGroups = () => Object.keys(GROUPS).map(g => [g, FACTIONS.filter(f => (f.group || 'xenos') === g)]).filter(([, l]) => l.length);
+const groupName = g => (GROUPS[g] || {})[lang] || g;
+const facDot = f => `<i class="fac-dot" style="--fac:${f.color}"></i>`;
+
+/* Выбор фракции на экранах «Юниты» и «Правила»: кнопка с текущей фракцией, по тапу шторка со списком по группам. */
 function factionSeg(onChange) {
   if (FACTIONS.length < 2) return '';
-  setTimeout(() => $$('#facSeg button').forEach(b => b.onclick = () => { ui.faction = b.dataset.f; store.set('faction', ui.faction); onChange(); }));
-  return `<div class="seg seg--fac" id="facSeg">${FACTIONS.map(f => `<button data-f="${f.id}" style="--fac:${f.color}" class="${ui.faction === f.id ? 'on' : ''}">${esc(lang === 'ru' ? f.ru : f.name)}</button>`).join('')}</div>`;
+  const cur = FACTIONS.find(f => f.id === ui.faction) || FACTIONS[0];
+  setTimeout(() => { const b = $('#facPick'); if (b) b.onclick = () => pickFaction(ui.faction, id => { ui.faction = id; store.set('faction', id); onChange(); }); });
+  return `<button class="fac-pick" id="facPick" style="--fac:${cur.color}">
+    ${facDot(cur)}<span class="grow"><span class="fac-pick__group">${esc(groupName(cur.group))}</span><b>${esc(factionName(cur.id))}</b></span>
+    <span class="fac-pick__more">${L().change}${I.chev}</span></button>`;
+}
+function pickFaction(current, onPick) {
+  openSheet(L().faction, factionGroups().map(([g, list]) => `
+    <div class="sheet-group">${esc(groupName(g))}</div>
+    <div class="fac-list">${list.map(f => `<button class="fac-row ${f.id === current ? 'on' : ''}" data-pick="${f.id}" style="--fac:${f.color}">${facDot(f)}<span class="grow">${esc(factionName(f.id))}</span>${f.id === current ? I.check : ''}</button>`).join('')}</div>`).join(''));
+  $$('[data-pick]').forEach(b => b.onclick = () => { const id = b.dataset.pick; closeSheet(); if (id !== current) onPick(id); });
 }
 function viewUnits() {
   setBar({ title: L().units }); setNav('units');
@@ -744,7 +768,7 @@ function render(keepScroll) {
 window.addEventListener('hashchange', () => { if (!history.state || !history.state.inApp) history.replaceState({ inApp: true }, ''); render(); });
 window.addEventListener('popstate', () => { if ($('.sheet') && !(history.state && history.state.sheet)) closeSheet(true); });
 
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.3.0';
 async function boot() {
   document.documentElement.lang = lang;
   history.replaceState({ inApp: false }, '');

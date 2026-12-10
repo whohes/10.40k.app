@@ -1,7 +1,7 @@
 /* Офлайн-кэш. Сначала сеть (чтобы обновления приходили сразу), без сети — из кэша. */
-const VERSION = '10k-v5';
+const VERSION = '10k-v6';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
-  'data/index.json', 'data/necrons.json', 'data/thousand-sons.json',
+  'data/index.json', 'data/necrons.json', 'data/thousand-sons.json', 'data/aeldari.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
 self.addEventListener('install', e => {
