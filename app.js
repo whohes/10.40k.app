@@ -22,6 +22,7 @@ const I = {
   info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M5 12l5 5 9-10"/></svg>',
   crown: '<svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M3 18h18l-1.5-10-5 4L12 5l-2.5 7-5-4z"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   ankh: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="32" cy="32" r="22"/><path d="M32 16v32M24 22v20M40 22v20"/></svg>',
 };
 
@@ -48,7 +49,7 @@ const UI = {
     dataSource: 'Датащиты, детачи и стратагемы — с 10.40k.app; основные стратагемы Core и часть расшифровок ключевых слов — по базовым правилам, сверяй с актуальной версией.',
     backupHint: 'Армии хранятся только в этом браузере. Время от времени сохраняй резервную копию.', exportAll: 'Резервная копия всех армий',
     tapKw: 'Нажми на подсвеченное ключевое слово, чтобы увидеть расшифровку.', other: 'Другое значение', models: 'моделей',
-    pickDet: 'Выбери детач', open: 'Открыть', weapons: 'Оружие', abilities: 'Способности', composition: 'Состав', sections: 'Разделы', statsShort: 'Профиль', change: 'Сменить', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
+    pickDet: 'Выбери детач', open: 'Открыть', weapons: 'Оружие', abilities: 'Способности', composition: 'Состав', sections: 'Разделы', statsShort: 'Профиль', expandAll: 'Развернуть все', collapseAll: 'Свернуть все', left: n => n >= 0 ? `осталось ${n}` : `перебор ${-n}`, clear: 'Очистить поиск', change: 'Сменить', lang: 'Язык правил', untranslated: 'Перевода пока нет — показан оригинал.',
     issues: {
       over: (p, l) => `Перебор очков: ${p} из ${l}`, rule3: n => `«${n}»: больше 3 одинаковых датащитов`,
       rule6: n => `«${n}»: больше 6 одинаковых датащитов`, epic: n => `«${n}»: эпический герой может быть только один`,
@@ -77,7 +78,7 @@ const UI = {
     dataSource: 'Datasheets, detachments and stratagems from 10.40k.app; Core stratagems and some keyword definitions follow the core rules — check them against the current version.',
     backupHint: 'Armies are stored only in this browser. Make a backup from time to time.', exportAll: 'Backup of all armies',
     tapKw: 'Tap a highlighted keyword to see what it does.', other: 'Other', models: 'models',
-    pickDet: 'Pick a detachment', open: 'Open', weapons: 'Weapons', abilities: 'Abilities', composition: 'Composition', sections: 'Sections', statsShort: 'Profile', change: 'Change', lang: 'Rules language', untranslated: '',
+    pickDet: 'Pick a detachment', open: 'Open', weapons: 'Weapons', abilities: 'Abilities', composition: 'Composition', sections: 'Sections', statsShort: 'Profile', expandAll: 'Expand all', collapseAll: 'Collapse all', left: n => n >= 0 ? `${n} left` : `${-n} over`, clear: 'Clear search', change: 'Change', lang: 'Rules language', untranslated: '',
     issues: {
       over: (p, l) => `Over the limit: ${p} of ${l}`, rule3: n => `“${n}”: more than 3 of the same datasheet`,
       rule6: n => `“${n}”: more than 6 of the same datasheet`, epic: n => `“${n}”: Epic Heroes are limited to one`,
@@ -433,7 +434,8 @@ function viewArmy(a) {
     <div class="card army-head" style="--fac:${facColor(a.faction)}">
       <h2 class="army-head__name">${esc(a.name)}</h2>
       <button class="army-head__det" id="detBtn"><span><span class="muted small">${L().detachment}</span><br><b>${d ? esc(d.name) : L().pickDet}</b></span>${I.right}</button>
-      <div class="pts-line"><span><b>${p}</b> <span class="muted">/ ${a.limit} ${L().pts}</span></span><span class="muted small">${L().unitsCount(a.units.length)}</span></div>
+      <div class="pts-line"><span><b>${p}</b> <span class="muted">/ ${a.limit} ${L().pts}</span></span><span class="pts-left ${p > a.limit ? 'over' : ''}">${L().left(a.limit - p)}</span></div>
+      <div class="pts-units muted small">${L().unitsCount(a.units.length)}</div>
       <div class="pts-bar ${p > a.limit ? 'over' : ''}"><i style="width:${Math.min(100, a.limit ? (p / a.limit) * 100 : 0)}%"></i></div>
       ${issues.length ? `<div class="issues">${issues.map(([lv, m]) => `<div class="issue issue--${lv}">${I.warn}<span>${esc(m)}</span></div>`).join('')}</div>` : ''}
     </div>
@@ -477,7 +479,7 @@ function viewPicker(a) {
   const pickSub = () => `${a.name} · ${armyPts(a)} / ${a.limit} ${L().pts}`;
   setBar({ title: L().add, sub: pickSub(), back: '#/army/' + a.id }); setNav('armies');
   const v = $('#view');
-  v.innerHTML = `<div class="search">${I.search}<input id="q" type="search" placeholder="${L().search}" value="${esc(ui.pickSearch)}" autocomplete="off"></div><div id="list"></div>`;
+  v.innerHTML = `${searchBox(ui.pickSearch)}<div id="list"></div>`;
   const draw = () => {
     const q = ui.pickSearch.trim().toLowerCase();
     const counts = {}; a.units.forEach(e => counts[e.id] = (counts[e.id] || 0) + 1);
@@ -499,7 +501,7 @@ function viewPicker(a) {
     });
     bindJump($('#view'));
   };
-  $('#q').oninput = e => { ui.pickSearch = e.target.value; draw(); };
+  bindSearch(v => { ui.pickSearch = v; draw(); });
   draw();
 }
 
@@ -554,10 +556,18 @@ function pickFaction(current, onPick) {
     <div class="fac-list">${list.map(f => `<button class="fac-row ${f.id === current ? 'on' : ''}" data-pick="${f.id}" style="--fac:${f.color}">${facDot(f)}<span class="grow">${esc(factionName(f.id))}</span>${f.id === current ? I.check : ''}</button>`).join('')}</div>`).join(''));
   $$('[data-pick]').forEach(b => b.onclick = () => { const id = b.dataset.pick; closeSheet(); if (id !== current) onPick(id); });
 }
+/* Поиск с крестиком очистки: крестик виден, только когда в поле что-то есть. */
+const searchBox = val => `<div class="search">${I.search}<input id="q" type="search" placeholder="${L().search}" value="${esc(val)}" autocomplete="off">
+  <button class="search__clear" id="qClear" aria-label="${L().clear}"${val ? '' : ' hidden'}>${I.x}</button></div>`;
+function bindSearch(onChange) {
+  const q = $('#q'), x = $('#qClear');
+  q.oninput = () => { x.hidden = !q.value; onChange(q.value); };
+  x.onclick = () => { q.value = ''; x.hidden = true; onChange(''); q.focus(); };
+}
 function viewUnits() {
   setBar({ title: L().units }); setNav('units');
   const v = $('#view');
-  v.innerHTML = `${factionSeg(() => render(true))}<div class="search">${I.search}<input id="q" type="search" placeholder="${L().search}" value="${esc(ui.unitSearch)}" autocomplete="off"></div><div id="list"></div>`;
+  v.innerHTML = `${factionSeg(() => render(true))}${searchBox(ui.unitSearch)}<div id="list"></div>`;
   const draw = () => {
     const q = ui.unitSearch.trim().toLowerCase();
     const list = DATA.units.filter(u => !q || u.name.toLowerCase().includes(q) || u.keywords.some(k => k.toLowerCase().includes(q))
@@ -571,7 +581,7 @@ function viewUnits() {
         <div class="unit-card__pts">${u.costs[0] ? u.costs[0].pts : ''}</div></a>`).join('')}</div>`).join('') || `<div class="empty">—</div>`;
     bindJump($('#view'));
   };
-  $('#q').oninput = e => { ui.unitSearch = e.target.value; draw(); };
+  bindSearch(v => { ui.unitSearch = v; draw(); });
   draw();
 }
 const catId = c => 'cat-' + c.toLowerCase().replace(/[^a-z]+/g, '-');
@@ -614,16 +624,17 @@ function renderDatasheet(el, u, ctx) {
   const secHtml = s => `<div class="block"><div class="block__title">${esc(secName(s.title))}</div>${sec(s)}</div>`;
 
   el.insertAdjacentHTML('beforeend', `
-    <div class="ds-head ${ROLE[u.cat] || ''}" id="ds-top">
-      <h1>${esc(u.name)}</h1>
-      <div class="ds-head__pts">${pts}<div>${L().pts}</div></div>
-    </div>
-    <div class="ds-cat">${esc(catName(u.cat))}${!e && u.costs.length > 1 ? ' · ' + u.costs.map(c => `${sizeLabel(c.label)}: ${c.pts}`).join(', ') : ''}</div>
+    <section class="dcard ${ROLE[u.cat] || ''}" id="ds-top" style="--fac:${facColor(facOf(DATA))}">
+      <div class="dcard__band">
+        <div class="ds-head"><h1>${esc(u.name)}</h1><div class="ds-head__pts">${pts}<div>${L().pts}</div></div></div>
+        <div class="ds-cat">${esc(catName(u.cat))}${!e && u.costs.length > 1 ? ', ' + u.costs.map(c => `${sizeLabel(c.label)}: ${c.pts}`).join(', ') : ''}</div>
+      </div>
+      <div class="stats">${u.models.map(m => `
+        ${u.models.length > 1 ? `<div><div class="stat-model__name">${esc(m.name)}</div>` : '<div>'}
+        <div class="stat-row">${m.stats.map((s, i) => `<div class="stat"><span>${statHead[i]}</span><b>${esc(s)}</b></div>`).join('')}</div></div>`).join('')}
+      </div>
+    </section>
     ${jumpBar(jump)}
-    <div class="stats">${u.models.map(m => `
-      ${u.models.length > 1 ? `<div><div class="stat-model__name">${esc(m.name)}</div>` : '<div>'}
-      <div class="stat-row">${m.stats.map((s, i) => `<div class="stat"><span>${statHead[i]}</span><b>${esc(s)}</b></div>`).join('')}</div></div>`).join('')}
-    </div>
     ${u.invuln || u.damaged ? `<div class="invuln">
       ${u.invuln ? `<button class="badge badge--accent" data-kw="invulnerable save" data-label="${L().invuln} ${u.invuln}">${L().invuln} ${esc(u.invuln)}</button>` : ''}
       ${u.damaged ? `<button class="badge badge--warn" id="dmgBtn">${esc(dmgLabel(u))}</button>` : ''}
@@ -654,7 +665,8 @@ function renderStrats(el, list, withSource) {
   const chips = [['all', L().all], ...PH_KEYS.map(k => [k, P[k]])];
   el.innerHTML = `
     <div class="chips" id="phChips">${chips.map(([k, l]) => `<button class="chip ${ui.stratPhase === k ? 'on' : ''}" data-ph="${k}">${l}</button>`).join('')}</div>
-    <div class="legend"><span><i style="background:var(--your)"></i>${L().your}</span><span><i style="background:var(--opp)"></i>${L().opp}</span><span><i style="background:var(--either)"></i>${L().either}</span></div>
+    <div class="legend"><span><i style="background:var(--your)"></i>${L().your}</span><span><i style="background:var(--opp)"></i>${L().opp}</span><span><i style="background:var(--either)"></i>${L().either}</span>
+      <button class="legend__all" id="stAll">${L().expandAll}</button></div>
     <div id="sl" class="stack"></div>`;
   const draw = () => {
     const f = list.filter(s => ui.stratPhase === 'all' || stratPhases(s).includes(ui.stratPhase));
@@ -675,7 +687,11 @@ function renderStrats(el, list, withSource) {
     });
     $('#sl', el).innerHTML = html || `<div class="empty">—</div>`;
     linkKeywords($('#sl', el));
-    $$('.strat__head', el).forEach(b => b.onclick = () => b.parentElement.classList.toggle('open'));
+    const all = $('#stAll', el), heads = $$('.strat__head', el);
+    const sync = () => { const open = heads.length && heads.every(h => h.parentElement.classList.contains('open')); all.textContent = open ? L().collapseAll : L().expandAll; all.hidden = !heads.length; };
+    heads.forEach(b => { b.setAttribute('aria-expanded', 'false'); b.onclick = () => { const o = b.parentElement.classList.toggle('open'); b.setAttribute('aria-expanded', o); sync(); }; });
+    all.onclick = () => { const open = all.textContent === L().expandAll; heads.forEach(h => { h.parentElement.classList.toggle('open', open); h.setAttribute('aria-expanded', open); }); sync(); };
+    sync();
   };
   $$('[data-ph]', el).forEach(b => b.onclick = () => { ui.stratPhase = b.dataset.ph; $$('[data-ph]', el).forEach(x => x.classList.toggle('on', x === b)); draw(); });
   draw();
@@ -789,7 +805,7 @@ function render(keepScroll) {
 window.addEventListener('hashchange', () => { if (!history.state || !history.state.inApp) history.replaceState({ inApp: true }, ''); render(); });
 window.addEventListener('popstate', () => { if ($('.sheet') && !(history.state && history.state.sheet)) closeSheet(true); });
 
-const APP_VERSION = '1.4.0';
+const APP_VERSION = '1.5.0';
 async function boot() {
   document.documentElement.lang = lang;
   history.replaceState({ inApp: false }, '');

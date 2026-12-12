@@ -1,6 +1,6 @@
 /* Офлайн-кэш. Сначала сеть (чтобы обновления приходили сразу), без сети — из кэша.
    Файлы фракций не кэшируются заранее: каждая попадает в кэш, когда её открыли хотя бы раз. */
-const VERSION = '10k-v7';
+const VERSION = '10k-v8';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'data/index.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
