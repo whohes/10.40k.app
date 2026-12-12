@@ -1,0 +1,62 @@
+5a9f8054|<p>Пока эта модель в пределах 3" от одного или нескольких других дружественных отрядов <strong>LEAGUES OF VOTANN INFANTRY</strong> (кроме отрядов со способностью Lone Operative), она имеет способность Lone Operative.</p>
+85eea44c|<p>Один раз за ход, в твоей фазе стрельбы, одна модель с этой способностью может использовать её, когда выбрана для стрельбы. Тогда ты должен потратить 1YP, и до конца фазы стрелковое оружие этой модели имеет способность <strong>[SUSTAINED HITS 1]</strong>; после её стрельбы, если этими атаками уничтожены один или несколько вражеских отрядов, ты можешь получить до 2YP.</p>
+f35a3f7c|<ul> <li><strong>1 Brôkhyr Iron-master</strong></li> <li><strong>1 Ironkin Assistant</strong></li> <li><strong>3 E-COGs</strong>*</li> <li><em>Если модель Brôkhyr Iron‐master этого отряда уничтожена, все оставшиеся модели E‐COG тоже уничтожаются. При погрузке в</em> <strong>TRANSPORT</strong> <em>и пока они в</em> <strong>TRANSPORT</strong>, <em>каждая модель E‐COG занимает место 0 моделей.</em></li> </ul> <p><strong>Iron-master вооружён:</strong> graviton rifle; graviton hammer. <strong>Ironkin Assistant вооружён:</strong> las-beam cutter; close combat weapon. <strong>Один E-COG вооружён:</strong> Autoch-pattern bolt pistol; close combat weapon. <strong>Другой E-COG вооружён:</strong> plasma torch. <strong>Ещё один E-COG вооружён:</strong> manipulator arms.</p>
+50602e0f|<p>Brôkhyr Iron-master: 32 мм; Ironkin Assistant: 28,5 мм; E-COG: 25 мм</p>
+4369b0b8|<p>Этот отряд можно присоединить к следующим отрядам:</p> <ul> <li><strong>HEARTHKYN WARRIORS</strong></li> <li><strong>BRÔKHYR THUNDERKYN</strong></li> </ul>
+c9577b72|<p>Пока этот отряд в пределах 3" от одного или нескольких дружественных отрядов <strong>LEAGUES OF VOTANN VEHICLE</strong> или <strong>IRONKIN STEELJACKS</strong>, если он не присоединённый, он имеет способность Lone Operative.</p>
+8fbe6bb9|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на ранение, равный 1.</p>
+1f66dcda|<p>В конце твоей фазы движения этот отряд может отремонтировать один дружественный отряд <strong>LEAGUES OF VOTANN VEHICLE</strong>, <strong>EXOFRAME</strong> или <strong>IRONKIN STEELJACKS</strong> в пределах 3" от себя. Одна модель того отряда восстанавливает до D3 потерянных ран, а если в этом отряде есть Ironkin Assistant — до 3. Каждый отряд можно ремонтировать только один раз за ход.</p>
+c873661c|<ul> <li><strong>1 Einhyr Champion</strong></li> </ul> <p><strong>Модель вооружена:</strong> Autoch-pattern combi-bolter; mass hammer; weavefield crest.</p>
+203ad3db|<ul> <li>Mass hammer этой модели можно заменить на 1 darkstar axe.</li> </ul>
+3651dfc3|<ul> <li>Weavefield crest этой модели можно заменить на 1 teleport crest.</li> </ul>
+4f31014c|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>EINHYR HEARTHGUARD</strong></li> </ul>
+293e9d69|<p>Каждый раз, когда эта модель заканчивает движение чарджа, ты можешь выбрать один вражеский отряд в её зоне ближнего боя и бросить один D6: на 2-5 он получает D3 смертельных ран; на 6 — D3+3 смертельных ран.</p>
+26662f27|<p>Пока носитель возглавляет отряд, его модели имеют способность Deep Strike.</p>
+7db7e9c0|<ul> <li><strong>1 Grimnyr</strong></li> <li><strong>2 CORVs</strong>*</li> <li><em>Если модель Grimnyr этого отряда уничтожена, все оставшиеся модели CORV тоже уничтожаются. При погрузке в</em> <strong>TRANSPORT</strong> <em>и пока они в</em> <strong>TRANSPORT</strong>, <em>каждая модель CORV занимает место 0 моделей.</em></li> </ul> <p><strong>Grimnyr вооружён:</strong> Ancestral Wrath; ancestral ward stave. <strong>Каждый CORV вооружён:</strong> Autoch‑pattern bolter; close combat weapon.</p>
+f345a919|<p>Grimnyr: 40 мм; CORV: 25 мм</p>
+02d04771|<p>Этот отряд можно присоединить к следующему отряду:</p> <ul> <li><strong>HEARTHKYN WARRIORS</strong></li> </ul>
+ff6bfc3c|<p>Пока этот отряд возглавляет отряд, модели того отряда имеют способность Feel No Pain 5+.</p>
+700f7293|<p>Один раз за битву, в начале любой фазы, ты можешь выбрать один дружественный отряд <strong>LEAGUES OF VOTANN</strong> в боевом шоке в пределах 12" от модели <strong>GRIMNYR</strong> этого отряда. Он больше не в боевом шоке.</p>
+7e7e35c9|<ul> <li><strong>1 Kâhl</strong></li> </ul> <p><strong>Модель вооружена:</strong> Autoch-pattern combi-bolter; forgewrought plasma axe; rampart crest.</p>
+de6f709d|<ul> <li>Autoch-pattern combi-bolter этой модели можно заменить на 1 volkanite disintegrator.</li> </ul>
+8d62a8e8|<ul> <li>Forgewrought plasma axe этой модели можно заменить на 1 mass gauntlet.</li> </ul>
+39910a09|<ul> <li>Rampart crest этой модели можно заменить на 1 teleport crest.</li> </ul>
+6dd2a03d|<p>Один раз за фазу одна модель твоей армии с этой способностью может использовать её, когда её отряд уничтожает вражеский отряд. Тогда ты получаешь 1YP.</p>
+d90b2414|<p>Пока эта модель возглавляет отряд, его модели имеют способность Deep Strike.</p>
+5624cae9|<p>Пока эта модель возглавляет отряд, его модели имеют инвульнерабельный спасбросок 5+.</p>
+262accb9|<ul> <li><strong>1 Memnyr Strategist</strong></li> </ul> <p><strong>Модель вооружена:</strong> Autoch‑pattern bolt pistol; close combat weapon.</p>
+40543c98|<p>Эту модель можно присоединить к следующим отрядам:</p> <p>■ <strong>IRONKIN STEELJACKS WITH HEAVY VOLKANITE DISINTEGRATORS</strong> ■ <strong>IRONKIN STEELJACKS WITH MELEE WEAPONS</strong></p>
+6e5736ad|<p>Один раз за боевой раунд эта модель может использовать эту способность. Тогда ты можешь выбрать этот отряд целью стратагемы Fire Overwatch или Heroic Intervention за 0CP.</p>
+5a736157|<p>В конце твоей командной фазы, до определения, какая способность у отрядов твоей армии — Hostile Acquisition или Fortify Takeover, за каждый маркер цели под твоим контролем, в пределах досягаемости которого есть одна или несколько моделей с этой способностью, ты можешь потратить 1YP или получить 1YP.</p>
+5380a608|<ul> <li><strong>1 Theyn</strong></li> <li><strong>9 Hearthkyn Warriors</strong></li> </ul> <p><strong>Theyn вооружён:</strong> Autoch‑pattern bolt pistol; Autoch‑pattern bolter; close combat weapon; weavefield crest. <strong>Каждый Hearthkyn Warrior вооружён:</strong> Autoch‑pattern bolt pistol; Autoch‑pattern bolter; close combat weapon.</p>
+db28dbe0|<ul> <li>Autoch-pattern bolter Theyn можно заменить на одно из следующего: ◦ 1 ion blaster ◦ 1 Theyn’s pistol</li> </ul>
+67a17d5c|<ul> <li>Любое количество Hearthkyn Warriors может заменить Autoch‑pattern bolter на 1 ion blaster каждый.</li> </ul>
+86e19590|<ul> <li>До 2 Hearthkyn Warriors могут заменить Autoch‑pattern bolter или ion blaster на одно из следующего (без повторов): ◦ 1 HYLas auto rifle ◦ 1 HYLas rotary cannon ◦ 1 L7 missile launcher ◦ 1 EtaCarn plasma beamer ◦ 1 magna‑rail rifle</li> </ul>
+47306520|<ul> <li>Theyn может получить 1 Theyn’s melee weapon.</li> </ul>
+bb6e596e|<ul> <li>До 2 Hearthkyn Warriors могут заменить Autoch‑pattern bolter или ion blaster на 1 plasma knife каждый.</li> </ul>
+050638ce|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1.</p>
+99331b44|<ul> <li><strong>3-6 Hernkyn Pioneers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt revolver; bolt shotgun; magna-coil autocannon; plasma knife.</p>
+505d0630|<ul> <li>1 модель без HYLas rotary cannon и ion beamer может получить 1 panspectral scanner. *</li> </ul>
+50851a9b|<ul> <li> <p>1 модель без HYLas rotary cannon и ion beamer может получить 1 rollbar searchlight. *</p> </li> <li> <p>Модель может взять только один из этих вариантов и не может иметь HYLas rotary cannon или ion beamer.</p> </li> </ul>
+dbadd4dd|<ul> <li>1 модель без HYLas rotary cannon и ion beamer может получить 1 multiwave comms array. *</li> </ul>
+87278349|<ul> <li>На каждые 3 модели в отряде 1 модель может получить одно из следующего: ◦ 1 HYLas rotary cannon ◦ 1 ion beamer</li> </ul>
+37caa54f|<p>В конце хода противника, если этот отряд полностью в пределах 9" от одного или нескольких краёв поля боя и не в зоне ближнего боя вражеских отрядов, ты можешь убрать его с поля боя и поместить в стратегический резерв.</p>
+72943fad|<p>Каждый раз, когда модель отряда носителя совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1.</p>
+7b704f8c|<p>Каждый раз, когда модель отряда носителя совершает стрелковую атаку, ты можешь игнорировать любые модификаторы броска на попадание.</p>
+513cd775|<ul> <li><strong>3-6 Brôkhyr Thunderkyn</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt cannon; close combat weapon.</p>
+91389b81|<ul> <li>Все модели отряда могут заменить bolt cannon на 1 SP conversion beamer каждая.</li> </ul>
+73a4fb2d|<ul> <li>Все модели отряда могут заменить bolt cannon на 1 graviton blast cannon каждая.</li> </ul>
+6d5dff2a|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До начала твоей следующей фазы стрельбы он не может иметь преимущество укрытия.</p>
+b59e0526|<ul> <li><strong>5-10 Cthonian Beserks</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy plasma axe.</p>
+0d75ff82|<p>Cthonian Beserks: 28,5 мм; Mole grenade launcher: 50 мм</p>
+9d19c8d2|<ul> <li> <p>На каждые 5 моделей в отряде 1 модель без twin concussion gauntlet и mole grenade launcher может получить 1 mole grenade launcher. *</p> </li> <li> <p><strong>Примечание разработчиков:</strong> <em>если у Cthonian Beserk есть mole grenade launcher, его сопровождает L‑COG: обе модели ставятся на одну подставку и по всем правилам считаются одной моделью.</em></p> </li> </ul>
+2e97e020|<ul> <li>Все модели отряда могут заменить heavy plasma axe на 1 concussion maul каждая.</li> </ul>
+4f483d54|<ul> <li>На каждые 5 моделей в отряде 1 модель без mole grenade launcher может заменить heavy plasma axe или concussion maul на 1 twin concussion gauntlet.</li> </ul>
+1805df4a|<p>Каждый раз, когда модель этого отряда уничтожена атакой ближнего боя и ещё не сражалась в этой фазе, брось один D6, прибавив 1, если у отрядов твоей армии Fortify Takeover: на 4+ не убирай её из игры. Уничтоженная модель может сразиться после того, как атакующий отряд закончит атаки, и затем убирается из игры.</p>
+e547945e|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько атак mole grenade launcher. До начала твоей следующей фазы стрельбы его нельзя выбирать целью стратагемы Fire Overwatch.</p> <p><strong>Примечание разработчиков:</strong> <em>рекомендуем положить жетон Mole Grenade рядом с этим вражеским отрядом как напоминание.</em></p>
+2e4abed2|<ul> <li><strong>2 Cthonian Earthshakers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 2 Autoch‑pattern bolt pistols, breacher ordnance; plasma picks.</p>
+905a8fdb|<ul> <li>Все модели отряда могут заменить breacher ordnance на 1 tremor shells каждая.</li> </ul>
+0129f13f|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько атак tremor shells. Он должен пройти проверку боевого шока с −1.</p>
+650997a6|<p>До двух раз за битву, в твоей фазе стрельбы, когда этот отряд выбран для стрельбы, он может использовать эту способность. Тогда до конца фазы каждый раз, когда его модель атакует breacher ordnance, ты можешь перебросить бросок на ранение.</p> <p><strong>Примечание разработчиков:</strong> <em>положи рядом с отрядом два жетона breacher ordnance и убирай по одному при каждом использовании.</em></p>
+af6ec2b9|<ul> <li><strong>1 Hesyr</strong></li> <li><strong>4-9 Hearthguard</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> EtaCarn plasma gun; exoarmour grenade launcher; concussion gauntlet. <strong>Hesyr дополнительно вооружён:</strong> weavefield crest.</p>
+4336bee9|<ul> <li>Все модели отряда могут заменить concussion gauntlet на 1 plasma blade gauntlet каждая.</li> </ul>

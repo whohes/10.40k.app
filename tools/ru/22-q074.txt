@@ -1,0 +1,73 @@
+48111143|<ul> <li>Любое количество Spanners может заменить big shoota на одно из следующего: ◦ 1 kustom mega-blasta ◦ 1 rokkit launcha</li> </ul>
+79adbe6c|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку burna по вражескому отряду в пределах 6", перебрасывай бросок на ранение, равный 1. Если цель также в пределах досягаемости маркера цели, вместо этого ты можешь перебросить бросок на ранение.</p>
+16f0b4c7|<ul> <li><strong>1 Kaptin</strong></li> <li><strong>4-9 Flash Gitz</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> snazzgun; choppa.</p>
+a53531f6|<ul> <li>Этот отряд может получить 1 ammo runt.</li> </ul>
+a62c6ed8|<p>Каждый раз, когда модель этого отряда атакует snazzgun ближайшую допустимую цель, до конца фазы Атаки этого оружия — 4.</p>
+f92d7bc7|<p>Один раз за битву, когда этот отряд выбран для стрельбы, он может использовать эту способность. Тогда до конца фазы стрелковое оружие его моделей имеет способность <strong>[LETHAL HITS]</strong>.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Ammo Runt рядом с отрядом и убери его после использования способности.</em></p>
+70ecedb9|<ul> <li><strong>1 Runtherd и 10 Gretchin</strong> ИЛИ</li> <li><strong>2 Runtherds и 20 Gretchin</strong></li> </ul> <p><strong>Каждый Runtherd вооружён:</strong> slugga; runtherd tools. <strong>Каждый Gretchin вооружён:</strong> grot blasta; close combat weapon.</p>
+190e1f1c|<p>Runtherd: 32 мм; Gretchin: 25 мм</p>
+87ade9a1|<p>В начале твоей фазы движения брось один D6 за каждый маркер цели под твоим контролем, в пределах досягаемости которого есть один или несколько отрядов твоей армии с этой способностью (кроме отрядов в боевом шоке). Если хотя бы на одном выпало 4+, ты получаешь 1CP.</p>
+41dead0c|<p>Каждый раз, когда этот отряд атакуют, если в нём есть одна или несколько моделей Gretchin, до разрешения атаки Стойкость моделей Runtherd этого отряда — 2.</p>
+ddff4696|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>9 Kommandos</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> slugga; choppa.</p>
+5bd11c48|<ul> <li>Slugga и choppa 1 Kommando можно заменить на 1 breacha ram.</li> </ul>
+93f055db|<ul> <li>До 2 Kommandos могут заменить slugga и choppa на 1 Kustom shoota и 1 close combat weapon каждый.</li> </ul>
+80382f72|<ul> <li>Этот отряд может получить 1 bomb squig.</li> </ul>
+60f22990|<ul> <li>Этот отряд может получить 1 distraction grot.</li> </ul>
+d2fc53c7|<ul> <li>Slugga и choppa 1 Kommando можно заменить на 1 burna и 1 close combat weapon.</li> </ul>
+a3446a27|<ul> <li>Choppa Boss Nob можно заменить на одно из следующего: ◦ 1 big choppa ◦ 1 power klaw</li> </ul>
+62dc28ec|<ul> <li>Slugga и choppa 1 Kommando можно заменить на 1 rokkit launcha и 1 close combat weapon.</li> </ul>
+ca4b3752|<p>В начале шага объявления боевых построений этот отряд можно разделить на два отряда по пять моделей (запиши, какие модели в каком новом отряде. Если у делимого отряда есть 1 bomb squig и/или 1 distraction grot, только один из новых отрядов может использовать эту способность в битве — запиши, какой).</p>
+247d0410|<p>Вражеские отряды не могут использовать стратагему Fire Overwatch, чтобы стрелять по этому отряду.</p>
+45e9af4f|<p>Один раз за битву, в фазе стрельбы противника, перед спасброском модели этого отряда он может выпустить distraction grot. Тогда до конца фазы модели этого отряда имеют инвульнерабельный спасбросок 5+.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Distraction Grot рядом с отрядом и убери его, когда отряд использует эту способность.</em></p>
+456f645c|<ul> <li><strong>1 Spanner и 4 Lootas</strong> ИЛИ</li> <li><strong>2 Spanners и 8 Lootas</strong></li> </ul> <p><strong>Каждый Spanner вооружён:</strong> big shoota; close combat weapon. <strong>Каждый Loota вооружён:</strong> deffgun; close combat weapon.</p>
+afddef22|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1. Если цель в пределах досягаемости маркера цели, вместо этого ты можешь перебросить бросок на попадание.</p>
+7535a3c2|<ul> <li><strong>2-6 Meganobz</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> kustom shoota; power klaw.</p>
+589e90d8|<ul> <li>Любое количество моделей может заменить kustom shoota и power klaw на одно из следующего: ◦ 1 kombi-weapon и 1 power klaw ◦ 1 kombi-weapon и 1 killsaw ◦ 1 kustom shoota и 1 killsaw ◦ 1 killsaw и 1 power klaw ◦ 1 twin killsaws</li> </ul>
+9a8430ee|<p>Пока Waaagh! активен для твоей армии, модели этого отряда имеют способность Feel No Pain 5+.</p>
+12eae728|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>4-9 Nobz</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> slugga; big choppa.</p>
+3dda6555|<ul> <li>Любое количество моделей может заменить big choppa на 1 power klaw каждая.</li> </ul>
+29cf8f33|<ul> <li>Любое количество моделей может заменить slugga и big choppa на 1 kombi-weapon и 1 close combat weapon каждая.</li> </ul>
+f55675d5|<ul> <li>На каждые 5 моделей отряд может получить 1 ammo runt.</li> </ul>
+916ab685|<p>Пока этот отряд возглавляет модель <strong>WARBOSS</strong>, каждый раз, когда его атакуют, если Сила атаки больше Стойкости этого отряда, вычитай 1 из броска на ранение.</p>
+58951331|<p>Один раз за битву за каждый ammo runt этого отряда, когда он выбран для стрельбы, он может использовать эту способность. Тогда до конца фазы стрелковое оружие его моделей имеет способность <strong>[LETHAL HITS]</strong>.</p> <p><em><strong>Примечание разработчиков</strong>: положи рядом с отрядом соответствующее число жетонов Ammo Runt и убирай по одному при каждом использовании.</em></p>
+4e5facee|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>4-9 Stormboyz</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> slugga; choppa.</p>
+82a2d6f8|<ul> <li>Choppa Boss Nob можно заменить на 1 power klaw.</li> </ul>
+76e289e3|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>5 Tankbustas</strong></li> </ul> <p><strong>Boss Nob вооружён</strong>: 2 rokkit pistols; choppa. <strong>Каждый Tankbusta вооружён</strong>: rokkit launcha; close combat weapon.</p>
+3d752a7f|<p>Boss Nob: 40 мм; Tankbustas: 32 мм</p>
+4bbb2805|<ul> <li>Один Tankbusta может получить одно из следующего: ◦ 1 pulsa rokkit ◦ 1 дополнительный rokkit launcha</li> </ul>
+54c50535|<ul> <li>Один из rokkit pistols Boss Nob можно заменить на 1 smash hammer.</li> </ul>
+b745c0f0|<p>Если отряд <strong>CHARACTER</strong> твоей армии со способностью Leader может быть присоединён к отряду <strong>LOOTAS</strong>, вместо этого его можно присоединить к этому отряду.</p>
+251ff53f|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по отряду <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+9a64d764|<p>Один раз за битву, когда отряд носителя выбран для стрельбы в твоей фазе стрельбы, носитель может использовать pulsa rokkit. Тогда до конца фазы улучши Силу и Бронебойность стрелкового оружия моделей отряда носителя на 1.</p>
+51eb3bb1|<ul> <li><strong>1 Blitza-bommer</strong></li> </ul> <p><strong>Модель вооружена:</strong> big shoota; twin supa-shoota; armoured hull.</p>
+fa7a2c40|<p>Каждый раз, когда эта модель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым она прошла, и бросить один D6: на 4+ он получает D6 смертельных ран.</p>
+ec866f64|<ul> <li><strong>1 Burna-bommer</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin big shoota; twin supa-shoota; armoured hull.</p>
+5860de82|<ul> <li>Эта модель может получить 1 skorcha missile rack.</li> </ul>
+1d13c265|<ul> <li><strong>1 Dakkajet</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 twin supa-shootas; armoured hull.</p>
+6813db75|<ul> <li>Эта модель может получить 1 дополнительный twin supa-shoota.</li> </ul>
+9a8694c1|<p>Каждый раз, когда эта модель совершает стрелковую атаку, каждое успешное попадание — критическое попадание.</p>
+3705a808|<ul> <li><strong>1 Wazbom Blastajet</strong></li> </ul> <p><strong>Модель вооружена:</strong> smasha gun; twin wazbom mega-kannon; armoured hull.</p>
+17f98641|<ul> <li>Twin wazbom mega-kannon этой модели можно заменить на 1 twin tellyport mega-blasta.</li> </ul>
+013cf978|<ul> <li>Эта модель может получить 1 blastajet force field.</li> </ul>
+d943da3a|<ul> <li>Эта модель может получить 1 twin supa-shoota.</li> </ul>
+d904f0d1|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, который не может <strong>FLY</strong>, перебрасывай бросок на попадание, равный 1.</p>
+14ec7c40|<p>Носитель имеет инвульнерабельный спасбросок 4+, но теряет ключевое слово <strong>GRENADES</strong>.</p>
+4f176206|<p>Пока у этой модели осталось 1-10 ран, вычитай 6 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+c1f7e6b3|<ul> <li><strong>1 Gargantuan Squiggoth</strong></li> </ul> <p><strong>Модель вооружена:</strong> huge tusks.</p>
+c2791c07|<p>Эта модель может получить одно из следующего: ◦ 1 kannon ◦ 1 supa-kannon</p>
+b5276f2c|<p>Вместимость этой модели — 20 моделей <strong>ORKS INFANTRY</strong>. Каждая модель <strong>MEGA ARMOUR</strong> или <strong>JUMP PACK</strong> занимает место 2 моделей. <strong>GHAZGHKULL THRAKA</strong> занимает место 18 моделей. Если у этой модели есть supa-kannon, её вместимость — 15 моделей <strong>ORKS INFANTRY</strong>.</p>
+f4e8ca26|<p>Пока у этой модели осталось 1-7 ран, вычитай 4 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+09f95d2c|<ul> <li><strong>1 Gorkanaut</strong></li> </ul> <p><strong>Модель вооружена:</strong> deffstorm mega-shoota; 2 rokkit launchas; skorcha; 2 twin big shootas; klaw of Gork.</p>
+0b087367|<p>Вместимость этой модели — 12 моделей <strong>ORKS INFANTRY</strong>. Каждая модель <strong>MEGA ARMOUR</strong> или <strong>JUMP PACK</strong> занимает место 2 моделей. Она не может перевозить <strong>GHAZGHKULL THRAKA</strong>.</p>
+321767c4|<p>Каждый раз, когда эта модель делает обычное движение, рывок или отступление, она может перемещаться над вражескими моделями (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) и элементами местности высотой 4" или меньше, как будто их нет.</p>
+4878b172|<p>Каждый раз, когда эта модель совершает атаку ближнего боя, если Waaagh! активен для твоей армии, прибавляй 1 к броску на попадание.</p>
+77f0c6c8|<p>Пока у этой модели осталось 1-7 ран, вычитай 4 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+e04beb58|<ul> <li><strong>1 Morkanaut</strong></li> </ul> <p><strong>Модель вооружена:</strong> kustom mega-blasta; kustom mega-zappa; 2 rokkit launchas; 2 twin big shootas; klaw of Mork.</p>
+a3022977|<p>Вместимость этой модели — 12 моделей <strong>ORKS INFANTRY</strong> (кроме <strong>GHAZGHKULL THRAKA</strong>). Каждая модель <strong>MEGA ARMOUR</strong> или <strong>JUMP PACK</strong> занимает место 2 моделей.</p>
+69fab96f|<p>Каждый раз, когда эта модель совершает стрелковую атаку, если Waaagh! активен для твоей армии, прибавляй 1 к броску на попадание.</p>
+e716512e|<ul> <li><strong>1 Stompa</strong></li> </ul> <p><strong>Модель вооружена:</strong> 3 big shootas; deffkannon; skorcha; supa-gatler; supa-rokkits; twin big shoota; mega-choppa.</p>
+8299b8fd|<p>Вместимость этой модели — 22 модели <strong>ORKS INFANTRY</strong>. Каждая модель <strong>MEGA ARMOUR</strong> или <strong>JUMP PACK</strong> занимает место 2 моделей. Модель <strong>GHAZGHKULL THRAKA</strong> занимает место 15 моделей.</p>
+0b2e16b7|<p>Пока дружественный отряд <strong>ORKS</strong> в пределах 12" от этой модели, каждый раз, когда он проходит проверку боевого шока, прибавляй 1 к проверке.</p>
+f67230a2|<ul> <li><strong>1 Trukk</strong></li> </ul> <p><strong>Модель вооружена:</strong> big shoota; spiked wheels.</p>
+7ddca718|<ul> <li>Эта модель может получить 1 wreckin’ ball.</li> </ul>
+251178aa|<p>Вместимость этой модели — 12 моделей <strong>ORKS INFANTRY</strong>. Каждая модель <strong>MEGA ARMOUR</strong> занимает место 2 моделей. Она не может перевозить модели <strong>JUMP PACK</strong> и <strong>GHAZGHKULL THRAKA</strong>.</p>

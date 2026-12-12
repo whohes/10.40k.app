@@ -1,0 +1,64 @@
+342adb2e|<ul> <li>Эта модель может получить 2 hurricane bolters.</li> </ul>
+4d4d4567|<ul> <li>Typhoon missile launcher этой модели можно заменить на одно из следующего: ◦ 1 twin heavy bolter ◦ 1 twin multi-melta</li> </ul>
+cc9fc532|<ul> <li>Twin assault cannon этой модели можно заменить на одно из следующего: ◦ 1 twin heavy plasma cannon ◦ 1 twin lascannon</li> </ul>
+b8532963|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong> и 1 модель <strong>DREADNOUGHT</strong>. Каждая модель <strong>JUMP PACK</strong>, <strong>WULFEN</strong>, <strong>GRAVIS</strong> или <strong>TERMINATOR</strong> занимает место 2 моделей, а каждая модель <strong>CENTURION</strong> — место 3 моделей.</p>
+05071fd1|<ul> <li><strong>1 Stormtalon Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> skyhammer missile launcher; twin assault cannon; armoured hull.</p>
+dd3faab0|<ul> <li>Skyhammer missile launcher этой модели можно заменить на одно из следующего: ◦ 1 twin heavy bolter ◦ 1 twin lascannon ◦ 1 typhoon missile launcher</li> </ul>
+f6649ceb|<p>Пока у этой модели осталось 1-10 ран, каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+da397619|<ul> <li><strong>1 Thunderhawk Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; Thunderhawk heavy cannon; 4 twin heavy bolters; armoured hull; Thunderhawk cluster bombs.</p>
+703fa124|<ul> <li>Thunderhawk cluster bombs этой модели можно заменить на 1 hellstrike missile battery.</li> </ul>
+2ad392b5|<ul> <li>Thunderhawk heavy cannon этой модели можно заменить на 1 turbo-laser destructor.</li> </ul>
+60288996|<p>Вместимость этой модели — 30 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong> или <strong>ADEPTUS ASTARTES MOUNTED</strong>. Каждая модель <strong>JUMP PACK</strong>, <strong>WULFEN</strong>, <strong>GRAVIS</strong> или <strong>TERMINATOR</strong> занимает место 2 моделей. Каждая модель <strong>CENTURION</strong> — место 3 моделей. Каждая модель <strong>MOUNTED</strong> — место 4 моделей.</p>
+f4029ca8|<p>Каждый раз, когда отряд со способностью Deep Strike высаживается из этой модели после её обычного движения, он всё ещё может объявить чардж в этом ходу.</p>
+14d010d6|<p>Каждый раз, когда носитель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым он пролетел, и бросить шесть D6: за каждый результат 3+ этот отряд получает 1 смертельную рану.</p>
+bb9f9e67|<ul> <li><strong>1 Astraeus</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Astraeus las-rippers; ironhail heavy stubber; storm bolter; twin heavy bolter; twin macro-accelerator cannon; armoured hull.</p>
+252ff98f|<ul> <li>2 Astraeus las-rippers этой модели можно заменить на 2 plasma eradicators.</li> </ul>
+1de3b05d|<ul> <li>Twin heavy bolter этой модели можно заменить на 1 twin lascannon.</li> </ul>
+94983ade|<ul> <li>Эта модель может получить 1 ironhail heavy stubber.</li> </ul>
+450410d3|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому в этой фазе попала одна или несколько атак её twin macro-accelerator cannon. До начала твоего следующего хода, пока эта модель на поле боя, этот отряд подавлен. Каждый раз, когда модель подавленного отряда атакует, вычитай 1 из броска на попадание.</p>
+0e29f27f|<ul> <li><strong>1 Drop Pod</strong></li> </ul>
+a536a134|<p><em>Корпусом этой модели считаются только выделенные части. Модели можно выставлять или заканчивать движение на любой части этой модели, не выделенной красным. Если при уничтожении этой модели на её невыделенных частях стоят модели, после её удаления поставь их на поле боя как можно ближе к исходному положению.</em></p>
+cabb36f0|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong>. Она не может перевозить модели <strong>CENTURION</strong>, <strong>GRAVIS</strong>, <strong>JUMP PACK</strong>, <strong>WULFEN</strong> или <strong>TERMINATOR</strong>.</p>
+6cff2bfa|<p>Когда этот отряд выставлен на поле боя и все отряды внутри высадились, до конца битвы в этот <strong>TRANSPORT</strong> нельзя садиться.</p>
+2f8487f3|<p>Эта модель должна начинать битву в резервах и может быть выставлена на шаге подкреплений твоей первой, второй или третьей фазы движения, независимо от правил миссии. Отряды внутри должны высадиться сразу после её выставления, и их нужно выставить дальше 9" от всех вражеских моделей.</p>
+c918a5b5|<p>Каждый раз, когда отряд высаживается из этой модели после её выставления на поле боя, он всё ещё может объявить чардж в этом ходу.</p>
+66f87768|<ul> <li><strong>1 Impulsor</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 storm bolters; armoured hull.</p>
+5c71e0d4|<ul> <li>2 storm bolters этой модели можно заменить на 2 fragstorm grenade launchers.</li> </ul>
+de66d081|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 bellicatus missile array ◦ 1 ironhail skytalon array ◦ 1 orbital comms array ◦ 1 shield dome</li> </ul>
+bd35738a|<p>Вместимость этой модели — 7 моделей <strong>TACTICUS</strong> или <strong>PHOBOS INFANTRY</strong>. Она не может перевозить модели <strong>JUMP PACK</strong>.</p>
+ea814821|<p>Отряды могут высаживаться из этого <strong>TRANSPORT</strong> после его рывка. Такие отряды считаются сделавшими обычное движение и не могут объявлять чардж в этом ходу.</p>
+1995e3c3|<p>Пока дружественный отряд <strong>ADEPTUS ASTARTES</strong> в пределах 6" от носителя, каждый раз, когда ты выбираешь этот отряд целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+c0d142d4|<ul> <li><strong>1 Razorback</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin heavy bolter; armoured tracks.</p>
+1c3cf29a|<p>Вместимость этой модели — 6 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong>. Она не может перевозить модели <strong>JUMP PACK</strong>, <strong>WULFEN</strong>, <strong>PHOBOS</strong>, <strong>GRAVIS</strong>, <strong>CENTURION</strong>, <strong>TERMINATOR</strong> или <strong>TACTICUS</strong> (кроме моделей <strong>TACTICUS CHARACTER</strong>, начавших битву присоединёнными к отряду не-<strong>TACTICUS</strong>).</p>
+12deeb55|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда дружественная модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот отряд, ты можешь перебросить бросок на ранение.</p>
+4ead7275|<ul> <li><strong>1 Rhino</strong></li> </ul> <p><strong>Модель вооружена:</strong> storm bolter; armoured tracks.</p>
+c5c5e130|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong>. Она не может перевозить модели <strong>JUMP PACK</strong>, <strong>WULFEN</strong>, <strong>PHOBOS</strong>, <strong>GRAVIS</strong>, <strong>CENTURION</strong>, <strong>TERMINATOR</strong> или <strong>TACTICUS</strong> (кроме моделей <strong>TACTICUS CHARACTER</strong>, начавших битву присоединёнными к отряду не-<strong>TACTICUS</strong>).</p>
+7e3f2093|<p>В конце твоей командной фазы эта модель восстанавливает 1 потерянную рану.</p>
+276c0f77|<ul> <li><strong>1 Ballistus Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> Ballistus missile launcher; Ballistus lascannon; twin storm bolter; armoured feet.</p>
+0d4e6895|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, который не ниже половины численности (Below Half-strength), ты можешь перебросить бросок на попадание.</p>
+b8102a6a|<ul> <li><strong>1 Brutalis Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin Icarus ironhail heavy stubber; twin heavy bolter; Brutalis bolt rifles; Brutalis fists.</p>
+3b2438d0|<ul> <li>Twin heavy bolter этой модели можно заменить на 1 twin multi-melta.</li> </ul>
+6f0744ef|<ul> <li>Brutalis fists и Brutalis bolt rifles этой модели можно заменить на 1 Brutalis talons.</li> </ul>
+ed93f23e|<p>Каждый раз, когда эта модель заканчивает движение чарджа, выбери один вражеский отряд в её зоне ближнего боя и брось один D6: на 2-3 он получает D3 смертельных ран; на 4-5 — 3 смертельные раны; на 6 — D3+3 смертельных ран.</p>
+77e394bf|<ul> <li><strong>1 Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> assault cannon; storm bolter; Dreadnought combat weapon.</p>
+a4bbb0b8|<ul> <li>Assault cannon этой модели можно заменить на одно из следующего: ◦ 1 heavy plasma cannon ◦ 1 multi-melta ◦ 1 twin lascannon</li> </ul>
+3fdd5d50|<ul> <li>Dreadnought combat weapon и storm bolter этой модели можно заменить на одно из следующего: ◦ 1 missile launcher и 1 close combat weapon ◦ 1 heavy flamer и 1 Dreadnought combat weapon</li> </ul>
+77169e66|<p>Пока дружественный отряд <strong>ADEPTUS ASTARTES INFANTRY</strong> в пределах 6" от этой модели, каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1.</p>
+477e539c|<ul> <li><strong>1-2 Firestrike Servo-turrets</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> twin Firestrike las-talon; close combat weapon.</p>
+4f32ae55|<ul> <li>Любое количество моделей может заменить twin Firestrike las-talon на 1 twin Firestrike autocannon.</li> </ul>
+26f6d26a|<p>Каждый раз, когда ты выбираешь этот отряд для стратагемы Fire Overwatch, при её разрешении попадания засчитываются на немодифицированных бросках 4+.</p>
+ecc978ca|<ul> <li><strong>1 Gladiator Lancer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Lancer laser destroyer; 2 storm bolters; armoured hull.</p>
+20d38c2f|<ul> <li>Эта модель может получить 1 Icarus rocket pod.</li> </ul>
+2505ed5c|<ul> <li><strong>1 Gladiator Reaper</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 tempest bolters; twin heavy onslaught gatling cannon; armoured hull.</p>
+7480c062|<p>Twin heavy onslaught gatling cannon этой модели имеет способность <strong>[SUSTAINED HITS 2]</strong> при атаке отрядов <strong>INFANTRY</strong>.</p>
+4c84b5e6|<ul> <li><strong>1 Gladiator Valiant</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 multi-meltas; twin las-talon; armoured hull.</p>
+83d952d4|<p>Каждый раз, когда эта модель атакует twin las-talon ближайший допустимый отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание.</p>
+4a7c7615|<ul> <li><strong>1 Hammerfall Bunker</strong></li> </ul> <p><strong>Модель вооружена:</strong> Hammerfall heavy bolter array; Hammerfall missile launcher.</p>
+95d5a4ad|<ul> <li>Hammerfall heavy bolter array этой модели можно заменить на 1 Hammerfall heavy flamer array.</li> </ul>
+99b96c25|<p>Ты можешь выбирать эту <strong>FORTIFICATION</strong> целью стратагемы Fire Overwatch за 0CP, даже если в этом ходу уже выбирал ею другой отряд. Эту <strong>FORTIFICATION</strong> можно выбрать целью этой стратагемы только один раз за ход.</p>
+ceced39f|<ul> <li><strong>1 Invictor Tactical Warsuit</strong></li> </ul> <p><strong>Модель вооружена:</strong> fragstorm grenade launcher; heavy bolter; incendium cannon; twin ironhail heavy stubber; Invictor fist.</p>
+c3a85b98|<ul> <li>Incendium cannon этой модели можно заменить на 1 twin ironhail autocannon.</li> </ul>
+8a18f16e|<p>Один раз за ход, в фазе стрельбы противника, когда дружественный отряд <strong>ADEPTUS ASTARTES PHOBOS INFANTRY</strong> в пределах 6" от этой модели выбран целью атаки, эта модель может использовать эту способность. Тогда после того как отряд вражеской модели закончит атаки, эта модель может стрелять, как если бы была твоя фаза стрельбы, но только по этому вражескому отряду (и только если он допустимая цель).</p>
+79266f8d|<ul> <li><strong>1 Land Raider</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin heavy bolter; 2 godhammer lascannons; armoured tracks.</p>
+d3ad7911|<ul> <li>Эта модель может получить 1 multi-melta.</li> </ul>
+5ba88dba|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS ASTARTES INFANTRY</strong>. Каждая модель <strong>JUMP PACK</strong>, <strong>WULFEN</strong>, <strong>GRAVIS</strong> или <strong>TERMINATOR</strong> занимает место 2 моделей, а каждая модель <strong>CENTURION</strong> — место 3 моделей.</p>

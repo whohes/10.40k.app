@@ -1,0 +1,72 @@
+83c159eb|<ul> <li>Любое количество моделей может заменить repeater cannon на 1 tanglecannon каждая.</li> </ul>
+ad980d29|<p>Один раз за ход, в фазе стрельбы противника, когда дружественный отряд <strong>KROOT INFANTRY</strong> в пределах 6" от этого отряда выбран целью атаки, один отряд твоей армии с этой способностью может её использовать. Тогда, после того как вражеский отряд закончил атаки, отряд с этой способностью может выстрелить, как в твоей фазе стрельбы, но только по этому вражескому отряду (и только если он допустимая цель).</p>
+e7dba2f5|<ul> <li><strong>1 Long-quill</strong></li> <li><strong>9-19 Kroot Carnivores</strong></li> </ul> <p><strong>Long-quill вооружён:</strong> Kroot pistol; Kroot rifle; close combat weapon. <strong>Каждый Kroot Carnivore вооружён:</strong> Kroot rifle; close combat weapon.</p>
+004b75f0|<ul> <li>На каждые 10 моделей в отряде Kroot rifle одного Kroot Carnivore можно заменить на 1 Tanglebomb launcher.</li> </ul>
+ecf2eaae|<ul> <li>Kroot rifle Long-quill можно заменить на 1 Kroot carbine.</li> </ul>
+ee38a109|<p>Если исходная начальная численность этого отряда 20, к нему можно присоединить до двух лидеров вместо одного, если они не одинаковые (например, нельзя присоединить двух <strong>WAR SHAPERS</strong>). Тогда, если этот отряд уничтожен, присоединённые лидеры становятся отдельными отрядами со своей изначальной исходной численностью.</p>
+6d24ffe8|<ul> <li><strong>1 Kroot Kill-broker</strong></li> <li><strong>9 Kroot Farstalkers</strong></li> <li><strong>2 Kroot Hounds</strong></li> </ul> <p><strong>Kroot Kill-broker вооружён:</strong> Farstalker firearm; Kroot pistol; ritual blade. <strong>Каждый Kroot Farstalker вооружён:</strong> Farstalker firearm; Kroot pistol; close combat weapon. <strong>Каждый Kroot Hound вооружён:</strong> ripping fangs.</p>
+38f3d343|<p>Kroot Kill-broker: 32 мм; остальные модели: 28,5 мм</p>
+a1baa696|<ul> <li>Farstalker firearm Kroot Kill-broker можно заменить на 1 T’au-tech rifle.</li> </ul>
+70583571|<ul> <li>Farstalker firearm 1 Kroot Farstalker можно заменить на одно из следующего: ◦ 1 Dvorgite skinner ◦ 1 Londaxi tribalest</li> </ul>
+90fc16da|<ul> <li>1 Kroot Farstalker с Farstalker firearm может получить 1 Pech’ra.</li> </ul>
+ed513e04|<p>Стрелковое оружие отряда носителя имеет способность <strong>[IGNORES COVER]</strong>.</p>
+1b754c06|<ul> <li><strong>5-10 Kroot Hounds</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> ripping fangs.</p>
+10b6e385|<p>В начале твоей командной фазы, если этот отряд в пределах 6" от одного или нескольких дружественных отрядов <strong>KROOT INFANTRY</strong>, до конца хода он может объявлять чардж в ходу, в котором сделал рывок.</p>
+7eb66be2|<p>Пока этот отряд в пределах 12" от одной или нескольких дружественных моделей <strong>KROOT CHARACTER</strong>, Контроль целей его моделей — 1.</p>
+31077d9c|<ul> <li><strong>1 Pathfinder Shas’ui</strong></li> <li><strong>9 Pathfinders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> pulse carbine; pulse pistol; close combat weapon.</p>
+db981256|<ul> <li>До 3 Pathfinders могут заменить pulse carbine на одно из следующего: ◦ 1 ion rifle ◦ 1 rail rifle</li> </ul>
+ca8dc198|<ul> <li>1 модель этого отряда с pulse carbine может получить 1 semi-automatic grenade launcher. Pulse carbine этой модели нельзя заменить.</li> </ul>
+1548ce3f|<ul> <li>Pathfinder Shas’ui может получить одно из следующего: ◦ 1 grav-inhibitor drone ◦ 1 pulse accelerator drone ◦ 1 recon drone</li> </ul>
+d5a87c9d|<ul> <li>Pathfinder Shas’ui может получить до двух из следующего, можно повторять: ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+00071edf|<p>Каждый раз, когда модель этого отряда атакует свой Обнаруженный отряд, улучшай Навык стрельбы атаки на 1, и атака имеет способность <strong>[IGNORES COVER]</strong>.</p>
+b51f0567|<p>Носитель вооружён 1 drone burst cannon, а отряд носителя имеет способность Infiltrators.</p>
+f5fe4ee1|<p>Прибавь 6" к Дальности pulse carbines моделей отряда носителя.</p>
+51117ea8|<p>Каждый раз, когда вражеский отряд выбирает отряд носителя целью чарджа, вычитай 2 из броска на чардж (не суммируется с другими отрицательными модификаторами этого броска).</p>
+9da7dc6e|<ul> <li><strong>1 Stealth Shas’vre</strong></li> <li><strong>4 Stealth Shas’ui</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> burst cannon; battlesuit fists.</p>
+6930f410|<ul> <li>Stealth Shas’vre может получить 1 gun drone.</li> </ul>
+2778f038|<ul> <li>Stealth Shas’vre может получить 1 marker drone.</li> </ul>
+5b581860|<ul> <li>2 модели могут заменить burst cannon на 1 fusion blaster каждая.</li> </ul>
+f553229e|<ul> <li>1 Stealth Shas’ui может получить 1 homing beacon.</li> </ul>
+d0b7c0fb|<ul> <li>Stealth Shas’vre может получить 1 pulse pistol.</li> </ul>
+7f7a455c|<p>Каждый раз, когда этот отряд — наблюдатель, до конца фазы каждый раз, когда модель Наводимого отряда совершает стрелковую атаку по их Обнаруженному отряду, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</p>
+f43f0bc1|<p>Один раз за битву ты можешь использовать стратагему Rapid Ingress за 0CP. Цель нужно выставить в пределах 3" от отряда носителя и дальше 9" от всех вражеских отрядов.</p> <p><strong>Примечание разработчиков:</strong> <em>положи жетон Homing Beacon рядом с отрядом и убери его после использования способности.</em></p>
+62bfdd6e|<ul> <li><strong>1 Vespid Strain Leader</strong></li> <li><strong>4-9 Vespid Stingwings</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> neutron blaster; Stingwing claws.</p>
+19b1974e|<ul> <li>Если в отряде 10 моделей: ◦ Vespid Strain Leader может получить 1 Oversight Drone. ◦ 1 Vespid Stingwing может заменить neutron blaster на 1 T’au flamer. ◦ 1 Vespid Stingwing может заменить neutron blaster на 1 neutron grenade launcher. ◦ 1 Vespid Stingwing может заменить neutron blaster на 1 neutron rail rifle.</li> </ul>
+4f0069bc|<p>Один раз за битву, когда отряд носителя выбран для стрельбы, до конца фазы стрелковое оружие моделей этого отряда имеет способность <strong>[IGNORES COVER]</strong>.</p> <p><strong>Примечание разработчиков:</strong> <em>положи жетон Oversight Drone рядом с носителем и убери его после использования способности.</em></p>
+07d949ac|<ul> <li><strong>1 Tiger Shark</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 burst cannons; 2 missile pods; twin heavy rail cannon; armoured hull.</p>
+e55ea59c|<ul> <li>Эта модель может получить до 6 seeker missiles.</li> </ul>
+e2cf32ca|<ul> <li>2 burst cannons этой модели можно заменить на 2 cyclic ion blasters.</li> </ul>
+aac1fb01|<p>Twin heavy rail cannon и seeker missiles этой модели имеют способность <strong>[ANTI-TITANIC 3+]</strong> при атаке отряда в пределах половины дальности.</p>
+208497fd|<p>Пока у этой модели осталось 1-20 ран, каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+ae8e107d|<ul> <li><strong>1 Manta</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 heavy rail cannons; 6 ion cannons; 2 long-barrelled burst cannon arrays; 2 missile pods; 10 seeker missiles; armoured hull.</p>
+5065256d|<p>Вместимость этой модели — всё следующее одновременно:</p> <ul> <li>200 моделей <strong>T’AU EMPIRE INFANTRY</strong> или <strong>TACTICAL DRONE</strong></li> <li>4 модели <strong>DEVILFISH</strong>, <strong>SKY RAY GUNSHIP</strong> или <strong>HAMMERHEAD</strong></li> <li>8 моделей <strong>BATTLESUIT</strong> с Ранами 9 или меньше</li> </ul>
+00246325|<ul> <li><strong>1 Razorshark Strike Fighter</strong></li> </ul> <p><strong>Модель вооружена:</strong> accelerator burst cannon; quad ion turret; 2 seeker missiles; armoured hull.</p>
+b2c68f7a|<ul> <li>Accelerator burst cannon этой модели можно заменить на 1 missile pod.</li> </ul>
+5b5e088e|<p>Каждый раз, когда эта модель совершает стрелковую атаку по вражескому отряду, который не может <strong>FLY</strong>, прибавляй 1 к броску на попадание.</p>
+ee8f852d|<ul> <li><strong>1 Sun Shark Bomber</strong></li> </ul> <p><strong>Модель вооружена:</strong> missile pod; 2 seeker missiles; 2 twin ion rifles; armoured hull.</p>
+82b0b4cc|<ul> <li>Missile pod этой модели можно заменить на 1 twin missile pod.</li> </ul>
+ddcb8988|<p>Каждый раз, когда эта модель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым она прошла, и бросить шесть D6: за каждый результат 4+ он получает 1 смертельную рану.</p>
+3399bbea|<ul> <li><strong>1 Tiger Shark</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 burst cannons; 2 ion cannons; 2 missile pods; armoured hull; transport bay.</p>
+0438cca5|<p>■2 burst cannons этой модели можно заменить на 2 cyclic ion blasters.</p>
+4cecb86a|<ul> <li>Transport bay этой модели можно заменить на 2 skyspear missile racks.</li> </ul>
+d524816f|<ul> <li>2 ion cannons этой модели можно заменить на одно из следующего: ◦ 2 swiftstrike burst cannons ◦ 2 swiftstrike railguns</li> </ul>
+ca00660a|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, не умеющий <strong>FLY</strong>, по которому попала одна или несколько из этих атак. Он должен пройти проверку боевого шока.</p>
+8a19feaa|<p>Носитель имеет ключевое слово <strong>TRANSPORT</strong> и вместимость 12 моделей <strong>TACTICAL DRONES</strong>.</p>
+1026359a|<p>Пока у этой модели осталось 1-5 ран, вычитай 3 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+54b93487|<ul> <li><strong>1 Stormsurge</strong></li> </ul> <p><strong>Модель вооружена:</strong> cluster rocket system; destroyer missiles; pulse driver cannon; 2 twin smart missile system; twin T’au flamer; thunderous footfalls.</p>
+4faf7778|<ul> <li>Pulse driver cannon этой модели можно заменить на 1 pulse blast cannon.</li> </ul>
+d7ee830f|<ul> <li>Twin T’au flamer этой модели можно заменить на одно из следующего: ◦ 1 twin airbursting fragmentation projector ◦ 1 twin burst cannon</li> </ul>
+34fb46b5|<p>Каждый раз, когда эта модель совершает стрелковую атаку, ты можешь игнорировать любые модификаторы броска на попадание.</p>
+db50786b|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду <strong>TITANIC</strong> или <strong>TOWERING</strong>, ты можешь перебросить бросок на попадание.</p>
+58af277f|<ul> <li><strong>1 Ta’unar Supremacy Armour</strong></li> </ul> <p><strong>Модель вооружена:</strong> 4 burst cannons; fusion eradicator; 3 pulse ordnance drivers; 4 smart missile systems; tri-axis ion cannon; crushing feet.</p>
+ee84910c|<ul> <li>Fusion eradicator этой модели можно заменить на 1 tri-axis ion cannon.</li> </ul>
+8cffeac4|<ul> <li>Tri-axis ion cannon этой модели можно заменить на 1 fusion eradicator.</li> </ul>
+7eb2c35e|<ul> <li>3 pulse ordnance drivers этой модели можно заменить на одно из следующего: ◦ 2 nexus missile launchers ◦ 1 heavy rail cannon array и 1 fragmentation cluster shell launcher</li> </ul>
+73b1399a|<p>Пока эта модель — Наводимый отряд, каждый раз, когда она атакует свой Обнаруженный отряд, перебрасывай бросок на попадание, равный 1.</p>
+d7103072|<ul> <li><strong>1 Devilfish</strong></li> </ul> <p><strong>Модель вооружена:</strong> accelerator burst cannon; 2 twin pulse carbines; armoured hull.</p>
+5c87e12f|<ul> <li>Эта модель может получить до 2 seeker missiles.</li> </ul>
+11939f55|<ul> <li>2 twin pulse carbines этой модели можно заменить на 2 smart missile systems.</li> </ul>
+3b39c998|<p>Вместимость этой модели — 12 моделей <strong>T’AU EMPIRE INFANTRY</strong>. Она не может перевозить модели <strong>BATTLESUIT</strong>, <strong>KROOT</strong> и <strong>VESPID STINGWINGS</strong>.</p>
+fa7e2687|<ul> <li><strong>1 Broadside Shas’vre</strong></li> <li><strong>0-2 Broadside Shas’ui</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy rail rifle; crushing bulk.</p>
+97bb8df5|<ul> <li>Любое количество моделей может заменить heavy rail rifle на 1 high-yield missile pods каждая.</li> </ul>
+30709df4|<ul> <li> <p>Любое количество моделей может получить до двух из следующего, без повторов: ◦ 1 seeker missile ◦ 1 twin plasma rifle* ◦ 1 twin smart missile system* ◦ 1 weapon support system</p> </li> <li> <p>Ни одна модель не может иметь одновременно twin plasma rifle и twin smart missile system.</p> </li> </ul>

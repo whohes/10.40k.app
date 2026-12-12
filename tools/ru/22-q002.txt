@@ -1,0 +1,61 @@
+587bfe2d|<ul> <li>На каждые 10 моделей отряда 1 Jungle Fighter с lasgun может получить 1 vox-caster (lasgun этой модели нельзя заменить).</li> </ul>
+f4d7f8c9|<ul> <li>На каждые 5 моделей отряда lasgun одного Jungle Fighter можно заменить на 1 flamer.</li> </ul>
+3a297934|<p>Каждый раз, когда модель этого отряда совершает атаку в ближнем бою, если в этом ходу отряд сделал движение чарджа или был атакован чарджем, прибавляй 1 к броску на ранение.</p>
+19445bd7|<ul> <li><strong>1 Death Korps Watchmaster и 9 Death Korps Troopers</strong> ИЛИ</li> <li><strong>2 Death Korps Watchmasters и 18 Death Korps Troopers</strong></li> </ul> <p><strong>Каждый Death Korps Watchmaster вооружён:</strong> laspistol; chainsword. <strong>Каждый Death Korps Trooper вооружён:</strong> lasgun; close combat weapon.</p> <p><em>К этому отряду можно присоединить до двух лидеров, если не больше одного из них — отряд</em> <strong>COMMAND SQUAD</strong>. <em>В таком случае, если отряд телохранителей уничтожен, присоединённые лидеры становятся отдельными отрядами со своей исходной начальной численностью.</em></p>
+e7f0bb05|<ul> <li>Любое количество Death Korps Watchmasters может заменить laspistol и chainsword на 1 boltgun и 1 close combat weapon.</li> </ul>
+c6234da3|<ul> <li>Любое количество Death Korps Watchmasters может заменить chainsword на 1 power weapon.</li> </ul>
+a2bfe2ef|<ul> <li>На каждые 10 моделей отряда 1 Death Korps Trooper с lasgun может получить 1 vox-caster (lasgun этой модели нельзя заменить).**</li> </ul> <p>** Модель может взять только один из этих вариантов.</p>
+0f229914|<ul> <li> <p>На каждые 10 моделей отряда до 2 Death Korps Troopers могут заменить lasgun на одно из следующего*: ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 long-las ◦ 1 meltagun ◦ 1 plasma gun</p> </li> <li> <p>Нельзя выбирать один и тот же вариант больше одного раза на отряд, а если в отряде 20 моделей — больше двух раз.</p> </li> </ul>
+ee0d6bb7|<ul> <li>На каждые 10 моделей отряда 1 Death Korps Trooper с lasgun может получить 1 Death Korps medi-pack (lasgun этой модели нельзя заменить).**</li> </ul>
+75ddf947|<ul> <li>Любое количество Death Korps Watchmasters может заменить laspistol на одно из следующего: ◦ 1 bolt pistol ◦ 1 plasma pistol</li> </ul>
+d9c1a297|<p>Каждый раз, когда модель этого отряда атакует, прибавляй 1 к броску на попадание, если в отряде меньше моделей, чем начальная численность, и ещё 1 к броску на ранение, если отряд ниже половины численности (Below Half-strength).</p>
+6667908d|<p>В начале твоей командной фазы, если в отряде носителя меньше моделей, чем начальная численность, ты можешь вернуть в него до D3 уничтоженных Death Korps Troopers (если в отряде две модели с Death Korps medi‐pack — до D3+1).</p>
+fe900853|<ul> <li><strong>1 Rough Rider Sergeant</strong></li> <li><strong>4-9 Rough Riders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> lasgun; laspistol; hunting lance; steed’s hooves.</p>
+2c8a6582|<ul> <li>Rough Rider Sergeant может получить 1 power sabre.</li> </ul>
+a4e94770|<ul> <li>На каждые 5 моделей отряда hunting lance одной модели можно заменить на 1 goad lance.</li> </ul>
+2ec70aa1|<ul> <li><strong>1 Ridemaster</strong></li> <li><strong>4-9 Death Riders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Death Rider lascarbine; frag lance; power sabre; steed’s savage claws.</p>
+7dd40dc5|<p>Один раз за ход, когда вражеский отряд заканчивает обычное движение, рывок или отступление в пределах 9" от этого отряда, если этот отряд не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до 6".</p>
+6d7523d3|<ul> <li><strong>1 Artillery Team</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy mortar; lasgun; crew close combat weapons.</p>
+3ee3b86a|<ul> <li>Heavy mortar этой модели можно заменить на одно из следующего: ◦ 1 siege cannon ◦ 1 heavy quad launcher ◦ 1 multiple rocket launcher</li> </ul>
+7cf48eae|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если одна или несколько атак оружием Indirect Fire попали по вражескому отряду, этот отряд должен пройти проверку боевого шока (если по отряду <strong>INFANTRY</strong> попала одна или несколько атак multiple rocket launcher, он вычитает 1 из проверки).</p>
+235063f3|<ul> <li><strong>1 Bullgryn Bone ‘ead</strong></li> <li><strong>2-5 Bullgryns</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> grenadier gauntlet; close combat weapon; slabshield.</p>
+d8f088da|<ul> <li>Любое количество моделей может заменить slabshield на 1 brute shield.</li> </ul>
+c684d6a2|<ul> <li>Любое количество моделей может заменить grenadier gauntlet на 1 Bullgryn maul.</li> </ul>
+6737c80d|<p>Каждый раз, когда атака распределена на модель этого отряда, вычитай 1 из Урона этой атаки.</p>
+f239371c|<p>У носителя характеристика Ран равна 4.</p>
+964d7373|<ul> <li><strong>3 Heavy Weapons Teams</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy bolter; laspistol; weapons team close combat weapons.</p>
+d90f128f|<ul> <li>Любое количество моделей может заменить heavy bolter на одно из следующего: ◦ 1 autocannon ◦ 1 lascannon ◦ 1 missile launcher ◦ 1 mortar</li> </ul>
+ba2b2abd|<p>Внутри <strong>TRANSPORT</strong> каждая модель занимает место 2 моделей, а каждое её оружие считается оружием 2 моделей для способности Firing Deck.</p>
+6459c882|<p>Каждый раз, когда ты выбираешь этот отряд целью стратагемы Fire Overwatch, при её разыгрывании попадания засчитываются на немодифицированный бросок 5+, или 4+, если этот отряд в пределах 6" от одного или нескольких дружественных отрядов <strong>PLATOON</strong>.</p>
+d6406651|<ul> <li><strong>1 Recon Sergeant</strong></li> <li><strong>9 Recon Troopers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> lasgun; close combat weapon.</p>
+6117034e|<p>Один Recon Trooper может заменить lasgun на 1 autostubber.</p>
+283caeba|<p>Один Recon Trooper может заменить lasgun на одно из следующего:</p> <p>○ 1 plasma gun ○ 1 meltagun</p>
+3b9a5144|<p>До одного Recon Trooper может заменить lasgun на 1 long-las.</p>
+65814f36|<p>Один Recon Trooper с 1 lasgun может получить 1 vox-caster и 1 vox-relay beacon (lasgun этой модели нельзя заменить).</p>
+fae010a5|<p>Можно выбрать один из вариантов:</p> <p>○ До одного Recon Trooper может заменить lasgun на 1 long-las. ○ До двух Recon Troopers с lasgun могут образовать расчёт тяжёлого оружия. Тогда lasgun одной модели заменяется на 1 laspistol, а lasgun другой — на 1 missile launcher и 1 laspistol.</p>
+2cfba2ea|<p>Каждый раз, когда этому отряду отдают приказ, он действует, пока отряду не отдадут новый приказ, пока отряд не попадёт в боевой шок или до конца битвы (что наступит раньше).</p>
+241155db|<p>Способность снаряжения. Каждый раз, когда ты выбираешь отряд носителя целью стратагемы, брось один D6, прибавив 1, если в пределах 6" есть одна или несколько дружественных моделей <strong>Officer</strong>: на 5+ ты получаешь 1CP.</p>
+274304c1|<p>Способность снаряжения. В начале битвы ты можешь поставить для этого отряда один жетон Vox-relay Beacon в любом месте поля боя вне зоны расстановки противника. Пока дружественный отряд <strong>Astra Militarum Regiment</strong> в пределах 6" от этого жетона, отряды <strong>Officer</strong> твоей армии могут отдавать ему приказы так, будто они в пределах 6" от него. В конце каждой фазы, если вражеский отряд в пределах 1" от твоего жетона Vox-relay Beacon, жетон убирается с поля боя.</p>
+f817202a|<ul> <li><strong>3 Heavy Weapons Teams</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy bolter; lasgun; weapons team close combat weapons.</p>
+bc4f9a5e|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по отряду <strong>MONSTER</strong> или <strong>VEHICLE</strong>, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</p>
+ca04d1d9|<ul> <li><strong>2 Ordnance Teams</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> malleus rocket launcher; lasgun; laspistol; battery close combat weapons.</p>
+8308db2b|<ul> <li>Любое количество моделей может заменить malleus rocket launcher на одно из следующего: ◦ 1 bombast field gun ◦ 1 heavy lascannon</li> </ul>
+5c95cf78|<p>Пока на этот отряд действует приказ и в этом ходу он оставался на месте, всё оружие Heavy его моделей имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+2ee03009|<ul> <li><strong>1 Kasrkin Sergeant</strong></li> <li><strong>9 Kasrkin Troopers</strong></li> </ul> <p><strong>Kasrkin Sergeant вооружён:</strong> hot-shot laspistol; chainsword. <strong>Каждый Kasrkin Trooper вооружён:</strong> hot-shot lasgun; close combat weapon.</p>
+92c53ea0|<ul> <li>1 Kasrkin Trooper с hot-shot lasgun может получить 1 vox-caster (hot-shot lasgun этой модели нельзя заменить).</li> </ul>
+2ac577bf|<ul> <li>Hot-shot lasgun одного Kasrkin Trooper можно заменить на 1 hot-shot marksman rifle.</li> </ul>
+32f18d70|<ul> <li>Chainsword у Kasrkin Sergeant можно заменить на 1 power weapon.</li> </ul>
+f00ff4ae|<ul> <li> <p>До 4 Kasrkin Troopers могут заменить hot-shot lasgun на одно из следующего:* ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 hot-shot volley gun ◦ 1 meltagun ◦ 1 plasma gun</p> </li> <li> <p>Нельзя выбирать одно и то же оружие из этого списка больше двух раз на отряд</p> </li> </ul>
+a09b4057|<ul> <li>Hot-shot laspistol у Kasrkin Sergeant можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 plasma pistol</li> </ul>
+e1afa4b8|<ul> <li>Hot-shot lasgun одного Kasrkin Trooper можно заменить на 1 hot-shot laspistol и 1 melta mine.</li> </ul>
+06355041|<p>Один раз за боевой раунд, в начале любой фазы, ты можешь выбрать один приказ, который будет действовать на этот отряд до начала твоей следующей командной фазы, в дополнение к другим приказам, отданным ему моделью <strong>OFFICER</strong> в этом боевом раунде.</p>
+549ae3f9|<p>Один раз за битву, в начале любой фазы, ты можешь выбрать один вражеский отряд в пределах 3" от носителя и бросить один D6: на 2+ этот отряд получает D3 смертельных ран, а если это отряд <strong>VEHICLE</strong> — 2D3.</p>
+163847f9|<ul> <li><strong>1 Krieg Engineer Watchmaster</strong></li> <li><strong>4-9 Krieg Combat Engineers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> autopistol; trench club.</p>
+19c48450|<ul> <li>Любое количество моделей может заменить autopistol и trench club на 1 combat shotgun и 1 close combat weapon.</li> </ul>
+f3df16ed|<ul> <li>Autopistol у Krieg Engineer Watchmaster можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 hand flamer ◦ 1 plasma pistol</li> </ul>
+19b27710|<ul> <li>Autopistol и trench club одного Krieg Combat Engineer можно заменить на 1 flamer и 1 close combat weapon.</li> </ul>
+4c1f2fa9|<ul> <li>Trench club у Krieg Engineer Watchmaster можно заменить на одно из следующего: ◦ 1 chainsword ◦ 1 power weapon</li> </ul>
+6e385dac|<ul> <li>Autopistol и trench club одного Krieg Combat Engineer можно заменить на 1 autopistol, 1 remote mine и 1 close combat weapon.</li> </ul>
+1dd0ffd6|<p>Один раз за ход ты можешь выбрать этот отряд целью стратагемы Grenade за 0CP.</p>
+92fc697e|<p>Один раз за битву, в начале твоей фазы стрельбы, ты можешь выбрать один вражеский отряд в пределах 9" от носителя и видимый ему и бросить один D6: на 3+ этот отряд получает D3 смертельных ран, а если это отряд <strong>VEHICLE</strong> или <strong>FORTIFICATIONS</strong> — 2D3.</p> <p><strong>Примечание разработчиков:</strong> <em>положи рядом с отрядом жетон Remote Mine и убери его после использования способности.</em></p>
+687aadb4|<ul> <li><strong>3 Heavy Weapons Gunners</strong></li> <li><strong>1 Fire Coordinator</strong></li> </ul> <p><strong>Каждый Heavy Weapons Gunner вооружён:</strong> lascannon; laspistol; close combat weapon. <strong>Fire Coordinator вооружён:</strong> laspistol; close combat weapon.</p>

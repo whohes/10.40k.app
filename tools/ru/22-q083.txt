@@ -1,0 +1,65 @@
+94c24b7a|<ul> <li><strong>1 Commander Farsight – EPIC HERO</strong></li> </ul> <p><strong>Модель вооружена:</strong> high-intensity plasma rifle; Dawn Blade.</p>
+a2b3533d|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>CRISIS SUNFORGE BATTLESUITS</strong></li> <li><strong>CRISIS FIREKNIFE BATTLESUITS</strong></li> <li><strong>CRISIS STARSCYTHE BATTLESUITS</strong></li> </ul>
+928ceb08|<p>Если в твоей армии есть <strong>COMMANDER FARSIGHT</strong>, в ней не может быть отрядов <strong>ETHEREAL</strong>. Если в армии есть отряды <strong>ETHEREAL</strong>, в ней не может быть <strong>COMMANDER FARSIGHT</strong>.</p>
+7ef8afe4|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда атакует вражеский отряд в пределах 9", прибавляй 1 к броску на ранение.</p>
+9f4ddaaf|<ul> <li><strong>1 Commander Shadowsun – EPIC HERO</strong></li> </ul> <p><strong>Модель вооружена:</strong> flechette launcher; 2 high-energy fusion blasters; light missile pod; pulse pistol; battlesuit fists; advanced guardian drone; command-link drone.</p>
+2613a264|<p>Эта модель может стрелять в ходу, в котором отступила.</p>
+388eb4db|<p>Пока дружественный отряд <strong>T’AU EMPIRE</strong> в пределах 6" от этой модели, каждый раз, когда его модель совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1.</p>
+a3957b5d|<p>Пока дружественный отряд <strong>T’AU EMPIRE</strong> в пределах 6" от носителя, каждый раз, когда ты выбираешь его целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+9c7ee63b|<p>Каждый раз, когда носителя атакуют стрелковой атакой, вычитай 1 из броска на ранение.</p>
+f067fa60|<ul> <li><strong>1 Darkstrider – EPIC HERO</strong></li> </ul> <p><strong>Модель вооружена:</strong> Shade; close combat weapon.</p>
+65fe19ca|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>PATHFINDER TEAM</strong></li> </ul>
+2ac86f51|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда совершает стрелковую атаку, прибавляй 1 к броску на ранение.</p>
+4f3ce0f2|<ul> <li><strong>1 Ri’Lantar – EPIC HERO</strong></li> <li><strong>1 Ri’Locai – EPIC HERO</strong></li> </ul> <p><strong>Ri’Lantar вооружён:</strong> 1 fusion eliminator; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone.</p> <p><strong>Ri’Locai вооружён</strong>: 1 ion scattercannon; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone.</p>
+c699d944|<p>Ri’Lantar / Ri’Locai: 60 мм; MV15 gun drone: 32 мм</p>
+3f8d7915|<p>В начале фазы чарджа противника ты можешь выбрать один вражеский отряд (кроме <strong>MONSTER</strong> и <strong>VEHICLE</strong>) в пределах 12" от этого отряда. Он должен пройти проверку боевого шока, и до конца хода вычитай 1 из его бросков на чардж.</p>
+bc4fcbb2|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по ближайшей допустимой цели, атака имеет способности <strong>[SUSTAINED HITS 1]</strong> и <strong>[IGNORES COVER]</strong>.</p>
+511fbb3f|<p>В конце фазы боя, если этот отряд мог сражаться в этой фазе, он может сделать обычное движение до 6" или отступление.</p>
+3b90c7f5|<p>Носитель вооружён 1 twin pulse blaster.</p>
+39f141b1|<ul> <li><strong>1 Cadre Fireblade</strong></li> </ul> <p><strong>Модель вооружена:</strong> Fireblade pulse rifle; close combat weapon.</p>
+0c22095b|<ul> <li>Эта модель может получить до двух из следующего, можно повторять: ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+b976069f|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BREACHER TEAM</strong></li> <li><strong>STRIKE TEAM</strong></li> </ul>
+a11e09d4|<p>Каждый раз, когда эта модель совершает стрелковую атаку, при критическом ранении Бронебойность атаки — -3.</p>
+29a4d4b2|<p>Пока эта модель возглавляет отряд, прибавь 1 к Атакам стрелкового оружия моделей этого отряда.</p>
+2ebdcbcf|<p>Носитель вооружён следующим стрелковым оружием:</p>
+ee93c8df|<p>Отряд носителя имеет ключевое слово <strong>MARKERLIGHT</strong> и может быть отрядом-наблюдателем для другого отряда, даже если сделал рывок в этом ходу.</p>
+bdfc526e|<ul> <li><strong>1 Commander in Coldstar Battlesuit</strong></li> </ul> <p><strong>Модель вооружена:</strong> high-output burst cannon; battlesuit fists.</p>
+d2186baf|<ul> <li> <p>Эта модель может получить до трёх из следующего, можно повторять: ◦ 1 airbursting fragmentation projector* ◦ 1 battlesuit support system* ◦ 1 burst cannon ◦ 1 cyclic ion blaster* ◦ 1 fusion blaster ◦ 1 missile pod ◦ 1 plasma rifle ◦ 1 shield generator* ◦ 1 T’au flamer ◦ 1 weapon support system*</p> </li> <li> <p>Эти предметы снаряжения нельзя брать повторно.</p> </li> </ul>
+d011e992|<ul> <li> <p>High-output burst cannon этой модели можно заменить на одно из следующего: ◦ 1 airbursting fragmentation projector* ◦ 1 battlesuit support system* ◦ 1 burst cannon ◦ 1 cyclic ion blaster* ◦ 1 fusion blaster ◦ 1 missile pod ◦ 1 plasma rifle ◦ 1 shield generator* ◦ 1 T’au flamer ◦ 1 weapon support system*</p> </li> <li> <p>Эти предметы снаряжения нельзя брать повторно.</p> </li> </ul>
+06c25a65|<p>Пока эта модель возглавляет отряд, Движение его моделей — 12", а их стрелковое оружие имеет способность <strong>[ASSAULT]</strong>.</p>
+29b54803|<p>Каждый раз, когда носитель совершает стрелковую атаку, ты можешь игнорировать любые модификаторы броска на попадание.</p>
+b68afd20|<p>Отряд носителя может стрелять в ходу, в котором отступил, но тогда стрелковые атаки могут совершать только модели с этим снаряжением.</p>
+23f08ef1|<ul> <li><strong>1 Commander in Enforcer Battlesuit</strong></li> </ul> <p><strong>Модель вооружена:</strong> burst cannon; battlesuit fists.</p>
+63558bf5|<ul> <li> <p>Burst cannon этой модели можно заменить на одно из следующего: ◦ 1 airbursting fragmentation projector* ◦ 1 battlesuit support system* ◦ 1 cyclic ion blaster* ◦ 1 fusion blaster ◦ 1 missile pod ◦ 1 plasma rifle ◦ 1 shield generator* ◦ 1 T’au flamer ◦ 1 weapon support system*</p> </li> <li> <p>Эти предметы снаряжения нельзя брать повторно.</p> </li> </ul>
+4d41e644|<p>Пока эта модель возглавляет отряд, каждый раз, когда этот отряд атакуют стрелковой атакой, ухудшай Бронебойность атаки на 1.</p>
+496a9471|<ul> <li><strong>1 Ethereal</strong></li> </ul> <p><strong>Модель вооружена:</strong> honour stave.</p>
+be3653b1|<ul> <li>Эта модель может получить 1 hover drone.</li> </ul>
+494af077|<p>В конце твоей командной фазы брось один D6: на 4+ ты получаешь 1CP.</p>
+d0083dee|<p>Носитель умеет <strong>FLY</strong> и имеет Движение 10".</p>
+07685a80|<ul> <li><strong>1 Firesight Marksman</strong></li> </ul> <p><strong>Модель вооружена:</strong> longshot pulse rifles; pulse pistol; close combat weapons.</p> <p><em><strong>Примечание разработчиков</strong>: модель Firesight Marksman и модели Sniper Drone считаются одной моделью для всех правил. Все расстояния измеряются до и от модели Firesight Marksman. Модели Sniper Drone не считаются моделями ни для каких правил.</em></p>
+ccb022f5|<p>Каждый раз, когда модель этого отряда атакует Обнаруженный отряд, ты можешь перебросить бросок на попадание.</p>
+46b97939|<ul> <li><strong>1 Kroot Flesh Shaper</strong></li> </ul> <p><strong>Модель вооружена:</strong> Kroot scattergun; twin ritualistic blades.</p>
+c84cfd21|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>KROOT CARNIVORES</strong></li> <li><strong>KROOT FARSTALKERS</strong></li> </ul>
+0b36aaa5|<p>Пока эта модель возглавляет отряд, его модели имеют способность Feel No Pain 6+. Если этот отряд уничтожает один или несколько вражеских отрядов в фазе боя, до конца битвы вместо этого — Feel No Pain 5+.</p>
+792e4f5d|<ul> <li><strong>1 Kroot Lone-spear</strong></li> </ul> <p><strong>Модель вооружена:</strong> Kroot long gun; close combat weapon; Kalamandra’s bite.</p>
+e6bc3e8a|<ul> <li>Kroot long gun этой модели можно заменить на 1 blast javelin и 1 hunting javelin.</li> </ul>
+669ccca3|<p>Каждый раз, когда эта модель совершает стрелковую атаку, попавшую по вражескому отряду, до конца хода каждый раз, когда другая модель <strong>KROOT</strong> твоей армии атакует этот отряд, ты можешь перебросить бросок на попадание.</p>
+cb38c251|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если она не в зоне ближнего боя вражеских отрядов, она может сделать обычное движение до 6". Тогда до конца хода она не может объявлять чардж.</p>
+6cbeeb92|<ul> <li><strong>1 Kroot Trail Shaper</strong></li> </ul> <p><strong>Модель вооружена:</strong> Kroot rifle; Shaper’s blade.</p>
+e09efa4b|<p>Один раз за ход, когда вражеский отряд заканчивает обычное движение, рывок или отступление в пределах 9" от отряда этой модели, если её отряд не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до D6".</p>
+d506b146|<p>После того как оба игрока расставили армии, ты можешь переставить отряд этой модели и ещё один дружественный отряд <strong>KROOT</strong>. При этом любой из них можно поместить в стратегический резерв, сколько бы отрядов там уже ни было.</p>
+dd539bee|<ul> <li><strong>1 Kroot War Shaper</strong></li> </ul> <p><strong>Модель вооружена:</strong> dart-bow and tri-blade; Kroot pistol; Shaper’s blade.</p>
+4d1b53a6|<ul> <li>Dart-bow and tri-blade этой модели можно заменить на 1 bladestave and prey-hook.</li> </ul>
+c66f7266|<p>Один раз за битву, в начале любой фазы, ты можешь выбрать один дружественный отряд <strong>KROOT</strong> в боевом шоке в пределах 12" от этой модели. Он больше не в боевом шоке.</p>
+ec003b87|<ul> <li><strong>1 Breacher Fire Warrior Shas’ui</strong></li> <li><strong>9 Breacher Fire Warriors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> pulse blaster; pulse pistol; close combat weapon.</p>
+0d1f5888|<ul> <li>Breacher Fire Warrior Shas’ui может получить до двух из следующего, можно повторять: ◦ 1 guardian drone (его нельзя брать повторно) ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+27641236|<p>В твоей фазе движения, если этот отряд остаётся на месте, до начала твоего следующего хода его модель Shas’ui вооружена оружием support turret.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Support Turret рядом с отрядом для памяти.</em></p>
+e424b846|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по вражескому отряду в пределах досягаемости маркера цели, ты можешь перебросить бросок на ранение.</p>
+60e53fd1|<p>Каждый раз, когда модель совершает стрелковую атаку по отряду носителя, вычитай 1 из броска на ранение.</p>
+eba35182|<ul> <li><strong>1 Fire Warrior Shas’ui</strong></li> <li><strong>9 Fire Warriors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> pulse pistol; pulse rifle; close combat weapon.</p>
+385ba5d6|<ul> <li>Любое количество моделей Fire Warrior может заменить pulse rifle на 1 pulse carbine каждая.</li> </ul>
+d7439114|<ul> <li>Fire Warrior Shas’ui может получить до двух из следующего, можно повторять: ◦ 1 guardian drone (его нельзя брать повторно) ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+80667683|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд <strong>INFANTRY</strong>, по которому попала одна или несколько из этих атак. До начала твоего следующего хода, пока этот отряд на поле боя, вражеский отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+2e44355d|<ul> <li><strong>3-6 Krootox Rampagers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Kroot pistol and hunting javelins; hunting blades; Rampager fists.</p>
+b6f5b3d0|<p>Каждый раз, когда этот отряд заканчивает движение чарджа, выбери один вражеский отряд в его зоне ближнего боя, затем брось один D6 за каждую модель этого отряда в зоне ближнего боя этого вражеского отряда: за каждый результат 4+ он получает D3 смертельных ран. Если этими смертельными ранами уничтожена одна или несколько вражеских моделей, этот отряд должен пройти проверку боевого шока.</p>
+f8a57925|<ul> <li><strong>1-3 Krootox Riders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> repeater cannon; close combat weapon; Krootox fists.</p>

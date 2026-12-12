@@ -1,0 +1,65 @@
+54acedcc|<p>Пока дружественный отряд <strong>SLAANESH</strong> в пределах 6" от этой модели, если он сделал движение чарджа в этом ходу, улучши Бронебойность оружия ближнего боя его моделей на 1.</p>
+983809a3|<p>Если эта модель уничтожена атакой ближнего боя и ещё не сражалась в этой фазе, брось один D6: на 2+ не убирай её из игры. Она может сразиться после того, как атакующий отряд закончит атаки, и затем убирается из игры.</p>
+43bc46c9|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>SLAANESH INFANTRY</strong>, она имеет способность Lone Operative.</p>
+da1988aa|<ul> <li><strong>1 Daemon Prince of Slaanesh with Wings</strong></li> </ul> <p><strong>Модель вооружена:</strong> infernal cannon; hellforged weapons.</p>
+0cec098b|<p>Пока дружественный отряд <strong>LEGIONS OF EXCESS</strong> в пределах 6" от этой модели, улучши Бронебойность оружия ближнего боя его моделей на 1.</p>
+11e8e3e4|<ul> <li><strong>1 Lord Exultant</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; plasma pistol; Phoenix power spear; close combat weapon.</p>
+3483554c|<ul> <li>Phoenix power spear этой модели можно заменить на одно из следующего: ◦ 1 master‑crafted power sword ◦ 1 screamer pistol</li> </ul>
+715065a8|<ul> <li>Plasma pistol этой модели можно заменить на одно из следующего: ◦ 1 power fist ◦ 1 rapture lash</li> </ul>
+2adfe53c|<p>Эту модель можно присоединить к следующим отрядам:</p> <p>■ <strong>INFRACTORS</strong> ■ <strong>TORMENTORS</strong></p>
+ae316898|<p>Если эта модель присоединена к отряду <strong>EMPEROR’S CHILDREN BATTLELINE</strong> на шаге объявления боевых построений, она имеет способности Infiltrators и Scouts 6".</p>
+cb02f1d4|<p>Один раз за битву, в начале фазы боя, эта модель может использовать эту способность. Тогда до конца фазы прибавь 3 к Атакам её оружия ближнего боя и улучши его Бронебойность на 1.</p>
+1a5fb510|<ul> <li><strong>1 Lord Kakophonist</strong></li> </ul> <p><strong>Модель вооружена:</strong> screamer pistol; power sword.</p>
+2593d41d|<ul> <li>Power sword этой модели можно заменить на 1 screamer pistol и 1 close combat weapon.</li> </ul>
+8ba71238|<p>Эту модель можно присоединить к следующим отрядам:</p> <p>■ <strong>EMPEROR’S CHILDREN TERMINATOR SQUAD</strong> ■ <strong>NOISE MARINES</strong></p>
+c5ad93d1|<p>В твоей фазе стрельбы, после того как отряд этой модели выстрелил, выбери один вражеский отряд <strong>INFANTRY</strong>, по которому попала одна или несколько из этих атак, и брось три D6: за каждый результат 4+ он получает 1 смертельную рану. Если вражеский отряд получил смертельные раны от этой способности, он должен пройти проверку боевого шока.</p>
+9fafd791|<ul> <li><strong>1 Sorcerer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Agonising Energies; bolt pistol; force weapon.</p>
+1863e712|<p>Эту модель можно присоединить к следующим отрядам:</p> <p>■ <strong>INFRACTORS</strong> ■ <strong>NOISE MARINES</strong> ■ <strong>TORMENTORS</strong></p>
+816bab76|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один отряд <strong>INFANTRY</strong>, по которому попала одна или несколько атак её Agonising Energies. До начала твоего следующего хода этот отряд терзаем муками. Пока отряд терзаем муками, вычитай 2" из его Движения и 2 из его бросков на чардж.</p>
+27c00dc5|<p>Пока эта модель возглавляет отряд, каждый раз, когда его атакуют стрелковой атакой, его модели имеют преимущество укрытия против этой атаки.</p>
+385acc70|<ul> <li><strong>1 Obsessionist</strong></li> <li><strong>4‑9 Infractors</strong></li> </ul> <p><strong>Obsessionist вооружён:</strong> bolt pistol; power sword. <strong>Каждый Infractor вооружён:</strong> bolt pistol; duelling sabre.</p>
+52eb5abb|<ul> <li>1 Infractor может получить 1 icon of excess.</li> </ul>
+52cf8d59|<ul> <li>Bolt pistol Obsessionist можно заменить на 1 plasma pistol</li> </ul>
+aaa0104d|<ul> <li>Power sword Obsessionist можно заменить на 1 rapture lash.</li> </ul>
+0f1c57a2|<p>В конце твоей фазы стрельбы или фазы боя, если отряд носителя уничтожил в этой фазе один или несколько вражеских отрядов, он проходит проверку Лидерства. При успехе ты получаешь 1CP.</p>
+c3413416|<ul> <li><strong>1 Obsessionist</strong></li> <li><strong>4‑9 Tormentors</strong></li> </ul> <p><strong>Obsessionist вооружён:</strong> bolt pistol; power sword. <strong>Каждый Tormentor вооружён:</strong> boltgun; close combat weapon.</p>
+d99b5a52|<ul> <li>На каждые 5 моделей в отряде boltgun 1 Tormentor можно заменить на 1 meltagun.</li> </ul>
+e92e5263|<ul> <li>1 Tormentor может получить 1 icon of excess.</li> </ul>
+a3a6ccf0|<ul> <li>Bolt pistol Obsessionist можно заменить на 1 plasma pistol.</li> </ul>
+714f8d19|<ul> <li>На каждые 5 моделей в отряде boltgun 1 Tormentor можно заменить на 1 plasma gun.</li> </ul>
+7d8cc1df|<p>Один раз за ход, когда вражеский отряд заканчивает обычное движение, рывок или отступление в пределах 9" от этого отряда, этот отряд может сделать обычное движение до 6".</p>
+9d132906|<ul> <li><strong>1 Terminator Champion</strong></li> <li><strong>4 Chaos Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> combi-bolter; accursed weapon.</p>
+b73fe242|<ul> <li>Combi-bolter и accursed weapon 1 модели можно заменить на 1 paired accursed weapons.</li> </ul>
+c264281d|<ul> <li>Combi-bolter 1 Chaos Terminator можно заменить на одно из следующего: ◦ 1 heavy flamer ◦ 1 reaper autocannon</li> </ul>
+bced5aa9|<ul> <li>Accursed weapon 1 модели можно заменить на 1 chainfist.</li> </ul>
+4d240415|<ul> <li>До 3 моделей могут заменить accursed weapon на 1 power fist каждая.</li> </ul>
+00d12972|<p>В твоей фазе стрельбы каждый раз, когда этот отряд выбран для стрельбы, если он совершает одну или несколько стрелковых атак и все они направлены на один вражеский отряд, до конца хода каждый раз, когда этот отряд объявляет чардж, если этот вражеский отряд среди целей чарджа, ты можешь перебросить бросок на чардж.</p>
+266be538|<ul> <li><strong>3‑6 Flawless Blades</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; blissblade.</p>
+d94e5568|<p>Каждый раз, когда этот отряд выбран для боя, он может воззвать к демоническим покровителям. Тогда до конца фазы каждый раз, когда модель этого отряда атакует, немодифицированный бросок на ранение 3+ — критическое ранение. В конце фазы боя, если этот отряд воззвал к покровителям в этой фазе и его атаки не уничтожили ни одной вражеской модели, одна модель этого отряда уничтожается.</p>
+77048189|<ul> <li><strong>1 Disharmonist</strong></li> <li><strong>5 Noise Marines</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> sonic blaster; close combat weapon.</p>
+647629e3|<ul> <li>До 2 Noise Marines могут заменить sonic blaster на 1 blastmaster каждый.</li> </ul>
+b3416bce|<ul> <li>Sonic blaster Disharmonist можно заменить на 1 screamer pistol и 1 power sword.</li> </ul>
+f51d432d|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До начала твоей следующей фазы стрельбы каждый раз, когда этот отряд проходит проверку боевого шока или Лидерства, вычитай 1 из проверки.</p>
+a9482489|<p>Каждый раз, когда эта модель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым она прошла, и бросить два D6, прибавляя 1 к каждому результату, если этот отряд может <strong>FLY</strong>: за каждый результат 4+ он получает D3 смертельных ран.</p>
+a11327d3|<p>Вместимость этой модели — 12 моделей <strong>EMPEROR’S CHILDREN INFANTRY</strong> (кроме моделей <strong>TERMINATOR</strong> и <strong>FLAWLESS BLADE</strong>).</p>
+aa5b458c|<p>Вместимость этой модели — 14 моделей <strong>EMPEROR’S CHILDREN INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> и <strong>FLAWLESS BLADE</strong> занимает место 2 моделей.</p>
+48b1922d|<ul> <li>Heavy baleflamer этой модели можно заменить на одно из следующего: ◦ 1 Hades lascannon ◦ 1 heavy reaper autocannon ◦ 1 electroscourge (у модели не может быть больше одного electroscourge</li> </ul>
+73ece8ae|<ul> <li>Heavy missile launcher этой модели можно заменить на одно из следующего: ◦ 1 Hades lascannon ◦ 1 heavy reaper autocannon ◦ 1 electroscourge (у модели не может быть больше одного electroscourge</li> </ul>
+81998802|<p>Каждый раз, когда эта модель атакует вражеский отряд, который не ниже половины численности, прибавляй 1 к броску на попадание</p>
+37f974d9|<p>Каждый раз, когда эта модель атакует, если она ниже исходной начальной численности, прибавляй 1 к броску на попадание. Если она также ниже половины численности, прибавляй и 1 к броску на ранение.</p>
+3a6fa6a1|<p>Каждый раз, когда модель <strong>EMPEROR’S CHILDREN</strong> твоей армии атакует, если это модель <strong>TRANSPORT</strong> или она высадилась из <strong>TRANSPORT</strong> в этом ходу, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</p>
+4709187c|<p>Один отряд <strong>EMPEROR’S CHILDREN</strong> твоей армии, уничтоживший вражеский отряд в этой фазе, и один дружественный <strong>TRANSPORT</strong>, в который он может погрузиться.</p>
+35681dc7|<p>Если твой отряд <strong>EMPEROR’S CHILDREN</strong> полностью в пределах 6" от этого <strong>TRANSPORT</strong>, он может в него погрузиться.</p>
+30568c29|<p>Один <strong>EMPEROR’S CHILDREN TRANSPORT</strong> твоей армии, в котором находятся один или несколько отрядов <strong>TORMENTORS</strong> (кроме отрядов в боевом шоке).</p>
+63129717|<p>Выбери один маркер цели под твоим контролем, в пределах досягаемости которого находится твой <strong>TRANSPORT</strong>. Он остаётся под твоим контролем, пока уровень контроля противника не станет больше твоего в конце какой-либо фазы.</p>
+58a0061a|<p>Один отряд <strong>EMPEROR’S CHILDREN VEHICLE</strong> твоей армии, который ещё не выбирали для движения в этой фазе.</p>
+33ad89c5|<p>До конца фазы каждый раз, когда модель твоего отряда перемещается, она может проходить сквозь вражеские модели (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>). При этом она может входить в зону ближнего боя таких моделей, но не может закончить в ней движение, а любые проверки отчаянного бегства проходятся автоматически</p>
+229aa457|<p>Один отряд <strong>EMPEROR’S CHILDREN</strong> твоей армии, высадившийся из <strong>TRANSPORT</strong>, сделавшего обычное движение в этом ходу.</p>
+ac6468a4|<p>До конца фазы твой отряд <strong>EMPEROR’S CHILDREN</strong> может объявить чардж.</p>
+93a20ad2|<p>Один <strong>EMPEROR’S CHILDREN TRANSPORT</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда.</p>
+7089da44|<p>Один отряд <strong>EMPEROR’S CHILDREN</strong>, находящийся в твоём <strong>TRANSPORT</strong>, может высадиться. При этом его модели можно выставить в любом месте поля боя полностью в пределах 6" от этого <strong>TRANSPORT</strong> и не в зоне ближнего боя вражеских отрядов.</p>
+56469a22|<p>Один <strong>EMPEROR’S CHILDREN TRANSPORT</strong> или до двух <strong>EMPEROR’S CHILDREN DEDICATED TRANSPORTS</strong> твоей армии.</p>
+3b3327f2|<p>Каждый из этих <strong>TRANSPORTS</strong>, находящийся полностью в пределах 9" от одного или нескольких краёв поля боя, убери с поля боя и помести в стратегический резерв.</p>
+97610c78|<p>Только модель <strong>EMPEROR’S CHILDREN INFANTRY</strong>. Один раз за ход, в твоей фазе движения, носитель может использовать это улучшение. Тогда выбери один дружественный <strong>EMPEROR’S CHILDREN TRANSPORT</strong> в стратегическом резерве. До конца фазы при выставлении этого <strong>TRANSPORT</strong> на поле боя считай номер текущего боевого раунда на один больше.</p>
+9bf09fd2|<p>Только модель <strong>EMPEROR’S CHILDREN INFANTRY</strong>. Каждый раз, когда носитель высаживается из <strong>TRANSPORT,</strong> до конца хода ты можешь перебрасывать броски на чардж его отряда, а вражеские отряды не могут использовать стратагему Fire Overwatch, чтобы стрелять по нему.</p>
+7b41eac7|<p>Только модель <strong>EMPEROR’S CHILDREN INFANTRY</strong>. Один раз за ход, в фазе стрельбы противника, сразу после того как вражеский отряд выстрелил, ты можешь выбрать один дружественный отряд <strong>EMPEROR’S CHILDREN</strong> в пределах 9" от носителя, по которому попала одна или несколько из этих атак, затем выбрать один дружественный <strong>TRANSPORT</strong>, полностью в пределах 6" от которого он находится и в который может погрузиться. Этот отряд <strong>EMPEROR’S CHILDREN</strong> может погрузиться в этот <strong>TRANSPORT.</strong></p>

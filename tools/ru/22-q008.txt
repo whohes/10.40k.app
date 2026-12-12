@@ -1,0 +1,64 @@
+2fffbec3|<ul> <li><strong>1 Cerastus Knight Castigator</strong></li> </ul> <p><strong>Модель вооружена:</strong> Castigator bolt cannon; tempest warblade.</p>
+10a80085|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько из этих атак. До начала твоего следующего хода, пока эта модель на поле боя, этот вражеский отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+732dc0a4|<p>Пока на модель действует эта способность, её стрелковое оружие имеет способность <strong>[SUSTAINED HITS 1]</strong>, а его Бронебойность улучшается на 1.</p>
+82ff4cc7|<ul> <li><strong>1 Cerastus Knight Lancer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Cerastus shock lance.</p>
+8365c9a6|<p>Ты можешь выбрать эту модель целью стратагемы Tank Shock за 0CP, даже если в этой фазе уже использовал её на другом отряде.</p>
+b3977c53|<p>Пока на модель действует эта способность, она может объявлять чардж в ходу, в котором сделала рывок.</p>
+a81aa923|<ul> <li><strong>1 Knight Castellan</strong></li> </ul> <p><strong>Модель вооружена:</strong> plasma decimator; 2 shieldbreaker missile launchers; 2 twin meltaguns; twin siegebreaker cannon, volcano lance; titanic feet.</p>
+261c90bf|<ul> <li>2 shieldbreaker missile launchers и twin siegebreaker cannon этой модели можно заменить на: ◦ 1 shieldbreaker missile launcher и 2 twin siegebreaker cannons</li> </ul>
+7e17e88e|<p>Пока дружественная модель <strong>ARMIGER</strong> в пределах 6" от этой модели, каждый раз, когда её атакуют стрелковой атакой, она получает преимущество укрытия (Benefit of Cover) против этой атаки.</p>
+fc943d39|<p>Каждый раз, когда стрелковая атака этой модели распределена на модель <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на урон.</p>
+7b18d4da|<ul> <li><strong>1 Knight Crusader</strong></li> </ul> <p><strong>Модель вооружена:</strong> avenger gatling cannon; heavy flamer; meltagun; thermal cannon; titanic feet.</p>
+2de9d1ed|<ul> <li>Thermal cannon этой модели можно заменить на: ◦ 1 rapid-fire battle cannon и 1 Questoris heavy stubber</li> </ul>
+343360be|<ul> <li>Meltagun этой модели можно заменить на 1 Questoris heavy stubber.</li> </ul>
+97a5262f|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 ironstorm missile pod ◦ 1 stormspear rocket pod ◦ 1 twin Icarus autocannon</li> </ul>
+d63d3160|<p>В твоей фазе движения, если эта модель осталась на месте, до конца хода её стрелковое оружие имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+386eb566|<p>Пока на модель действует эта способность, каждый раз, когда она совершает стрелковую атаку, прибавляй 1 к броску на попадание.</p>
+4650c609|<p>Пока у этой модели осталось 1‑9 ран, вычитай 5 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+3f484424|<ul> <li><strong>1 Knight Defender</strong></li> </ul> <p><strong>Модель вооружена:</strong> conversion beam obliterator; plasma executor; twin incendine combustor; phosphor blaster; titanic feet.</p>
+32dc73ca|<p>Каждый раз, когда стрелковая атака распределена на модель <strong>IMPERIAL KNIGHTS</strong> твоей армии, если из-за этой модели Knight Defender она видна не полностью каждой модели атакующего отряда, она получает преимущество укрытия (Benefit of Cover) и инвульнерабельный спасбросок 4+ против этой атаки.</p>
+0a521625|<p>Пока на модель действует эта способность, каждый раз, когда атака распределена на неё, вычитай 1 из Урона этой атаки.</p>
+fad0c77c|<p>Пока у этой модели осталось 1‑6 ран, вычитай 4 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+eb2da63f|<ul> <li><strong>1 Knight Destrier</strong></li> </ul> <p><strong>Модель вооружена:</strong> 1 chastiser gatling cannon; 1 frag bombard; 1 Questoris heavy stubber; 1 titanic feet.</p>
+572387b1|<ul> <li>Chastiser gatling cannon этой модели можно заменить на одно из следующего: ◦ 1 bellatus reaper chainsword* ◦ 1 thundershock spear*</li> </ul>
+3369ee1b|<ul> <li>Frag bombard этой модели можно заменить на одно из следующего: ◦ 1 bellatus reaper chainsword* ◦ 1 thundershock spear* </li> </ul> <p>** Модель не может иметь больше одного bellatus reaper chainsword или больше одного thundershock spear.*</p>
+368f31dd|<p>Каждый раз, когда этот отряд выбран для обычного движения или рывка, до конца фазы прибавь D3" к Движению этой модели.</p>
+a0698fe0|<p>Если у этой модели есть thundershock spear и bellatus reaper chainsword, прибавь 2 к Атакам её оружия ближнего боя.</p>
+c320f9ea|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду в пределах досягаемости одного или нескольких маркеров цели, атака имеет способность <strong>[IGNORES COVER]</strong>.</p>
+caed491b|<ul> <li><strong>1 Knight Errant</strong></li> </ul> <p><strong>Модель вооружена:</strong> meltagun; thermal cannon; reaper chainsword.</p>
+0fff38d6|<ul> <li>Reaper chainsword этой модели можно заменить на 1 thunderstrike gauntlet.</li> </ul>
+2b5eb286|<p>Пока на модель действует эта способность, ты можешь перебрасывать её броски на рывок, а её стрелковое оружие имеет способность <strong>[ASSAULT]</strong>.</p>
+bbf8caa9|<p>Каждый раз, когда эта модель совершает стрелковую атаку по ближайшей допустимой цели, прибавляй 1 к броску на попадание.</p>
+1108e282|<ul> <li><strong>1 Knight Gallant</strong></li> </ul> <p><strong>Модель вооружена:</strong> meltagun; thunderstrike gauntlet; reaper chainsword.</p>
+23a54a22|<p>Пока на модель действует эта способность, ты можешь перебрасывать её броски на чардж, и каждый раз, когда она совершает атаку в ближнем бою, ты можешь перебросить бросок на попадание.</p>
+97877a79|<p>Каждый раз, когда этот отряд делает закрепление, его модели могут переместиться на дополнительные 3", если отряд может закончить это движение в зоне ближнего боя одного или нескольких вражеских отрядов.</p>
+13d31444|<ul> <li><strong>1 Knight Paladin</strong></li> </ul> <p><strong>Модель вооружена:</strong> meltagun; Questoris heavy stubber; rapid-fire battle cannon; reaper chainsword.</p>
+21193ed2|<p>Пока на модель действует эта способность, её оружие имеет способность <strong>[LETHAL HITS]</strong>, а оружие ближнего боя — способность <strong>[LANCE]</strong>.</p>
+3ca52bb6|<p>Каждый раз, когда эта модель совершает стрелковую атаку по ближайшей допустимой цели, улучшай Бронебойность этой атаки на 1.</p>
+c98cc9d5|<ul> <li><strong>1 Knight Preceptor</strong></li> </ul> <p><strong>Модель вооружена:</strong> las-impulsor; Questoris multi-laser; reaper chainsword.</p>
+85302739|<ul> <li>Questoris multi-laser этой модели можно заменить на одно из следующего: ◦ 1 meltagun ◦ 1 Questoris heavy stubber</li> </ul>
+c1b47340|<p>В начале битвы выбери один отряд армии противника — добычу этой модели. Каждый раз, когда эта модель атакует свою добычу, ты можешь перебросить бросок на ранение. Каждый раз, когда добыча уничтожена, можешь выбрать новую добычу из армии противника.</p>
+a0d8ecec|<p>Каждый раз, когда модель под действием этой способности атакует добычу этой модели, ты можешь перебросить бросок на ранение.</p>
+2ae9b325|<ul> <li><strong>1 Knight Valiant</strong></li> </ul> <p><strong>Модель вооружена:</strong> conflagration cannon; 2 shieldbreaker missile launchers; thundercoil harpoon; 2 twin meltaguns; twin siegebreaker cannon, titanic feet.</p>
+e8fcf74b|<p>В твоей фазе стрельбы каждый раз, когда ты выбираешь цель для thundercoil harpoon этой модели, брось по одному D6 за цель и каждый другой вражеский отряд в пределах 6" от неё. На 4+ отряд поражает дуговая энергия; после разрешения всех атак этой модели по цели каждый поражённый отряд получает D3 смертельных ран.</p>
+ae5ef966|<ul> <li><strong>1 Knight Warden</strong></li> </ul> <p><strong>Модель вооружена:</strong> avenger gatling cannon; heavy flamer; meltagun; reaper chainsword.</p>
+29d5db0b|<p>Каждый раз, когда эта модель совершает стрелковую атаку по вражескому отряду (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), атака имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+3d9123b0|<p>Пока на модель действует эта способность, её оружие имеет способность <strong>[SUSTAINED HITS 1]</strong>, а стрелковое оружие — способность <strong>[IGNORES COVER]</strong>.</p>
+4c07a950|<ul> <li><strong>1 Questoris Knight Magaera</strong></li> </ul> <p><strong>Модель вооружена:</strong> lightning cannon; phased plasma-fusil; reaper chainsword.</p>
+4690b398|<ul> <li>Reaper chainsword этой модели можно заменить на 1 hekaton siege claw и 1 twin rad cleanser.</li> </ul>
+621ef13b|<p>В конце твоей командной фазы эта модель восстанавливает до D3 потерянных ран.</p>
+6384cd73|<p>Пока на модель действует эта способность, каждый раз, когда она совершает стрелковую атаку по ближайшей допустимой цели, улучшай Силу и Бронебойность этой атаки на 1.</p>
+d84941c6|<ul> <li><strong>1 Questoris Knight Styrix</strong></li> </ul> <p><strong>Модель вооружена:</strong> graviton crusher; volkite chierovile; reaper chainsword.</p>
+3f3d266e|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если по вражескому отряду <strong>INFANTRY</strong> попала одна или несколько атак graviton crusher, до конца следующего хода противника этот отряд прижат гравитацией. Пока отряд прижат, вычитай 2 из его Движения и 2 из его бросков на чардж.</p>
+bcd48031|<p>Пока на модель действует эта способность, каждый раз, когда она выбрана для стрельбы или боя, после разрешения всех атак выбери один вражеский отряд, по которому попала одна или несколько из них, — он должен пройти проверку боевого шока с −1.</p>
+a45b1ea4|<ul> <li><strong>1 Acastus Knight Asterius</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Asterius volkite culverins; karacnos mortar battery; 2 twin conversion beam cannons; titanic feet.</p>
+8404590d|<p>Каждый раз, когда эта модель атакует <strong>VEHICLE</strong>, улучшай Силу и Урон этой атаки на 1 (если цель — <strong>FORTIFICATION</strong>, вместо этого на 2).</p>
+7dde4bd9|<ul> <li><strong>1 Acastus Knight Porphyrion</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Acastus autocannons; Acastus ironstorm missile pod; 2 twin magna lascannons; titanic feet.</p>
+14fff08d|<ul> <li>2 Acastus autocannons этой модели можно заменить на одно из следующего: ◦ 2 lascannons ◦ 1 Acastus autocannon и 1 lascannon</li> </ul>
+2134e410|<ul> <li>Acastus ironstorm missile pod этой модели можно заменить на 1 helios defence missiles.</li> </ul>
+7d0a1a75|<p>Каждый раз, когда эта модель остаётся на месте, до конца хода её стрелковое оружие имеет способность <strong>[LETHAL HITS]</strong>.</p>
+3a9a910f|<p>Пока у этой модели осталось 1‐5 ран, вычитай 3 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+15e374bb|<ul> <li><strong>1 Armiger Helverin</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Armiger autocannons; Questoris heavy stubber; armoured feet.</p>
+ea80360a|<ul> <li>Questoris heavy stubber этой модели можно заменить на 1 meltagun.</li> </ul>
+f20ca62b|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько атак Armiger autocannon. До начала твоего следующего хода этот отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+b7ed8bae|<ul> <li><strong>1 Armiger Moirax</strong></li> </ul> <p><strong>Модель вооружена:</strong> graviton pulsar; volkite veuglaire; armoured feet.</p>

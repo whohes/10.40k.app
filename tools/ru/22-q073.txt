@@ -1,0 +1,70 @@
+3e217f91|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1.</p>
+7ac4d5bf|<p>Ты можешь перебрасывать броски на рывок отряда этой модели. Кроме того, каждый раз, когда её отряд делает обычное движение, рывок или отступление, его модели могут проходить сквозь модели и элементы местности. При этом они могут входить в зону ближнего боя таких моделей, но не могут закончить в ней движение, а любые проверки отчаянного бегства проходятся автоматически.</p>
+856aff80|<ul> <li><strong>1 Big Mek in Mega Armour</strong></li> </ul> <p><strong>Модель вооружена:</strong> kustom‑mega blasta; power klaw.</p>
+ab6422c3|<ul> <li>Kustom-mega blasta этой модели можно заменить на одно из следующего: ◦ 1 killsaw ◦ 1 kombi-weapon ◦ 1 kustom shoota</li> </ul>
+3134db1e|<ul> <li>Эта модель может получить 1 grot oiler.</li> </ul>
+2a844208|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 tellyport blasta ◦ 1 kustom force field</li> </ul>
+d66148b4|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>MEGANOBZ</strong></li> </ul>
+f1d84c98|<p>Пока носитель возглавляет отряд, его модели имеют инвульнерабельный спасбросок 4+ против стрелковых атак.</p>
+989635f0|<p>Один раз за битву, в конце твоей фазы движения, одна модель отряда носителя восстанавливает D3 потерянных ран.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Grot Oiler рядом с отрядом и убери его после использования способности.</em></p>
+6be7a7ef|<ul> <li><strong>1 Big Mek with Shokk Attack Gun</strong></li> </ul> <p><strong>Модель вооружена:</strong> close combat weapon, shokk attack gun.</p>
+382a7ccb|<ul> <li>Эта модель может получить 1 grot assistant.</li> </ul>
+109a0177|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BOYZ</strong></li> <li><strong>LOOTAZ</strong></li> <li><strong>MEK GUNZ</strong></li> <li><strong>NOBZ</strong></li> </ul>
+dec317a5|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак; он должен пройти проверку боевого шока.</p>
+e3ea91c0|<p>Один раз за битву, после броска на число атак shokk attack gun носителя, ты можешь перебросить этот кубик.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Grot Assistant рядом с носителем и убери его после использования способности.</em></p>
+cfb98d8a|<ul> <li><strong>1 Defkilla Wartrike</strong></li> </ul> <p><strong>Модель вооружена:</strong> boomstikks; killa jet; snagga klaw.</p>
+dbc67442|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>WARBIKERS</strong></li> </ul>
+a55baed4|<p>Каждый раз, когда отряд этой модели делает рывок, не бросай кубик на рывок. Вместо этого до конца фазы прибавь 6" к Движению моделей этого отряда.</p>
+95ac1299|<ul> <li><strong>1 Mek</strong></li> </ul> <p><strong>Модель вооружена:</strong> kustom mega‑slugga; close combat weapon.</p>
+1694fc5a|<ul> <li>Close combat weapon этой модели можно заменить на 1 killsaw.</li> </ul>
+243f9c6d|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BOYZ</strong></li> <li><strong>LOOTAS</strong></li> <li><strong>MEK GUNZ</strong></li> <li><strong>NOBZ</strong></li> <li><strong>TANKBUSTAS</strong></li> </ul>
+78ac2c50|<p>В конце твоей фазы движения ты можешь выбрать одну дружественную модель <strong>ORKS VEHICLE</strong> в пределах 3" от этой модели. Она восстанавливает до D3 потерянных ран, и до начала твоей следующей фазы движения каждый раз, когда она атакует, прибавляй 1 к броску на попадание. Каждую модель можно выбрать этой способностью только один раз за ход.</p>
+eb0ab7c3|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>ORKS VEHICLE</strong>, она имеет способность Lone Operative.</p>
+d2eb994c|<ul> <li><strong>1 Painboss</strong></li> </ul> <p><strong>Модель вооружена:</strong> Beast Snagga klaw.</p>
+fedb5be8|<ul> <li>Эта модель может получить 1 grot orderly.</li> </ul>
+01ce19bb|<p>В конце твоей фазы движения выбери одну дружественную модель <strong>BEAST SNAGGA CHARACTER</strong> в пределах 3" от этой модели. Она исцеляется и восстанавливает до 3 потерянных ран. Каждую модель можно исцелить только один раз за ход.</p>
+434e0c92|<p>Один раз за битву, в твоей командной фазе, если носитель возглавляет отряд ниже исходной начальной численности, ты можешь вернуть в него до D3 уничтоженных моделей телохранителей.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Grot Orderly рядом с отрядом и убери его после использования способности.</em></p>
+6e99673f|<ul> <li><strong>1 Painboy</strong></li> </ul> <p><strong>Модель вооружена:</strong> power klaw; ’urty syringe.</p>
+d6c4c469|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BOYZ</strong></li> <li><strong>NOBZ</strong></li> <li><strong>LOOTAS</strong></li> <li><strong>BURNA BOYZ</strong></li> <li><strong>TANKBUSTAS</strong></li> </ul>
+0fb42d83|<p>Каждый раз, когда атака этой модели ’urty syringe наносит критическое ранение отряду (кроме <strong>VEHICLE</strong>), этот отряд получает D6 смертельных ран.</p>
+e6ee731f|<ul> <li><strong>1 Warboss</strong></li> </ul> <p><strong>Модель вооружена:</strong> kombi‑weapon; twin sluggas; big choppa.</p>
+b1342d75|<ul> <li>Big choppa этой модели можно заменить на 1 power klaw.</li> </ul>
+72a76e2e|<ul> <li>Эта модель может получить 1 attack squig.</li> </ul>
+060154a1|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BOYZ</strong></li> <li><strong>NOBZ</strong></li> </ul>
+7e1c651f|<p>Пока Waaagh! активен для твоей армии, прибавь 4 к Атакам оружия ближнего боя этой модели.</p>
+2abc8aa3|<ul> <li><strong>1 Warboss in Mega Armour</strong></li> </ul> <p><strong>Модель вооружена:</strong> big shoota; ’uge choppa.</p>
+c582c86a|<p>Пока Waaagh! активен для твоей армии, Урон ’uge choppa этой модели — 3.</p>
+6ea8dba1|<ul> <li><strong>1 Weirdboy</strong></li> </ul> <p><strong>Модель вооружена:</strong> ’Eadbanger; weirdboy staff.</p>
+d7118175|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>BOYZ</strong></li> </ul>
+e2612329|<p>Пока эта модель возглавляет отряд, прибавь 1 к Силе и Урону её оружия ’Eadbanger за каждые 5 моделей в отряде (с округлением вниз), но пока в отряде 10 или больше моделей, это оружие имеет способность <strong>[HAZARDOUS]</strong>.</p>
+b79a6b5e|<p>Один раз за ход, в конце твоей фазы движения, один <strong>WEIRDBOY</strong> твоей армии может использовать эту способность. Тогда брось один D6: на 1 отряд этого <strong>WEIRDBOY</strong> получает D6 смертельных ран; на 2+ убери отряд этого <strong>WEIRDBOY</strong> с поля боя и снова выставь его в любом месте поля боя дальше 9" по горизонтали от всех вражеских моделей.</p>
+d69dd70c|<ul> <li><strong>1 Wurrboy</strong></li> </ul> <p><strong>Модель вооружена:</strong> Eyez of Mork; close combat weapon.</p>
+9eb08c7f|<p>Пока эта модель возглавляет отряд, прибавь 2 к Атакам её оружия Eyez of Mork за каждые 5 моделей в отряде (с округлением вниз), но пока в отряде 10 или больше моделей, это оружие имеет способность <strong>[HAZARDOUS]</strong>.</p>
+55a22bdd|<p>В командной фазе противника ты можешь выбрать один вражеский отряд в пределах 18" от этого <strong>PSYKER</strong> и видимый ему и бросить один D6: на 1 отряд этого <strong>PSYKER</strong> получает D3 смертельных ран; на 2+ до начала следующей командной фазы противника этот вражеский отряд одурманен. Пока отряд одурманен, каждый раз, когда он проходит проверку боевого шока или Лидерства, вычитай 2 из проверки.</p>
+1bbae679|<ul> <li><strong>1 Beast Snagga Nob</strong></li> <li><strong>9-19 Beast Snagga Boyz</strong></li> </ul> <p><strong>Beast Snagga Nob вооружён:</strong> slugga; power snappa. <strong>Каждый Beast Snagga Boy вооружён:</strong> slugga; choppa.</p>
+96d15e5a|<ul> <li>На каждые 10 моделей в отряде slugga и choppa 1 Beast Snagga Boy можно заменить на 1 thump gun и 1 close combat weapon.</li> </ul>
+cb7d3f13|<p>Каждый раз, когда модель этого отряда атакует отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на попадание.</p>
+064c7445|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>9-19 Boyz</strong></li> </ul> <p><strong>Boss Nob вооружён:</strong> slugga; big choppa. <strong>Каждый Boy вооружён:</strong> slugga; choppa.</p>
+ab494e09|<ul> <li>На каждые 10 моделей в отряде choppa и slugga 1 Boy можно заменить на одно из следующего: ◦ 1 big shoota и 1 close combat weapon ◦ 1 rokkit launcha и 1 close combat weapon</li> </ul>
+bc0955a8|<ul> <li>Любое количество Boyz может заменить slugga и choppa на 1 shoota и 1 close combat weapon каждый.</li> </ul>
+c6b584de|<ul> <li>Big choppa Boss Nob можно заменить на 1 power klaw.</li> </ul>
+5603f7a7|<ul> <li>Big choppa и slugga Boss Nob можно заменить на 1 kombi-weapon и 1 close combat weapon.</li> </ul>
+92fb0edb|<p>Если исходная начальная численность этого отряда 20, к нему можно присоединить до двух лидеров вместо одного (но только если один из них — <strong>WARBOSS</strong>). Тогда, если этот отряд уничтожен, присоединённые лидеры становятся отдельными отрядами со своей изначальной исходной численностью.</p>
+8ac57ef9|<ul> <li><strong>1 Nob on Smasha Squig и 3 Squighog Boyz</strong> ИЛИ</li> <li><strong>2 Nobz on Smasha Squigs и 6 Squighog Boyz</strong></li> </ul> <p><strong>Каждый Nob on Smasha Squig вооружён:</strong> slugga; big choppa; squig jaws. <strong>Каждый Squighog Boy вооружён:</strong> saddlegit weapons; stikka; squig jaws.</p>
+696bb1c9|<p>Nob on Smasha Squig: овальная подставка 90 x 52,5 мм; Squighog Boyz: овальная подставка 75 x 42 мм</p>
+feefec73|<ul> <li>На каждые 4 модели отряд может получить 1 bomb squig.</li> </ul>
+0f25553a|<p>Ты можешь игнорировать любые модификаторы Движения этого отряда и его бросков на рывок и на чардж.</p>
+54218b26|<p>Один раз за битву за каждый bomb squig этого отряда, после того как он закончил обычное движение, ты можешь использовать один Bomb Squig. Тогда выбери один вражеский отряд в пределах 12" и видимый этому отряду и брось один D6: на 3+ он получает D3 смертельных ран.</p>
+1158e165|<ul> <li><strong>1 Boss Nob on Warbike</strong></li> <li><strong>2-5 Warbikers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> twin dakkagun; close combat weapon.</p>
+5a83ed9e|<ul> <li>Boss Nob on Warbike может получить одно из следующего: ◦ 1 slugga ◦ 1 big choppa ◦ 1 power klaw</li> </ul>
+24b31b62|<ul> <li>Каждый Warbiker может получить одно из следующего: ◦ 1 slugga ◦ 1 choppa</li> </ul>
+194ba580|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по отряду в пределах 9", улучшай Бронебойность атаки на 1.</p>
+4d04fa0d|<ul> <li><strong>1 Boss Nob</strong></li> <li><strong>5 Breaka Boyz</strong></li> </ul> <p><strong>Boss Nob вооружён</strong>: rokkit pistol; smash hammer; choppa. <strong>Каждый Breaka Boy вооружён</strong>: smash hammer.</p>
+77a1929c|<p>Boss Nob: 40 мм; Breaka Boyz: 32 мм</p>
+9e0898cb|<ul> <li>Smash hammer одного Breaka Boy можно заменить на 1 knucklebustas.</li> </ul>
+3000f641|<ul> <li>Smash hammer Boss Nob можно заменить на 1 rokkit pistol.</li> </ul>
+6d223199|<ul> <li>Smash hammer одного Breaka Boy можно заменить на 1 tankhammer.</li> </ul>
+8ab196df|<p>Если отряд <strong>CHARACTER</strong> твоей армии со способностью Leader может быть присоединён к отряду <strong>BOYZ</strong>, вместо этого его можно присоединить к этому отряду.</p>
+a1c7b04e|<p>Каждый раз, когда этот отряд объявляет чардж, ты можешь перебросить бросок на чардж.</p>
+de36d4b3|<p>Один раз за битву за каждый bomb squig этого отряда, после того как он закончил обычное движение, ты можешь использовать один Bomb Squig. Тогда выбери один вражеский отряд в пределах 12" и видимый этому отряду и брось один D6: на 3+ он получает D3 смертельных ран.</p> <p><strong>Примечание разработчиков:</strong> <em>положи рядом с отрядом два жетона Bomb Squig и убирай по одному при каждом использовании.</em></p>
+fc8440ef|<ul> <li><strong>1 Spanner и 4 Burna Boyz</strong> ИЛИ</li> <li><strong>2 Spanners и 8 Burna Boyz</strong></li> </ul> <p><strong>Каждый Spanner вооружён:</strong> close combat weapon; big shoota. <strong>Каждый Burna Boy вооружён:</strong> burna; cuttin’ flames.</p>

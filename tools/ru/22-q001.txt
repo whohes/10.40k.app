@@ -1,0 +1,62 @@
+7abe3809|<p>Этот отряд можно присоединить к следующему отряду:</p> <ul> <li><strong>CATACHAN JUNGLE FIGHTERS</strong></li> </ul>
+c5d35ef4|<p>Пока в этом отряде есть <strong>OFFICER</strong>, стрелковое оружие моделей отряда имеет способность <strong>[ASSAULT]</strong>.</p>
+cc7c764b|<ul> <li><strong>1 Commissar</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; chainsword.</p>
+50f114ce|<ul> <li>Chainsword этой модели можно заменить на 1 power weapon.</li> </ul>
+85ed5fde|<p>Этот <strong>OFFICER</strong> может отдать 1 приказ отряду <strong>REGIMENT</strong>. Он может отдавать только приказы Duty and Honour! и Fix Bayonets!.</p>
+9732ca6c|<p>Один раз за боевой раунд, в начале любой фазы, ты можешь выбрать один дружественный отряд <strong>ASTRA MILITARUM INFANTRY</strong> в боевом шоке в пределах 12" от этой модели. Тогда одна модель этого отряда уничтожена, и отряд больше не в боевом шоке.</p>
+1142fb9d|<p>Пока в одном отряде с этой моделью есть другая модель <strong>OFFICER</strong>, ты можешь перебрасывать проверки боевого шока этого отряда.</p>
+7de5f102|<ul> <li><strong>1 Lord Commissar</strong></li> <li><strong>5 Veteran Guardsmen</strong></li> </ul> <p><strong>Lord Commissar вооружён:</strong> laspistol; power weapon. <strong>Один Veteran Guardsman вооружён:</strong> laspistol; chainsword. <strong>Один Veteran Guardsman вооружён:</strong> laspistol; close combat weapon; alchemyk counteragents; servo‐scribes. <strong>Один Veteran Guardsman вооружён:</strong> lasgun; close combat weapon; master vox. <strong>Один Veteran Guardsman вооружён:</strong> lasgun; close combat weapon; regimental standard. <strong>Один Veteran Guardsman вооружён:</strong> boltgun; close combat weapon.</p>
+d0858013|<ul> <li>Chainsword одного Veteran Guardsman можно заменить на одно из следующего: ◦ 1 trench club ◦ 1 power weapon</li> </ul>
+818affc9|<ul> <li>Lord Commissar может получить 1 plasma pistol.</li> </ul>
+5b2022ec|<ul> <li>Power weapon у Lord Commissar можно заменить на 1 power fist.</li> </ul>
+f5b25b04|<ul> <li>Boltgun одного Veteran Guardsman можно заменить на одно из следующего: ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 meltagun ◦ 1 plasma gun</li> </ul>
+bca0be7d|<ul> <li>1 Veteran Guardsman без alchemyk counteragents может заменить laspistol на одно из следующего: ◦ 1 bolt pistol ◦ 1 plasma pistol</li> </ul>
+4d1d10e0|<p>Этот отряд можно присоединить к следующим отрядам:</p> <ul> <li><strong>DEATH KORPS OF KRIEG</strong></li> <li><strong>KRIEG COMBAT ENGINEERS</strong></li> </ul>
+dfb40bc2|<p>Пока в этом отряде есть <strong>OFFICER</strong>, ты можешь выбирать его целью стратагем, даже если он в боевом шоке, а отданные ему приказы не перестают действовать, если он попадает в боевой шок.</p>
+37556dd4|<p>Один раз за битву, отдавая приказ, Lord Commissar может отдать один дополнительный приказ.</p> <p><strong>Примечание разработчиков:</strong> <em>положи рядом с отрядом жетон Servo‐scribes и убери его после использования способности.</em></p>
+cd140c5e|<p>Отряд носителя имеет способность Feel No Pain 6+ против смертельных ран.</p>
+e1004a75|<ul> <li><strong>1 Leman Russ Commander</strong></li> </ul> <p><strong>Модель вооружена:</strong> lascannon; Leman Russ battle cannon; armoured tracks.</p>
+dce50eaa|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 heavy bolters ◦ 2 heavy flamers ◦ 2 multi-meltas ◦ 2 plasma cannons</li> </ul>
+17e86214|<ul> <li>Lascannon этой модели можно заменить на одно из следующего: ◦ 1 heavy bolter ◦ 1 heavy flamer</li> </ul>
+cd7fd844|<ul> <li>Leman Russ battle cannon этой модели можно заменить на одно из следующего: ◦ 1 demolisher battle cannon ◦ 1 eradicator nova cannon ◦ 1 executioner plasma cannon ◦ 1 exterminator autocannon ◦ 1 punisher gatling cannon ◦ 1 vanquisher battle cannon</li> </ul>
+e6661618|<p>Этот <strong>OFFICER</strong> может отдать до 2 приказов отрядам <strong>SQUADRON</strong>.</p>
+988c3df9|<p>Каждый раз, когда эта модель отдаёт приказ, она может отдать его подходящему отряду на расстоянии до 12".</p>
+28d11450|<p>Когда эта модель уничтожена, брось один D6: на 2+ не убирай её из игры — после того как отряд атакующей модели закончит атаки, она может стрелять, как если бы сейчас была твоя фаза стрельбы и у неё были все раны. Затем модель убирается из игры.</p>
+97d7cf50|<ul> <li><strong>1 Tempestor Prime</strong></li> <li><strong>4 Tempestus Scions</strong></li> </ul> <p><strong>Tempestor Prime вооружён:</strong> bolt pistol; Tempestus dagger. <strong>Каждый Tempestus Scion вооружён:</strong> hot-shot lasgun; close combat weapon.</p>
+e929ec83|<ul> <li>1 Tempestus Scion с hot‐shot lasgun может получить 1 regimental standard (hot‐shot lasgun этой модели нельзя заменить).</li> </ul>
+fa90d53c|<ul> <li>Hot-shot lasgun одного Tempestus Scion можно заменить на 1 hot-shot laspistol и 1 master vox.</li> </ul>
+4da4cbd2|<ul> <li> <p>Любое количество Tempestus Scions может заменить hot-shot lasgun на одно из следующего:* ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 hot-shot volley gun ◦ 1 meltagun ◦ 1 plasma gun</p> </li> <li> <p>Нельзя выбирать одно и то же оружие из этого списка больше одного раза на отряд.</p> </li> </ul>
+eeb3df02|<ul> <li>Bolt pistol у Tempestor Prime можно заменить на одно из следующего: ◦ 1 plasma pistol ◦ 1 command rod</li> </ul>
+6e64b12e|<ul> <li>Hot-shot lasgun одного Tempestus Scion можно заменить на одно из следующего: ◦ 1 hot-shot laspistol и 1 medi-pack ◦ 1 hot‐shot lasgun, 1 hot‐shot laspistol и 1 medi‐pack (hot‐shot lasgun этой модели нельзя заменить)</li> </ul>
+2f3f4b5e|<p>Этот отряд можно присоединить к следующему отряду:</p> <ul> <li><strong>TEMPESTUS SCIONS</strong></li> </ul>
+67f7918c|<p>Пока в этом отряде есть Tempestor Prime, стрелковое оружие моделей отряда имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+1354eb3f|<p>Пока носитель возглавляет отряд, на этот отряд одновременно могут действовать до двух разных приказов.</p>
+aa281826|<p>В начале твоей командной фазы, если в отряде носителя меньше моделей, чем начальная численность, ты можешь вернуть в него до D3 уничтоженных моделей Tempestus Scions.</p>
+61c89c71|<p>Каждый раз, когда эта модель совершает атаку в ближнем бою, если её отряд не в боевом шоке, ты можешь перебросить бросок на попадание.</p>
+ffe948e6|<ul> <li><strong>1 Ogryn Bodyguard</strong></li> </ul> <p><strong>Модель вооружена:</strong> ripper gun; close combat weapon; huge knife.</p>
+45c4b8d3|<ul> <li>Huge knife этой модели можно заменить на одно из следующего: ◦ 1 brute shield ◦ 1 slabshield</li> </ul>
+274137ea|<ul> <li>Ripper gun этой модели можно заменить на одно из следующего: ◦ 1 grenadier gauntlet ◦ 1 Bullgryn maul</li> </ul>
+34335dda|<p>В начале шага объявления боевых построений эта модель должна присоединиться к одному отряду <strong>COMMAND SQUAD</strong> твоей армии (к <strong>COMMAND SQUAD</strong> может присоединиться не больше одной модели <strong>LOYAL PROTECTOR</strong>). До конца битвы модель считается частью этого <strong>COMMAND SQUAD</strong>, и его начальная численность соответственно увеличивается. Если присоединить её нельзя, она не участвует в битве и считается уничтоженной.</p> <p>Пока модель присоединена к отряду, она может садиться в любой <strong>TRANSPORT</strong>, в который может сесть этот отряд, и занимает место 3 моделей.</p> <p>Эту модель нельзя выбрать твоим <strong>WARLORD</strong> и нельзя дать ей улучшения.</p>
+7fac1bfc|<p>У носителя характеристика Ран равна 7.</p>
+126c607a|<ul> <li><strong>1 Primaris Psyker</strong></li> </ul> <p><strong>Модель вооружена:</strong> laspistol; Psychic Maelstrom; force weapon.</p>
+d5771dee|<p>Пока эта модель возглавляет отряд, модели этого отряда имеют способность Feel No Pain 4+ против психических атак.</p>
+b89b6f05|<p>В начале фазы стрельбы противника ты можешь бросить один D6: на 1 отряд этого <strong>PSYKER</strong> получает D3 смертельных ран; на 2+ до конца фазы модели отряда этого <strong>PSYKER</strong> имеют инвульнерабельный спасбросок 4+.</p>
+c4bfcc42|<p>Пока у этой модели осталось 1‐6 ран, каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+34d0176e|<ul> <li><strong>1 Rogal Dorn Commander</strong></li> </ul> <p><strong>Модель вооружена:</strong> castigator gatling cannon; heavy stubber; twin battle cannon; armoured tracks.</p>
+ad59d5ec|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 heavy bolters ◦ 2 multi‐meltas</li> </ul>
+fe040f7f|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 meltaguns ◦ 2 дополнительных heavy stubbers</li> </ul>
+534a767b|<ul> <li>Castigator gatling cannon этой модели можно заменить на 1 pulveriser cannon.</li> </ul>
+b983cba2|<ul> <li>Twin battle cannon этой модели можно заменить на 1 oppressor cannon и 1 coaxial autocannon.</li> </ul>
+b7725b71|<p>Каждый раз, когда эта модель выбрана для стрельбы, при разыгрывании её атак ты можешь перебросить один бросок на попадание, один бросок на ранение и один бросок на урон.</p>
+b5ce1956|<ul> <li><strong>1 Tech-Priest Enginseer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Mechanicus pistol; Enginseer axe; servo-arm.</p>
+4bd61e45|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>CADIAN SHOCK TROOPS</strong></li> <li><strong>CATACHAN JUNGLE FIGHTERS</strong></li> <li><strong>DEATH KORPS OF KRIEG</strong></li> <li><strong>KASRKIN</strong></li> <li><strong>KRIEG COMBAT ENGINEERS</strong></li> </ul>
+16a94c05|<p>Если дружественная модель <strong>ASTRA MILITARUM VEHICLE</strong> уничтожена в пределах 12" от этой модели, до конца битвы Enginseer axe этой модели имеет характеристику Атак 6.</p>
+e86b6973|<p>В твоей командной фазе выбери одну дружественную модель <strong>ASTRA MILITARUM VEHICLE</strong> в пределах 3" от этой модели. Она восстанавливает до D3 потерянных ран и до начала твоей следующей командной фазы имеет инвульнерабельный спасбросок 4+. Каждую модель можно выбрать для этой способности только один раз за ход.</p>
+79fdda78|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>ASTRA MILITARUM VEHICLE</strong>, она имеет способность Lone Operative.</p>
+0e9bc65b|<ul> <li><strong>1 Shock Trooper Sergeant и 9 Shock Troopers</strong> ИЛИ</li> <li><strong>2 Shock Trooper Sergeants и 18 Shock Troopers</strong></li> </ul> <p><strong>Каждый Shock Trooper Sergeant вооружён:</strong> laspistol; chainsword. <strong>Каждый Shock Trooper вооружён:</strong> lasgun; close combat weapon.</p> <p><em>К этому отряду можно присоединить до двух лидеров, если не больше одного из них — отряд</em> <strong>COMMAND SQUAD</strong>. <em>В таком случае, если отряд телохранителей уничтожен, присоединённые лидеры становятся отдельными отрядами со своей исходной начальной численностью</em></p>
+e63c8139|<ul> <li>На каждые 10 моделей отряда 1 Shock Trooper с lasgun может получить 1 vox-caster (lasgun этой модели нельзя заменить).</li> </ul>
+406dc648|<ul> <li>Любое количество Shock Trooper Sergeants может заменить laspistol и chainsword на 1 Sergeant’s autogun и 1 close combat weapon.</li> </ul>
+7c3afa13|<ul> <li>Любое количество Shock Trooper Sergeants может заменить laspistol на 1 bolt pistol.</li> </ul>
+2a1abd1f|<ul> <li> <p>На каждые 10 моделей отряда до 2 Shock Troopers могут заменить lasgun на одно из следующего:* ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 meltagun ◦ 1 plasma gun</p> </li> <li> <p>Нельзя выбирать одно и то же оружие больше одного раза на отряд, а если в отряде 20 моделей — больше двух раз.</p> </li> </ul>
+a2f8b9d8|<p>Каждый раз, когда ты выбираешь отряд носителя целью стратагемы, брось один D6, прибавив 1, если в пределах 6" есть одна или несколько дружественных моделей <strong>OFFICER</strong>: на 5+ ты получаешь 1CP.</p>
+e7e754cd|<ul> <li><strong>1 Jungle Fighter Sergeant и 9 Jungle Fighters</strong> ИЛИ</li> <li><strong>2 Jungle Fighter Sergeants и 18 Jungle Fighters</strong></li> </ul> <p><strong>Каждый Jungle Fighter Sergeant вооружён:</strong> laspistol; close combat weapon. <strong>Каждый Jungle Fighter вооружён:</strong> lasgun; close combat weapon.</p> <p><em>К этому отряду можно присоединить до двух лидеров, если не больше одного из них — отряд</em> <strong>COMMAND SQUAD</strong>. <em>В таком случае, если отряд телохранителей уничтожен, присоединённые лидеры становятся отдельными отрядами со своей исходной начальной численностью.</em></p>

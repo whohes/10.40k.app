@@ -1,0 +1,20 @@
+8f57eb73|<p>Пока у этой модели осталось 1–20 ран, вычти 10 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+6779feaa|<ul> <li><strong>1 Reaver Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> Reaver apocalypse launcher; Reaver gatling blaster; Reaver laser blaster; Reaver feet.</p>
+4cc9a951|<ul> <li>Reaver laser blaster этой модели можно заменить на одно из следующего: ◦ 1 Reaver gatling blaster ◦ 1 Reaver melta cannon ◦ 1 Reaver volcano cannon</li> </ul>
+dfdb3ce7|<ul> <li>Reaver gatling blaster этой модели можно заменить на одно из следующего: ◦ 1 Reaver laser blaster ◦ 1 Reaver melta cannon ◦ 1 Reaver volcano cannon ◦ 1 Reaver power fist</li> </ul>
+27cdcebf|<p>Пока у этой модели осталось 1–26 ран, вычти 10 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+3af4681a|<ul> <li><strong>1 Warbringer Nemesis Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 anvillus defence batteries; 3 ardex-defensor maulers; Nemesis quake cannon; Reaver gatling blaster; Reaver laser blaster; Nemesis feet.</p>
+9e9e326b|<ul> <li>Reaver gatling blaster этой модели можно заменить на одно из следующего: ◦ 1 Reaver laser blaster ◦ 1 Reaver melta cannon ◦ 1 Reaver volcano cannon</li> </ul>
+067be620|<ul> <li>Nemesis quake cannon этой модели можно заменить на 1 Nemesis volcano cannon.</li> </ul>
+864198ac|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда дружественная модель <strong>IMPERIUM</strong> атакует этот вражеский отряд, при критическом ранении улучшай характеристику Бронебойности этой атаки на 1.</p>
+7166fd31|<p>Пока у этой модели осталось 1–13 ран, вычти 8 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+ca692727|<ul> <li><strong>1 Warhound Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> Warhound plasma blastgun; Warhound vulcan mega-bolter; Warhound feet.</p>
+fa1d3273|<ul> <li>Warhound plasma blastgun этой модели можно заменить на одно из следующего: ◦ 1 Warhound inferno gun ◦ 1 Warhound turbo-laser destructor ◦ 1 Warhound vulcan mega-bolter</li> </ul>
+7d0637c2|<ul> <li>Warhound vulcan mega-bolter этой модели можно заменить на одно из следующего: ◦ 1 Warhound inferno gun ◦ 1 Warhound plasma blastgun ◦ 1 Warhound turbo-laser destructor</li> </ul>
+0e0462a7|<p>Пока у этой модели осталось 1–33 раны, вычти 15 из её характеристики Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+656d170f|<ul> <li><strong>1 Warlord Titan</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 apocalypse launchers; 2 ardex-defensor lascannons; 2 ardex-defensor maulers; macro gatling blaster; arioch power claw; Warlord feet.</p>
+c1a772d1|<ul> <li>2 apocalypse launchers этой модели можно заменить на 2 laser blasters.</li> </ul>
+28f91657|<ul> <li>Macro gatling blaster этой модели можно заменить на одно из следующего: ◦ 1 arioch power claw ◦ 1 belicosa volcano cannon ◦ 1 mori quake cannon ◦ 1 sunfury plasma annihilator</li> </ul>
+788031b8|<ul> <li>Arioch power claw этой модели можно заменить на одно из следующего: ◦ 1 belicosa volcano cannon ◦ 1 macro gatling blaster ◦ 1 mori quake cannon ◦ 1 sunfury plasma annihilator</li> </ul>
+76da5be5|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. Этот отряд должен пройти проверку боевого шока.</p>
+9c8491c8|<p>Каждый раз, когда ты выбираешь эту модель целью стратагемы, тратишь вчетверо больше CP, чем указано в стратагеме.</p>

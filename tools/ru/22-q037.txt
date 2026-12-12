@@ -1,0 +1,67 @@
+20ccc975|<ul> <li><strong>1 Warpsmith</strong></li> </ul> <p><strong>Модель вооружена:</strong> flamer tendril; melta tendril; plasma pistol; forge weapon.</p>
+be81a711|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>CHOSEN</strong></li> <li><strong>HAVOCS</strong></li> <li><strong>LEGIONARIES</strong></li> </ul>
+7b0a1294|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>HERETIC ASTARTES VEHICLE</strong>, она имеет способность Lone Operative.</p>
+fa8b0d6e|<p>В конце твоей фазы движения выбери один вражеский отряд <strong>VEHICLE</strong> в пределах 12" от этой модели. Он должен пройти проверку боевого шока.</p>
+f95e7d63|<p>В твоей командной фазе выбери одну дружественную модель <strong>HERETIC ASTARTES VEHICLE</strong> в пределах 3" от этой модели. Она восстанавливает до D3 потерянных ран, и до начала твоей следующей командной фазы каждый раз, когда этот <strong>VEHICLE</strong> атакует, прибавляй 1 к броску на попадание. Каждую модель можно выбрать для этой способности только один раз за командную фазу.</p>
+4765af6d|<ul> <li><strong>1 Cultist Champion</strong></li> <li><strong>9-19 Chaos Cultists</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> autopistol; brutal assault weapon.</p>
+8a8536fa|<ul> <li>Autopistol у Cultist Champion можно заменить на 1 bolt pistol.</li> </ul>
+f1b73089|<ul> <li><strong>1 Aspiring Champion</strong></li> <li><strong>4-9 Legionaries</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; boltgun; close combat weapon.</p>
+a9b05d39|<ul> <li> <p>Boltgun у Aspiring Champion можно заменить на одно из следующего: ◦ 1 plasma pistol* ◦ 1 accursed weapon ◦ 1 Astartes chainsword ◦ 1 heavy melee weapon</p> </li> <li> <p>Не более 1 на модель.</p> </li> </ul>
+4b181ecc|<ul> <li>Boltgun у одного Legionary можно заменить на 1 balefire tome.</li> </ul>
+81a6ecd1|<ul> <li>1 модель может получить 1 Chaos icon.</li> </ul>
+68c64300|<ul> <li>На каждые 5 моделей в отряде boltgun у 1 Legionary можно заменить на одно из следующего (без повторов): ◦ 1 plasma pistol и 1 Astartes chainsword ◦ 1 flamer ◦ 1 havoc autocannon ◦ 1 heavy bolter ◦ 1 lascannon ◦ 1 meltagun ◦ 1 missile launcher ◦ 1 plasma gun ◦ 1 reaper chaincannon</li> </ul>
+c78a5d8d|<ul> <li>Любое количество Legionaries может заменить boltgun на 1 Astartes chainsword.</li> </ul>
+75a219b3|<ul> <li>Boltgun у одного Legionary можно заменить на 1 heavy melee weapon.</li> </ul>
+62928b23|<ul> <li> <p>Bolt pistol у Aspiring Champion можно заменить на одно из следующего: ◦ 1 plasma pistol* ◦ 1 accursed weapon ◦ 1 Astartes chainsword ◦ 1 heavy melee weapon</p> </li> <li> <p>Не более 1 на модель.</p> </li> </ul>
+d1b795c9|<ul> <li><strong>1 Biker Champion</strong></li> <li><strong>2-5 Chaos Bikers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; combi-bolter; close combat weapon.</p>
+6991acd9|<ul> <li>До 2 Chaos Bikers могут заменить combi-bolter на 1 combi-weapon или получить одно из следующего: ◦ 1 flamer ◦ 1 meltagun ◦ 1 plasma gun</li> </ul>
+424f01ff|<ul> <li>Bolt pistol у Biker Champion можно заменить на одно из следующего: ◦ 1 plasma pistol ◦ 1 accursed weapon ◦ 1 Astartes chainsword ◦ 1 power fist</li> </ul>
+2fc76d9c|<ul> <li>Любое количество Chaos Bikers может заменить bolt pistol на 1 Astartes chainsword.</li> </ul>
+887f0c41|<p>Каждый раз, когда модель этого отряда совершает атаку ближнего боя, если отряд в этом ходу сделал движение чарджа, улучшай Силу атаки на 1.</p>
+8073823e|<ul> <li><strong>3-6 Torments</strong></li> <li><strong>5-10 Mutants</strong></li> </ul> <p><strong>Каждый Torment вооружён:</strong> hideous mutations. <strong>Каждый Mutant вооружён:</strong> blasphemous appendages.</p>
+79afa2cd|<p>Mutant: 25 мм; Torment: 40 мм</p>
+766444a4|<p>Каждый раз, когда вражеский отряд выстрелил, если этими атаками уничтожены одна или несколько моделей этого отряда, он может сделать движение Horde. Брось один D6: отряд перемещается на число дюймов до результата, но должен закончить движение как можно ближе к ближайшему вражескому отряду (кроме <strong>AIRCRAFT</strong>). При этом модели могут входить в зону ближнего боя этого отряда. Отряд в боевом шоке не может делать движение Horde.</p>
+83441bca|<p>Пока вражеский отряд (кроме отрядов <strong>VEHICLE</strong>) в пределах 3" от этого отряда, вычитай 1 из Контроля целей его моделей.</p>
+8ae8aae4|<ul> <li><strong>1 Terminator Champion</strong></li> <li><strong>4-9 Chaos Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> combi-bolter; accursed weapon.</p>
+050737f4|<ul> <li>На каждые 5 моделей в отряде у 1 модели accursed weapon можно заменить на 1 chainfist.</li> </ul>
+06854704|<ul> <li>Любое количество моделей может заменить combi-bolter на 1 combi-weapon.</li> </ul>
+4bf3cc88|<ul> <li>На каждые 5 моделей в отряде combi-bolter у 1 Terminator можно заменить на одно из следующего: ◦ 1 heavy flamer ◦ 1 reaper autocannon</li> </ul>
+64835eec|<ul> <li>На каждые 5 моделей в отряде до 3 моделей могут заменить accursed weapon на 1 power fist.</li> </ul>
+30a1bfcc|<ul> <li>На каждые 5 моделей в отряде у 1 модели combi-bolter и accursed weapon можно заменить на 1 paired accursed weapons.</li> </ul>
+47e6ac82|<p>Каждый раз, когда этот отряд заключает Тёмный пакт, до конца фазы каждый раз, когда модель этого отряда атакует, ты можешь перебросить бросок на попадание.</p>
+494071f4|<ul> <li><strong>1 Chosen Champion</strong></li> <li><strong>4-9 Chosen</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> boltgun; bolt pistol; accursed weapon.</p>
+afac5183|<ul> <li>На каждые 5 моделей в отряде 1 модель с boltgun может заменить accursed weapon на 1 power fist. Boltgun этой модели нельзя заменить.</li> </ul>
+c2b778b8|<ul> <li>На каждые 5 моделей в отряде у 1 модели boltgun и accursed weapon можно заменить на 1 paired accursed weapons.</li> </ul>
+47e857a3|<ul> <li>На каждые 5 моделей в отряде до 2 моделей могут заменить bolt pistol на 1 plasma pistol.</li> </ul>
+97247742|<ul> <li>На каждые 5 моделей в отряде до 2 моделей могут заменить boltgun на 1 combi-weapon.</li> </ul>
+279a9a3c|<ul> <li><strong>1 Fellgor Champion</strong></li> <li><strong>9 Fellgor Beastmen</strong></li> </ul> <p><strong>Fellgor Champion вооружён:</strong> bolt pistol; chainsword. <strong>Каждый Fellgor Beastman вооружён:</strong> autopistol; close combat weapon.</p>
+b96b4415|<ul> <li>Close combat weapon у 1 Fellgor Beastman можно заменить на 1 corrupted stave.</li> </ul>
+9c97eb32|<ul> <li>Bolt pistol у Fellgor Champion можно заменить на 1 plasma pistol.</li> </ul>
+b4e423a5|<ul> <li>Close combat weapon у 1 Fellgor Beastman можно заменить на 1 great weapon.</li> </ul>
+ab410a9c|<p>Если этот отряд начинает игру в стратегическом резерве, его можно выставить на шаге подкреплений твоей первой, второй или третьей фазы движения, независимо от правил миссии. Пока он в стратегическом резерве, при его выставлении на поле боя считай номер текущего боевого раунда на один больше фактического.</p>
+37e5f356|<ul> <li><strong>1 Havoc Champion</strong></li> <li><strong>4 Havocs</strong></li> </ul> <p><strong>Havoc Champion вооружён:</strong> flamer; Astartes chainsword. <strong>2 Havocs вооружены:</strong> Havoc autocannon; close combat weapon. <strong>2 Havocs вооружены:</strong> Havoc lascannon; close combat weapon.</p>
+b275ea22|<ul> <li>Astartes chainsword у Havoc Champion можно заменить на одно из следующего: ◦ 1 accursed weapon ◦ 1 power fist</li> </ul>
+3478ab1e|<ul> <li>Flamer у Havoc Champion можно заменить на одно из следующего: ◦ 1 boltgun ◦ 1 meltagun ◦ 1 plasma gun ◦ 1 plasma pistol ◦ 1 accursed weapon ◦ 1 power fist</li> </ul>
+eba58242|<ul> <li>Любое количество Havocs может заменить Havoc autocannon или Havoc lascannon на одно из следующего: ◦ 1 Havoc autocannon ◦ 1 Havoc heavy bolter ◦ 1 Havoc lascannon ◦ 1 Havoc missile launcher ◦ 1 Havoc reaper chaincannon</li> </ul>
+62aece74|<p>Каждый раз, когда модель этого отряда атакует стрелковым оружием, ты можешь игнорировать любые модификаторы броска на попадание и любые модификаторы Навыка стрельбы этого оружия.</p>
+8175d906|<ul> <li><strong>3 Mutilators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 1 fleshmetal weapons.</p>
+ba90451c|<p>Ты можешь перебрасывать броски на чардж этого отряда, и каждый раз, когда он делает движение чарджа, выбери один вражеский отряд и брось один D6 за каждую модель этого отряда в его зоне ближнего боя: за каждый результат 4+ этот отряд получает D3 смертельных ран.</p>
+c68b44bc|<ul> <li><strong>1 Visionary</strong></li> <li><strong>4-9 Legionaries</strong></li> </ul> <p><strong>Visionary вооружён:</strong> bolt pistol; Nostraman chainblade. <strong>Каждый Legionary вооружён:</strong> bolt pistol; boltgun; close combat weapon.</p>
+df3c377a|<ul> <li>Boltgun у одного Legionary можно заменить на одно из следующего: ◦ 1 flamer ◦ 1 meltagun ◦ 1 plasma gun</li> </ul>
+fa518e99|<ul> <li>Если в отряде 10 моделей, boltgun у одного Legionary можно заменить на одно из следующего: ◦ 1 heavy bolter ◦ 1 missile launcher</li> </ul>
+213ba61b|<ul> <li>До четырёх Legionaries могут заменить boltgun на одно из следующего (без повторов): ◦ 1 accursed weapon ◦ 1 Nostraman chainglaive ◦ 1 paired accursed weapons ◦ 1 voice eater и 1 Astartes chainsword</li> </ul>
+0d4ce940|<ul> <li>Bolt pistol у Visionary можно заменить на 1 plasma pistol.</li> </ul>
+4df468f6|<ul> <li>Nostraman chainblade у Visionary можно заменить на одно из следующего: ◦ 1 accursed weapon ◦ 1 power fist</li> </ul>
+835a398d|<p>Если отряд <strong>CHARACTER</strong> твоей армии со способностью Leader (кроме <strong>EPIC HEROES</strong>) можно присоединить к отряду <strong>LEGIONARIES</strong>, вместо этого его можно присоединить к этому отряду.</p>
+4e14d178|<p>Каждый раз, когда модель этого отряда атакует вражеский отряд ниже исходной начальной численности, прибавляй 1 к броску на попадание. Если тот отряд ниже половины численности, прибавляй также 1 к броску на ранение.</p>
+02aded23|<p>Вражеские отряды (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) нельзя выбирать целью стратагем, пока они в зоне ближнего боя отряда носителя.</p>
+ed157fa0|<ul> <li><strong>2 Obliterators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> fleshmetal guns; crushing fists.</p>
+d8bdbd0d|<p>Один раз за битву, в фазе стрельбы, этот отряд может использовать эту способность. Тогда до конца фазы стрелковое оружие моделей этого отряда имеет способность <strong>[INDIRECT FIRE]</strong>.</p>
+2eb9da48|<ul> <li><strong>1 Possessed Champion</strong></li> <li><strong>4-9 Possessed</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> hideous mutations.</p>
+c1f40c9c|<p>Один раз за битву, когда этот отряд заключает Тёмный пакт, до конца фазы оружие его моделей имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+51547cf1|<ul> <li><strong>1 Raptor Champion</strong></li> <li><strong>4-9 Raptors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; Astartes chainsword.</p>
+755a386e|<ul> <li>Bolt pistol у Raptor Champion можно заменить на 1 plasma pistol.</li> </ul>
+792126c7|<ul> <li>На каждые 5 моделей в отряде 1 Raptor может заменить Astartes chainsword на 1 mutations.</li> </ul>
+0e8a804d|<ul> <li>На каждые 5 моделей в отряде до 2 Raptors могут заменить bolt pistol на 1 plasma pistol (Astartes chainsword этих моделей нельзя заменить).</li> </ul>
+5821eb9f|<ul> <li>Если в отряде 10 моделей, ещё до 2 Raptors могут заменить Astartes chainsword на один из вариантов (каждый вариант не более одного раза): 1 flamer и 1 close combat weapon; 1 meltagun и 1 close combat weapon; 1 plasma gun и 1 close combat weapon</li> </ul>
+ab1e126a|<ul> <li>До 2 Raptors могут заменить Astartes chainsword на один из вариантов (каждый вариант не более одного раза): 1 flamer и 1 close combat weapon; 1 meltagun и 1 close combat weapon; 1 plasma gun и 1 close combat weapon</li> </ul>

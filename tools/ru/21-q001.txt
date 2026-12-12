@@ -1,0 +1,62 @@
+7c46d89d|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BATTLE SISTERS SQUAD</strong></li> <li><strong>CELESTIAN SACRESANTS</strong></li> <li><strong>DOMINION SQUAD</strong></li> <li><strong>RETRIBUTOR SQUAD</strong></li> </ul> <p><em>Эту модель можно присоединить к</em> <strong>BATTLE SISTERS SQUAD</strong>, <em>даже если к нему уже присоединён один отряд</em> <strong>CANONESS</strong>, <strong>PALATINE</strong>, <strong>JUNITH ERUITA</strong> <em>или</em> <strong>AESTRED THURGA</strong>. <em>Если так сделать и отряд телохранителей уничтожен, присоединённые к нему лидеры становятся отдельными отрядами со своей исходной начальной численностью.</em></p>
+a220faff|<p>Пока эта модель возглавляет отряд, прибавь 1 к характеристике Контроля целей моделей этого отряда.</p>
+833b40ca|<p>Пока вражеский отряд находится в пределах 6" от этой модели, ухудшай характеристику Лидерства его моделей на 1.</p>
+6dc5bc9c|<ul> <li><strong>1 Hospitaller</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; chirurgeon’s tools.</p>
+54b27d5a|<p>Пока эта модель возглавляет отряд, в твоей командной фазе ты можешь вернуть в этот отряд до 1 уничтоженной модели (кроме моделей <strong>CHARACTER</strong>). Если хочешь, сначала можешь сбросить 1 кубик чуда; тогда вместо этого можно вернуть до D3+1 уничтоженных моделей (кроме моделей <strong>CHARACTER</strong>).</p>
+46a1b6ae|<ul> <li><strong>1 Imagifier</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; boltgun; close combat weapon.</p>
+038addf2|<p>Каждый раз, когда ты получаешь кубик чуда из-за уничтожения отряда или модели <strong>ADEPTA SORORITAS</strong> твоей армии, если они уничтожены в пределах 12" от этой модели, ты можешь перебросить значение этого кубика чуда перед тем, как добавить его в пул.</p>
+08469511|<p>Пока эта модель возглавляет отряд, модели этого отряда имеют Спасбросок 2+ и инвульнерабельный спасбросок 4+.</p>
+20810b7d|<ul> <li><strong>1 Ministorum Priest</strong></li> </ul> <p><strong>Модель вооружена:</strong> zealot’s vindictor.</p>
+40e4b0bb|<ul> <li>Zealot’s vindictor этой модели можно заменить на 1 holy pistol и 1 power weapon.</li> </ul>
+14c0a4bc|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>ARCO-FLAGELLANTS</strong></li> <li><strong>BATTLE SISTERS SQUAD</strong></li> <li><strong>DOMINION SQUAD</strong></li> <li><strong>SISTERS NOVITIATE SQUAD</strong></li> </ul>
+19dba4c8|<p>Если на шаге объявления боевых построений (Declare Battle Formations) эта модель присоединена к <strong>DOMINION SQUAD</strong>, она получает способность Scouts 6". Если она присоединена к <strong>SISTERS NOVITIATE SQUAD</strong>, она получает способность Infiltrators.</p>
+6f87f9c2|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда совершает атаку в ближнем бою, прибавляй 1 к броску на ранение.</p>
+64a81f4c|<p>Один раз за битву, в фазе боя, эта модель может использовать эту способность. Тогда до конца фазы улучшай характеристики Атак и Силы её оружия ближнего боя на 3.</p>
+2c4ec07d|<ul> <li><strong>1 Palatine</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; Palatine blade.</p>
+b17726e1|<ul> <li>Bolt pistol этой модели можно заменить на 1 plasma pistol.</li> </ul>
+c56e0222|<p>Каждый раз, когда отряд этой модели выбран для боя, ты можешь сбросить 1 кубик чуда. Тогда до конца фазы каждый раз, когда атака ближнего боя этой модели ранит, цель атаки получает 1 смертельную рану в дополнение к обычному урону.</p>
+59d2cbcf|<ul> <li><strong>1 Sister Superior</strong></li> <li><strong>9 Battle Sisters</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; boltgun; close combat weapon.</p>
+39ee9abb|<ul> <li>Boltgun одной Battle Sister можно заменить на одно из следующего: ◦ 1 artificer-crafted storm bolter ◦ 1 meltagun ◦ 1 Ministorum flamer</li> </ul>
+b8152d2a|<ul> <li>1 Battle Sister с 1 boltgun может получить 1 simulacrum imperialis (boltgun этой модели нельзя заменить).</li> </ul>
+bfaca0e8|<ul> <li>Sister Superior может получить одно из следующего: ◦ 1 chainsword ◦ 1 power weapon</li> </ul>
+47153f3d|<ul> <li>Boltgun одной Battle Sister можно заменить на одно из следующего: ◦ 1 artificer-crafted storm bolter ◦ 1 heavy bolter ◦ 1 meltagun ◦ 1 Ministorum flamer ◦ 1 Ministorum heavy flamer ◦ 1 multi-melta</li> </ul>
+79cf0c29|<ul> <li>Boltgun у Sister Superior можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 combi-weapon ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol</li> </ul>
+e22ae2f7|<p>Один раз за битву, после того как этот отряд совершил Act of Faith, ты получаешь 1 кубик чуда.</p> <p><em><strong>Примечание разработчиков:</strong> положи рядом с отрядом жетон Cherub и убери его, когда способность использована.</em></p>
+54b3c0e8|<p>В конце твоей командной фазы за каждый маркер цели под твоим контролем, в пределах досягаемости которого есть один или несколько отрядов твоей армии с этой способностью, брось один D6: на 4+ ты получаешь 1 кубик чуда со значением, равным выпавшему.</p>
+14baa678|<ul> <li><strong>3-10 Arco-flagellants</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> arco-flails.</p>
+ed303752|<p>Каждый раз, когда этот отряд выбран для боя, ты можешь произнести его кодовое слово-триггер (extremis trigger word). Тогда до конца фазы arco-flails моделей этого отряда имеют характеристику Атак 6 и способность <strong>[HAZARDOUS]</strong>.</p>
+2c6fdd50|<ul> <li><strong>1 Celestian Insidiant Superior</strong></li> <li><strong>9 Celestian Insidiants</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> condemnor bolt pistol; null mace</p>
+37c22c91|<ul> <li>Condemnor bolt pistol у Celestian Insidiant Superior можно заменить на 1 inferno pistol.</li> </ul>
+5bbaef50|<ul> <li>До 2 Celestian Insidiants могут заменить condemnor bolt pistol на 1 Ministorum hand flamer.</li> </ul>
+0e8fc3a5|<ul> <li>Один Celestian Insidiant с 1 condemnor bolt pistol может получить 1 Simulacrum Imperialis (condemnor bolt pistol этой модели нельзя заменить).</li> </ul>
+c1c68892|<ul> <li>Condemnor bolt pistol одного Celestian Insidiant можно заменить на 1 Denuncia oratory.</li> </ul>
+1f9d155b|<ul> <li>Condemnor bolt pistol и null mace одного Celestian Insidiant можно заменить на 1 virge of admonition.</li> </ul>
+c866bf41|<ul> <li>До 2 Celestian Insidiants могут заменить condemnor bolt pistol и null mace на 1 blessed sword.</li> </ul>
+f28130d7|<p>Если отряд <strong>CHARACTER</strong> твоей армии можно присоединить к отряду <strong>DOMINION SQUAD</strong>, его можно вместо этого присоединить к этому отряду.</p>
+6ed8eeb8|<p>В начале битвы выбери один отряд армии противника — добычу этого отряда. Каждый раз, когда модель этого отряда атакует свою добычу, атака имеет способность <strong>[PRECISION]</strong>, и ты можешь перебросить бросок на попадание. Способность работает, даже если отряд находится в <strong>TRANSPORT</strong>.</p>
+db549eed|<p>Модели этого отряда имеют способность Feel No Pain 4+ против психических атак и смертельных ран.</p>
+552c5e97|<p>Каждый раз, когда добыча отряда носителя уничтожена, ты можешь выбрать новую добычу из армии противника.</p>
+dc3f2370|<ul> <li><strong>1 Sacresant Superior</strong></li> <li><strong>4-9 Celestian Sacresants</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; hallowed mace.</p>
+b82d442e|<ul> <li>Hallowed mace у Sacresant Superior можно заменить на 1 spear of the faithful.</li> </ul>
+ecb0c0cf|<ul> <li>Bolt pistol у Sacresant Superior можно заменить на одно из следующего: ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol</li> </ul>
+4f46a9a5|<ul> <li>Любое количество моделей может заменить hallowed mace на 1 anointed halberd.</li> </ul>
+9ea89aef|<p>Пока этот отряд возглавляет <strong>ADEPTA SORORITAS CHARACTER</strong>, каждый раз, когда этот отряд атакуют, вычитай 1 из броска на ранение.</p>
+c12d977b|<ul> <li><strong>1 Dominion Superior</strong></li> <li><strong>9 Dominions</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; boltgun; close combat weapon.</p>
+30b8282c|<ul> <li>До 4 Dominions могут заменить boltgun на одно из следующего: ◦ 1 artificer-crafted storm bolter ◦ 1 meltagun ◦ 1 Ministorum flamer</li> </ul>
+01c74ecd|<ul> <li>Dominion Superior может получить одно из следующего: ◦ 1 chainsword ◦ 1 power weapon</li> </ul>
+cabc69a3|<ul> <li>1 Dominion с 1 boltgun может получить 1 simulacrum imperialis (boltgun этой модели нельзя заменить).</li> </ul>
+5ac35532|<ul> <li>Boltgun у Dominion Superior можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 combi-weapon ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol</li> </ul>
+b8639c87|<p>Если на шаге объявления боевых построений (Declare Battle Formations) к этому отряду присоединён лидер и отряд начинает битву в <strong>TRANSPORT</strong>, этот лидер получает способность Scouts 6".</p>
+3b548edc|<p>Один раз за ход, когда вражеский отряд заканчивает обычное движение, рывок или отступление в пределах 9" от этого отряда, если этот отряд не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до D6".</p>
+114d4519|<ul> <li><strong>1 Repentia Superior</strong></li> <li><strong>4-9 Sisters Repentia</strong></li> </ul> <p><strong>Repentia Superior вооружена:</strong> bolt pistol; neural whips. <strong>Каждая Sister Repentia вооружена:</strong> penitent eviscerator.</p>
+b76cbbd7|<p>Repentia Superior: 32 мм Sister Repentia: 28,5 мм</p>
+ede26d2c|<p>Пока в этом отряде есть модель Repentia Superior, каждый раз, когда модель Sisters Repentia этого отряда совершает атаку в ближнем бою, ты можешь перебросить бросок на попадание и бросок на ранение.</p>
+cc4b20a9|<ul> <li><strong>1 Retributor Superior</strong></li> <li><strong>4 Retributors</strong></li> </ul> <p><strong>Retributor Superior вооружена:</strong> bolt pistol; boltgun; close combat weapon. <strong>Каждая Retributor вооружена:</strong> bolt pistol; heavy bolter; close combat weapon.</p>
+c90d0b7d|<ul> <li>Boltgun у Retributor Superior можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 combi-weapon ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol</li> </ul>
+0be7afa2|<ul> <li>Heavy bolter каждой Retributor можно заменить на одно из следующего: ◦ 1 Ministorum heavy flamer ◦ 1 multi-melta</li> </ul>
+c8f8e061|<ul> <li>Retributor Superior может получить одно из следующего: ◦ 1 chainsword ◦ 1 power weapon</li> </ul>
+44fb7228|<p>Дважды за битву, после того как этот отряд совершил Act of Faith, ты получаешь 1 кубик чуда.</p> <p><em><strong>Примечание разработчиков:</strong> положи рядом с отрядом два жетона Cherub и убирай по одному при каждом использовании способности.</em></p>
+2ea753bd|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1. Если такая атака направлена на вражеский отряд, который за битву уничтожил один или несколько отрядов <strong>ADEPTA SORORITAS</strong> твоей армии, также прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+ec34cc61|<ul> <li><strong>1 Miraculist</strong></li> <li><strong>1 Salvationist</strong></li> <li><strong>1 Death Cult Assassin</strong></li> <li><strong>2 Missionaries</strong></li> <li><strong>4 Sanctifiers</strong></li> </ul> <p><strong>Miraculist вооружён:</strong> holy fire; burning hands. <strong>Salvationist вооружён:</strong> close combat weapon; Salvationist medikit. <strong>Death Cult Assassin вооружён:</strong> Death Cult blades. <strong>1 Missionary вооружён:</strong> plasma gun; Sanctifier melee weapon. <strong>1 Missionary вооружён:</strong> Ministorum flamer; Sanctifier melee weapon. <strong>Каждый Sanctifier вооружён:</strong> Ministorum hand flamer; Sanctifier melee weapon.</p>
+85dbdcea|<ul> <li>1 Sanctifier может заменить 1 Sanctifier melee weapon на 1 close combat weapon и 1 simulacrum imperialis.</li> </ul>
+d2c7b1bc|<ul> <li>1 Missionary с 1 plasma gun может получить 1 holy fire (plasma gun этой модели нельзя заменить).</li> </ul>

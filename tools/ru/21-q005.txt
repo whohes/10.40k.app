@@ -1,0 +1,63 @@
+dbebdc1a|<ul> <li>Любое количество моделей может заменить lastrum storm bolter на одно из следующего: ◦ 1 infernus firepike ◦ 1 twin adrathic destructor</li> </ul>
+8f765da2|<ul> <li>Любое количество моделей может заменить solerite power gauntlet на 1 solerite power talon.</li> </ul>
+1608aff5|<p>Если модель твоей армии со способностью Leader можно присоединить к отряду <strong>ALLARUS CUSTODIANS</strong>, её можно вместо этого присоединить к этому отряду.</p>
+e022e468|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по ближайшей допустимой цели, перебрасывай бросок на ранение, равный 1.</p>
+272ce4df|<ul> <li><strong>5 Custodian Guard with Adrasite and Pyrithite Spears</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> adrasite spear.</p>
+c3743564|<ul> <li>Любое количество моделей может заменить adrasite spear на 1 pyrithite spear.</li> </ul>
+8efe533b|<p>Если модель <strong>ADEPTUS CUSTODES</strong> твоей армии со способностью Leader можно присоединить к отряду <strong>CUSTODIAN GUARD</strong>, её можно вместо этого присоединить к этому отряду.</p>
+af16ca6b|<p>Один раз за битву, в начале твоей фазы стрельбы, этот отряд может использовать эту способность. Тогда до конца фазы стрелковое оружие моделей этого отряда имеет способности <strong>[LETHAL HITS]</strong> и <strong>[IGNORES COVER]</strong>.</p>
+54ff69ac|<ul> <li><strong>4-5 Custodian Wardens</strong></li> </ul> <p><strong>Каждая модель вооружена</strong>: guardian spear.</p>
+14a6ffc8|<ul> <li>1 модель может получить 1 vexilla.</li> </ul>
+566e1d9a|<p>Один раз за битву, в начале любой фазы, этот отряд может использовать эту способность. Тогда до конца фазы модели этого отряда имеют способность Feel No Pain 4+.</p>
+bab24e29|<p>Пока этот отряд возглавляет модель <strong>CHARACTER</strong>, каждый раз, когда этот отряд атакуют, если Сила атаки больше Стойкости этого отряда, вычитай 1 из броска на ранение.</p>
+a6198092|<ul> <li><strong>1 Prosecutor Sister Superior</strong></li> <li><strong>3-9 Prosecutors</strong></li> </ul> <p><strong>Каждая модель вооружена</strong>: boltgun; close combat weapon.</p>
+d0cf9dd1|<p>Модели этого отряда имеют способность Feel No Pain 3+ против психических атак и смертельных ран.</p>
+216e87db|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по отряду <strong>PSYKER</strong>, атака имеет способности <strong>[PRECISION]</strong> и <strong>[DEVASTATING WOUNDS]</strong>.</p>
+79d00fe8|<ul> <li><strong>5 Sagittarum Custodians</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> adrastus bolt caliver; misericordia.</p>
+2b342225|<p>Один раз за битву, в начале твоей фазы стрельбы, этот отряд может использовать эту способность. Тогда до конца фазы стрелковое оружие моделей этого отряда имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+7f8c5f54|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько из этих атак. До начала твоего следующего хода, пока этот отряд на поле боя, тот вражеский отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+50abfa05|<ul> <li><strong>3-6 Venatari Custodians</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Venatari lance.</p>
+1a7a337a|<ul> <li>Любое количество моделей может заменить Venatari lance на 1 kinetic destroyer и 1 tarsus buckler.</li> </ul>
+92534b78|<p>Этот отряд не может садиться в <strong>VENERABLE LAND RAIDER</strong>.</p>
+0e2b44c2|<p>Один раз за битву ты можешь выбрать этот отряд целью стратагемы Rapid Ingress за 0CP, даже если в этой фазе уже выбирал этой стратагемой другой отряд.</p>
+3a1030bb|<p>Этот отряд может стрелять и объявлять чардж в ходу, в котором он отступил.</p>
+53f44b9b|<p>Характеристика Ран носителя равна 4</p>
+5dc8da1d|<ul> <li><strong>1 Vigilator Sister Superior</strong></li> <li><strong>3-9 Vigilators</strong></li> </ul> <p><strong>Каждая модель вооружена</strong>: executioner greatblade.</p>
+787a9388|<p>Каждый раз, когда этот отряд атакуют в ближнем бою, вычитай 1 из броска на попадание.</p>
+9304c4f5|<ul> <li><strong>1 Witchseeker Sister Superior</strong></li> <li><strong>3-9 Witchseekers</strong></li> </ul> <p><strong>Каждая модель вооружена</strong>: Witchseeker flamer; close combat weapon.</p>
+a323deee|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. Этот вражеский отряд должен пройти проверку боевого шока.</p>
+771d0ddb|<ul> <li><strong>1 Ares Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 arachnus heavy blaze cannons; arachnus magna-blaze cannon; armoured hull.</p>
+dfcdced9|<p>Каждый раз, когда эта модель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым она прошла. До конца хода модели этого отряда не могут получать преимущество укрытия (Benefit of Cover). Кроме того, брось по одному D6 за каждую модель этого отряда: за каждую 6 отряд получает 1 смертельную рану.</p>
+2ebbbe3b|<ul> <li><strong>1 Orion Assault Dropship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 arachnus heavy blaze cannons; 2 twin lastrum bolt cannons; 2 spiculus heavy bolt launchers; armoured hull.</p>
+2092a13c|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS CUSTODES INFANTRY</strong>. Также она может перевозить 1 <strong>VENERABLE CONTEMPTOR DREADNOUGHT</strong>, 1 <strong>CONTEMPTOR-ACHILLUS DREADNOUGHT</strong> или 1 <strong>CONTEMPTOR GALATUS-DREADNOUGHT</strong>; при этом её вместимость уменьшается до 6 моделей <strong>ADEPTUS CUSTODES INFANTRY</strong>.</p>
+c07a3aa4|<p>Если отряд высаживается из этого <strong>TRANSPORT</strong> до того, как тот двигался, до конца хода этот отряд может объявлять чардж в ходу, в котором он сделал рывок.</p>
+f7bb113f|<ul> <li><strong>1 Anathema Psykana Rhino</strong></li> </ul> <p><strong>Модель вооружена</strong>: storm bolter; armoured tracks.</p>
+778a73c2|<p>Вместимость этой модели — 12 моделей <strong>ANATHEMA PSYKANA INFANTRY</strong>.</p>
+a6e3786a|<p>Эта модель имеет способность Feel No Pain 3+ против психических атак и смертельных ран.</p>
+f6e6340d|<ul> <li><strong>1 Caladius Grav-tank</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin iliastus accelerator cannon; twin lastrum bolt cannon; armoured hull.</p>
+92d4ebc5|<ul> <li>Twin iliastus accelerator cannon этой модели можно заменить на 1 twin arachnus heavy blaze cannon.</li> </ul>
+e8c961ab|<p>Каждый раз, когда эта модель атакует из twin iliastus accelerator cannon вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), атака имеет способность <strong>[LETHAL HITS]</strong>. Каждый раз, когда она атакует из twin arachnus heavy blaze cannon вражеский отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, атака имеет способность <strong>[LETHAL HITS]</strong>.</p>
+59e702f0|<ul> <li><strong>1 Contemptor-Achillus Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lastrum storm bolters; Achillus dreadspear.</p>
+fa1821a1|<ul> <li>2 lastrum storm bolters этой модели можно заменить на одно из следующего: ◦ 2 infernus incinerators ◦ 2 twin adrathic destructors ◦ 1 lastrum storm bolter и 1 infernus incinerator ◦ 1 lastrum storm bolter и 1 twin adrathic destructor ◦ 1 infernus incinerator и 1 twin adrathic destructor</li> </ul>
+e9c8c019|<p>Каждый раз, когда эта модель выбрана для боя, ты можешь выбрать один вражеский отряд в её зоне ближнего боя и бросить один D6, прибавив 2, если в этом ходу модель сделала движение чарджа: на 4–5 этот отряд получает D3 смертельных ран; на 6+ — 3 смертельные раны.</p>
+bea71cf9|<ul> <li><strong>1 Contemptor-Galatus Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> Galatus warblade.</p>
+decddf3c|<p>Каждый раз, когда эту модель атакуют в ближнем бою, вычитай 1 из броска на ранение.</p>
+600412f3|<ul> <li><strong>1 Coronus Grav-carrier</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin arachnus blaze cannon; twin lastrum bolt cannon; armoured hull.</p>
+34d773ed|<p>Вместимость этой модели — 8 моделей <strong>ADEPTUS CUSTODES INFANTRY</strong>.</p>
+c5967942|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда дружественная модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот вражеский отряд, ты можешь перебросить бросок на ранение.</p>
+b2990e4c|<ul> <li><strong>1 Pallas Grav-attack</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin arachnus blaze cannon; armoured hull.</p>
+58358d60|<p>В твоей фазе стрельбы каждый раз, когда эта модель атакует вражеский отряд ниже половины численности (Below Half-strength), прибавляй 1 к броску на ранение.</p>
+89d30f63|<ul> <li><strong>1 Telemon Heavy Dreadnought</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 iliastus accelerator culverins; spiculus bolt launcher; armoured feet.</p>
+3d281c5a|<ul> <li>2 iliastus accelerator culverins этой модели можно заменить на одно из следующего: ◦ 2 arachnus storm cannons ◦ 2 Telemon caestus и 2 twin plasma projectors ◦ 1 iliastus accelerator culverin и 1 arachnus storm cannon ◦ 1 iliastus accelerator culverin, 1 Telemon caestus и 1 twin plasma projector ◦ 1 arachnus storm cannon, 1 Telemon caestus и 1 twin plasma projector</li> </ul>
+038aa053|<p>Если эта модель вооружена 2 Telemon caestus в дополнение к armoured feet, прибавь 2 к Атакам этих Telemon caestus.</p>
+b3ba9bfe|<ul> <li><strong>1 Venerable Contemptor Dreadnought</strong></li> </ul> <p><strong>Модель вооружена</strong>: combi-bolter; multi-melta; Contemptor combat weapon.</p>
+bc90aeaa|<ul> <li>Multi-melta этой модели можно заменить на 1 Kheres-pattern assault cannon.</li> </ul>
+37d21098|<p>Когда эта модель уничтожена в первый раз, убери её из игры, не разыгрывая Deadly Demise. Затем в конце фазы брось один D6: на 2+ снова выставь её на поле боя как можно ближе к месту, где она была уничтожена, и не в зоне ближнего боя вражеских отрядов, с D6 оставшимися ранами.</p>
+c63cf8b2|<ul> <li><strong>1 Venerable Land Raider</strong></li> </ul> <p><strong>Модель вооружена</strong>: 2 godhammer lascannons; twin heavy bolter; armoured tracks.</p>
+74a26762|<p>Вместимость этой модели — 6 моделей <strong>ADEPTUS CUSTODES INFANTRY</strong>.</p>
+0554477f|<p>Каждый раз, когда отряд высаживается из этой модели после её обычного движения, он всё равно может объявить чардж в этом ходу.</p>
+9afd11e6|<ul> <li>Пока отряд <strong>ADEPTUS CUSTODES VEHICLE</strong> твоей армии в исходной начальной численности, если это не <strong>AIRCRAFT</strong> и он не в боевом шоке, прибавь 2 к Контролю целей его моделей.</li> <li>Пока в отряде <strong>ADEPTUS CUSTODES VEHICLE</strong> твоей армии меньше моделей, чем исходная начальная численность, каждый раз, когда его модель атакует, перебрасывай бросок на попадание, равный 1.</li> <li>Пока отряд <strong>ADEPTUS CUSTODES VEHICLE</strong> твоей армии ниже половины численности (Below Half-strength), каждый раз, когда его модель атакует, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</li> </ul>
+f64460c0|<p>Прибавь 2" к Движению моделей отрядов <strong>ADEPTUS CUSTODES WALKER</strong> твоей армии и 1 к их броскам на рывок и на чардж.</p>
+ca097a86|<p>На шаге сбора армий (Muster Armies) ты можешь выбрать до 2 моделей <strong>ADEPTUS CUSTODES WALKER</strong> своей армии. Выбранные отряды получают ключевое слово <strong>CHARACTER</strong>.</p> <p><strong>Примечание разработчиков</strong>: <em>значит, выбранным моделям можно давать улучшения (Enhancements), и одну из них можно сделать своим</em> <strong>WARLORD</strong>.</p>
+0a77c90a|<p>Один отряд <strong>ADEPTUS CUSTODES VEHICLE</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда.</p>
+77771750|<p>До конца фазы каждый раз, когда атакуют модель твоего отряда, если Сила атаки больше Стойкости твоего отряда, вычитай 1 из броска на ранение. </p>

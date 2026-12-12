@@ -1,0 +1,67 @@
+22072e48|<ul> <li>До 4 Devastator Marines могут заменить boltgun на одно из следующего: ◦ 1 grav-cannon ◦ 1 heavy bolter ◦ 1 lascannon ◦ 1 missile launcher ◦ 1 multi-melta ◦ 1 plasma cannon</li> </ul>
+043c9e52|<ul> <li> <p>Bolt pistol и boltgun у Devastator Sergeant можно заменить на два разных оружия из списка:* ◦ 1 Astartes chainsword ◦ 1 bolt pistol ◦ 1 boltgun ◦ 1 combi-weapon ◦ 1 grav-pistol ◦ 1 plasma pistol ◦ 1 power fist ◦ 1 power weapon ◦ 1 thunder hammer</p> </li> <li> <p>Модель может иметь два стрелковых оружия, только если одно из них — Pistol (и Pistol может быть только один)</p> </li> </ul>
+f08e391b|<p>Один раз за битву, после броска на попадание для модели этого отряда, ты можешь заменить результат на немодифицированную 6.</p> <p><em><strong>Примечание разработчиков:</strong> положи рядом с отрядом жетон Armorium Cherub и убери его после использования способности.</em></p>
+16634918|<ul> <li><strong>1 Eliminator Sergeant</strong></li> <li><strong>2 Eliminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; bolt sniper rifle; close combat weapon.</p>
+4efe946d|<ul> <li>Все Eliminators этого отряда могут заменить bolt sniper rifle на 1 las fusil.</li> </ul>
+032c8e10|<ul> <li>Bolt sniper rifle у Eliminator Sergeant можно заменить на одно из следующего: ◦ 1 instigator bolt carbine ◦ 1 las fusil</li> </ul>
+f1f7b680|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, если в нём есть Eliminator Sergeant с instigator bolt carbine, отряд может сделать обычное движение. Тогда до конца хода он не может объявлять чардж.</p>
+1df77e6e|<p>Каждый раз, когда этот отряд остаётся на месте, до начала твоей следующей фазы движения стрелковое оружие его моделей имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+448cc7d0|<ul> <li><strong>1 Eradicator Sergeant</strong></li> <li><strong>2-5 Eradicators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; melta rifle; close combat weapon.</p>
+663654be|<ul> <li>На каждые 3 модели в отряде у 1 Eradicator melta rifle можно заменить на 1 multi-melta.</li> </ul>
+a673736d|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по модели <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на попадание, на ранение и на урон.</p>
+6af4dc8a|<ul> <li><strong>1 Hellblaster Sergeant</strong></li> <li><strong>4-9 Hellblasters</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; plasma incinerator; close combat weapon.</p>
+e900e2f0|<ul> <li>Bolt pistol у Hellblaster Sergeant можно заменить на 1 plasma pistol.</li> </ul>
+3d587d66|<p>Каждый раз, когда модель этого отряда уничтожена, брось один D6: на 3+ не убирай её из игры. Уничтоженная модель может выстрелить после того, как отряд атакующей модели закончит атаки, и затем убирается из игры. При этих атаках все проверки Hazardous автоматически пройдены.</p> <p><em><strong>Примечание разработчиков:</strong> способность срабатывает, даже если модель уничтожена из-за проваленной проверки Hazardous, поэтому такая модель может выстрелить дважды за фазу.</em></p>
+1d87b2c1|<ul> <li><strong>1 Inceptor Sergeant</strong></li> <li><strong>2-5 Inceptors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> assault bolters; close combat weapon.</p>
+6a8765da|<ul> <li>Все модели этого отряда могут заменить assault bolters на 1 plasma exterminators.</li> </ul>
+22be3e73|<p>В твоей фазе движения, когда этот отряд выставляется на поле боя с помощью Deep Strike, он может совершить метеорное снижение. Тогда его можно выставить где угодно на поле боя дальше 6" по горизонтали от всех вражеских отрядов, но до конца хода он не может объявлять чардж.</p>
+1440d2e2|<ul> <li><strong>1 Incursor Sergeant</strong></li> <li><strong>4-9 Incursors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; occulus bolt carbine; paired combat blades.</p>
+46b4c5a0|<ul> <li>Один Incursor может получить 1 haywire mine</li> </ul>
+a52e398d|<p>Каждый раз, когда этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда дружественный отряд <strong>ADEPTUS ASTARTES</strong> атакует этот вражеский отряд, прибавляй 1 к броску на попадание.</p>
+78aeb630|<ul> <li><strong>1 Infernus Sergeant</strong></li> <li><strong>4-9 Infernus Marines</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; pyreblaster; close combat weapon.</p>
+6703b14a|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, ты можешь выбрать один вражеский отряд <strong>INFANTRY</strong>, по которому попала одна или несколько атак pyreblaster. Этот отряд должен пройти проверку боевого шока с −1.</p>
+b88fa280|<ul> <li><strong>1 Infiltrator Sergeant</strong></li> <li><strong>4-9 Infiltrators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; marksman bolt carbine; close combat weapon.</p>
+6c9d3f80|<ul> <li>Эти варианты нельзя выбрать для одной и той же модели.</li> </ul>
+310cb642|<ul> <li>1 Infiltrator может получить 1 helix gauntlet.*</li> </ul>
+42a715b0|<ul> <li>1 Infiltrator может получить 1 Infiltrator comms array.*</li> </ul>
+9eb69895|<p>Вражеские отряды, выставляемые на поле боя из резервов, нельзя выставлять в пределах 12" от этого отряда.</p>
+caf1149d|<p>Модели отряда носителя имеют способность Feel No Pain 6+.</p>
+2bc9b768|<p>Каждый раз, когда ты выбираешь отряд носителя целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+bd031aa0|<ul> <li><strong>1 Reiver Sergeant</strong></li> <li><strong>4-9 Reivers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> special issue bolt pistol; combat knife.</p>
+bf25603f|<ul> <li>Если у Reiver Sergeant есть 1 bolt carbine, он может получить 1 combat knife.</li> </ul>
+bbbb33af|<ul> <li>Все модели этого отряда могут получить по 1 Reiver grav-chute.</li> </ul>
+36439499|<ul> <li>Все модели этого отряда могут получить по 1 grapnel launcher.</li> </ul>
+fa598ce0|<ul> <li>Все модели этого отряда могут заменить combat knife на 1 bolt carbine и 1 close combat weapon.</li> </ul>
+2e8a7f9c|<p>В начале фазы боя каждый вражеский отряд в зоне ближнего боя одного или нескольких отрядов с этой способностью должен пройти проверку боевого шока с −1.</p>
+81ed0062|<p>Пока вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) в пределах 3" от одного или нескольких отрядов с этой способностью, вычитай 1 из Контроля целей его моделей.</p>
+1d8de0ef|<p>Носитель имеет способность Deep Strike.</p>
+65d90f66|<ul> <li><strong>1 Scout Sergeant</strong></li> <li><strong>4-9 Scouts</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; boltgun; close combat weapon.</p>
+57cbd3ea|<ul> <li>Любое количество моделей может заменить boltgun на одно из следующего: ◦ 1 Astartes shotgun ◦ 1 combat knife</li> </ul>
+490e9c99|<ul> <li>На каждые 5 моделей в отряде у 1 Scout boltgun можно заменить на одно из следующего: ◦ 1 heavy bolter ◦ 1 missile launcher</li> </ul>
+fefcb8f6|<ul> <li>Boltgun у Scout Sergeant можно заменить на 1 Astartes chainsword.</li> </ul>
+bb359ada|<ul> <li>На каждые 5 моделей в отряде у 1 Scout boltgun можно заменить на 1 Scout sniper rifle.</li> </ul>
+a645d9e9|<p>В конце хода противника, если этот отряд дальше 6" от всех вражеских моделей, ты можешь убрать его с поля боя и поместить в стратегический резерв.</p>
+7dc6da98|<ul> <li><strong>1 Sternguard Veteran Sergeant</strong></li> <li><strong>4-9 Sternguard Veterans</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Sternguard bolt pistol; Sternguard bolt rifle; close combat weapon.</p>
+9a64ae3f|<ul> <li>Любое количество моделей может заменить Sternguard bolt rifle на 1 combi-weapon.</li> </ul>
+a436bf3e|<ul> <li>Sternguard bolt rifle у Sternguard Veteran Sergeant можно заменить на одно из следующего:</li> </ul> <p>◦ 1 Astartes chainsword ◦ 1 combi-weapon ◦ 1 power weapon ◦ 1 power fist ◦ 1 Astartes chainsword и 1 Sternguard bolt rifle* ◦ 1 power weapon и 1 Sternguard bolt rifle* ◦ 1 power fist и 1 Sternguard bolt rifle*</p> <ul> <li>Sternguard bolt rifle этой модели нельзя заменить.</li> </ul>
+38a0e57c|<ul> <li>На каждые 5 моделей в отряде у 1 Sternguard Veteran Sternguard bolt rifle можно заменить на одно из следующего: ◦ 1 pyrecannon ◦ 1 Sternguard heavy bolter</li> </ul>
+9a624308|<p>Каждый раз, когда модель этого отряда атакует твою цель Oath of Moment, ты можешь перебросить бросок на ранение.</p>
+6efb5b7c|<ul> <li><strong>1 Suppressor Sergeant</strong></li> <li><strong>2 Suppressors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> accelerator autocannon; bolt pistol; close combat weapon.</p>
+4eaa6300|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько атак accelerator autocannon. До начала твоего следующего хода, пока этот отряд на поле боя, вражеский отряд подавлен. Каждый раз, когда модель подавленного отряда атакует, вычитай 1 из броска на попадание.</p>
+acb7b8f1|<ul> <li><strong>1 Assault Terminator Sergeant</strong></li> <li><strong>4-9 Assault Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> thunder hammer; storm shield.</p>
+057ce034|<ul> <li>Любое количество моделей может заменить thunder hammer и storm shield на 1 twin lightning claws.</li> </ul>
+1d0a4d70|<p>В начале битвы ты можешь выставить для этого отряда один жетон Teleport Homer в любом месте поля боя вне зоны развёртывания противника. Тогда один раз за битву ты можешь выбрать этот отряд целью стратагемы Rapid Ingress за 0CP, но при её разрешении отряд нужно выставить в пределах 3" по горизонтали от жетона и не в пределах 9" по горизонтали от вражеских моделей. Затем жетон убирается.</p>
+6196f0c8|<p>В начале фазы боя каждый вражеский отряд в зоне ближнего боя этого отряда должен пройти проверку боевого шока.</p>
+28d5d337|<ul> <li><strong>1 Terminator Sergeant</strong></li> <li><strong>4-9 Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> storm bolter; power fist.</p>
+17bf6d34|<ul> <li> <p>На каждые 5 моделей в отряде у 1 Terminator storm bolter можно заменить на одно из следующего: ◦ 1 assault cannon ◦ 1 heavy flamer ◦ 1 cyclone missile launcher и 1 storm bolter.*</p> </li> <li> <p>Storm bolter этой модели нельзя заменить.</p> </li> </ul>
+649e7ccb|<ul> <li>Power fist у Terminator Sergeant можно заменить на 1 power weapon.</li> </ul>
+a76abf06|<ul> <li>Любое количество моделей может заменить power fist на 1 chainfist.</li> </ul>
+6f1a37ae|<p>Каждый раз, когда модель этого отряда атакует твою цель Oath of Moment, прибавляй 1 к броску на попадание.</p>
+98012f12|<ul> <li><strong>1 Vanguard Veteran Sergeant with Jump Pack</strong></li> <li><strong>4-9 Vanguard Veterans with Jump Packs</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; Vanguard Veteran weapon.</p>
+f05aa234|<ul> <li>Любое количество моделей может заменить bolt pistol на одно из следующего: ◦ 1 storm shield ◦ 1 grav-pistol ◦ 1 hand flamer ◦ 1 inferno pistol ◦ 1 plasma pistol</li> </ul>
+751d7775|<p>Каждый раз, когда этот отряд заканчивает движение чарджа, до конца хода оружие ближнего боя его моделей имеет способность <strong>[LETHAL HITS]</strong>.</p>
+4c9e25e8|<ul> <li><strong>1 Stormhawk Interceptor</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin assault cannon; skyhammer missile launcher; las-talon; armoured hull.</p>
+1273f5b6|<ul> <li>Skyhammer missile launcher этой модели можно заменить на одно из следующего: ◦ 1 twin heavy bolter ◦ 1 typhoon missile launcher</li> </ul>
+f136561a|<ul> <li>Las-talon этой модели можно заменить на 1 Icarus stormcannon.</li> </ul>
+e76de762|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, который может <strong>FLY</strong>, прибавляй 1 к броску на попадание.</p>
+20ea8894|<ul> <li><strong>1 Stormraven Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 stormstrike missile launchers; twin assault cannon; typhoon missile launcher; armoured hull.</p>

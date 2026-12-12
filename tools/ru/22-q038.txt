@@ -1,0 +1,63 @@
+0542f8c9|<ul> <li>На каждые 5 моделей в отряде до 2 Raptors могут заменить Astartes chainsword на 1 heavy melee weapon.</li> </ul>
+622d43eb|<ul> <li>Astartes chainsword у Raptor Champion можно заменить на одно из следующего: 1 accursed weapon; 1 heavy melee weapon</li> </ul>
+3d9b02c3|<p>Пока вражеский отряд в пределах 6" от этого отряда, каждый раз, когда он проходит проверку боевого шока или Лидерства, вычитай 1 из результата.</p>
+8555dc49|<ul> <li><strong>1 Red Corsairs Raider Champion</strong></li> <li><strong>4-9 Red Corsairs Raiders</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> boltgun; bolt pistol; reaver’s blade.</p>
+f2f7207f|<ul> <li>Bolt pistol у Red Corsairs Raider Champion можно заменить на 1 hand flamer.</li> </ul>
+41da5fe4|<ul> <li>На каждые 5 моделей в отряде: ◦ boltgun у 1 Red Corsairs Raider можно заменить на 1 meltagun ◦ reaver’s blade у 1 Red Corsairs Raider можно заменить на 1 power fist</li> </ul>
+5bd6a629|<p>Если отряд <strong>CHARACTER</strong> твоей армии со способностью Leader можно присоединить к отряду <strong>LEGIONARIES</strong>, вместо этого его можно присоединить к этому отряду.</p>
+c03f0e45|<p>Когда этот отряд впервые уничтожает вражеский отряд, до конца битвы, пока он не в боевом шоке, прибавь 1 к Контролю целей его моделей.</p>
+90aa2785|<ul> <li><strong>1 Traitor Sergeant</strong></li> <li><strong>9 Traitor Guardsmen</strong></li> </ul> <p><strong>Traitor Sergeant вооружён:</strong> corrupted pistol; close combat weapon. <strong>Каждый Traitor Guardsman вооружён:</strong> lasgun; close combat weapon.</p>
+80a04e47|<ul> <li>До 3 Traitor Guardsmen могут заменить lasgun на одно из следующего (без повторов): ◦ 1 Cultist grenade launcher ◦ 1 flamer ◦ 1 meltagun ◦ 1 plasma gun ◦ 1 Cultist sniper rifle</li> </ul>
+7c875010|<ul> <li>Close combat weapon у Traitor Sergeant можно заменить на одно из следующего: ◦ 1 chainsword ◦ 1 power weapon</li> </ul>
+9727140e|<ul> <li>Corrupted pistol у Traitor Sergeant можно заменить на 1 boltgun.</li> </ul>
+8115b982|<p>Пока этот отряд в пределах досягаемости маркера цели, каждый раз, когда его атакуют стрелковой атакой, его модели имеют преимущество укрытия (Benefit of Cover) против неё.</p>
+a0249b10|<ul> <li><strong>1 Warp Talon Champion</strong></li> <li><strong>4-9 Warp Talons</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> warp claws.</p>
+53b1a379|<p>В конце фазы боя, если этот отряд уничтожил в этой фазе один или несколько вражеских отрядов и не в зоне ближнего боя вражеских отрядов, ты можешь убрать его с поля боя и поместить в стратегический резерв.</p>
+2146b67f|<p>Каждый раз, когда эта модель атакует отряд, который может <strong>FLY</strong>, прибавляй 1 к броску на попадание.</p>
+8e4f299b|<p>Пока у этой модели осталось 1-8 ран, вычитай 4 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+7db5391e|<ul> <li><strong>1 Khorne Lord of Skulls</strong></li> </ul> <p><strong>Модель вооружена:</strong> gorestorm cannon; Hades gatling cannon; great cleaver of Khorne.</p>
+45ae449b|<ul> <li>Gorestorm cannon этой модели можно заменить на одно из следующего: ◦ 1 daemongore cannon ◦ 1 ichor cannon</li> </ul>
+dcde4d3f|<ul> <li>Hades gatling cannon этой модели можно заменить на 1 skullhurler.</li> </ul>
+e48e428f|<p>В фазе боя, после того как эта модель закончила атаки, если она уничтожила в этой фазе один или несколько вражеских отрядов, каждый вражеский отряд в пределах 6" от неё должен пройти проверку боевого шока.</p>
+17398617|<ul> <li><strong>1 Chaos Rhino</strong></li> </ul> <p><strong>Модель вооружена:</strong> combi-bolter; armoured tracks.</p>
+6180c4e1|<ul> <li>Эта модель может получить 1 havoc launcher или заменить 1 combi-bolter на 1 havoc launcher.</li> </ul>
+88fd838b|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 combi-bolter ◦ 1 combi-weapon</li> </ul>
+af8259de|<p>Вместимость этой модели — 12 моделей <strong>HERETIC ASTARTES INFANTRY</strong>. Она не может перевозить модели <strong>TERMINATOR</strong>, <strong>JUMP PACK</strong>, <strong>MUTILATORS</strong>, <strong>OBLITERATOR</strong> и <strong>POSSESSED</strong>.</p>
+3fff0e68|<ul> <li><strong>1 Chaos Land Raider</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 soulshatter lascannons; twin heavy bolter; armoured tracks.</p>
+065c1173|<p>Вместимость этой модели — 12 моделей <strong>HERETIC ASTARTES INFANTRY</strong> (кроме моделей <strong>OBLITERATOR</strong> и <strong>JUMP PACK</strong>). Каждая модель <strong>POSSESSED</strong>, <strong>MUTILATORS</strong> и <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+efd6b402|<ul> <li>Эта модель может получить 1 Havoc launcher.</li> </ul>
+d3209a85|<p>Каждый раз, когда эта модель совершает стрелковую атаку по вражескому отряду <strong>INFANTRY</strong>, улучшай Бронебойность атаки на 1.</p>
+72a6f617|<ul> <li><strong>1 Defiler</strong></li> </ul> <p><strong>Модель вооружена:</strong> 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws.</p>
+e0475968|<ul> <li>Excruciator cannons этой модели можно заменить на 2 magma cutters.</li> </ul>
+1b83d0a0|<p>Каждый раз, когда этот отряд заключает Тёмный пакт, до конца фазы каждый раз, когда эта модель атакует, перебрасывай бросок на ранение, равный 1. Кроме того, один раз за битву, заключая Тёмный пакт, до проверки Лидерства ты можешь объявить перегрузку демонической кузни. Тогда:</p> <ul> <li>Если проверка Лидерства провалена, модель получает 3 смертельные раны вместо D3.</li> <li>До конца фазы каждый раз, когда эта модель атакует, ты можешь перебросить бросок на ранение</li> </ul>
+b016d6b0|<ul> <li><strong>1 Forgefiend</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Hades autocannons; Forgefiend jaws.</p>
+0eb8c7d5|<ul> <li>Forgefiend jaws этой модели можно заменить на 1 ectoplasma cannon и 1 armoured limbs.</li> </ul>
+d9eca52a|<p>Каждый раз, когда эта модель выбрана для стрельбы, она может использовать эту способность. Тогда до конца фазы её стрелковое оружие имеет способности <strong>[DEVASTATING WOUNDS]</strong> и <strong>[HAZARDOUS]</strong>.</p>
+e680cc5d|<ul> <li><strong>1 Helbrute</strong></li> </ul> <p><strong>Модель вооружена:</strong> missile launcher; multi-melta; close combat weapon</p>
+8439cabb|<ul> <li>Multi-melta этой модели можно заменить на одно из следующего: ◦ 1 Helbrute plasma cannon ◦ 1 twin autocannon ◦ 1 twin heavy bolter ◦ 1 twin lascannon ◦ 1 Helbrute fist</li> </ul>
+9e953e5c|<ul> <li>За каждый Helbrute fist модель может получить одно из следующего: ◦ 1 combi-bolter ◦ 1 heavy flamer</li> </ul>
+cbd782e5|<p>Пока дружественный отряд <strong>HERETIC ASTARTES</strong> в пределах 6" от этой модели, каждый раз, когда он заключает Тёмный пакт, до конца фазы оружие его моделей получает обе способности пакта (а не одну).</p>
+ebdd1141|<p>Ты можешь игнорировать любые модификаторы Движения этой модели и её бросков на рывок и на чардж.</p>
+3aa0e091|<ul> <li><strong>1 Venomcrawler</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 excruciator cannons; soulflayer tendrils and claws.</p>
+5bdd353e|<p>В конце фазы боя, если атаки этой модели в этой фазе уничтожили один или несколько вражеских отрядов, до конца битвы прибавь 1 к Атакам её оружия.</p>
+09477436|<ul> <li><strong>1 Noctilith Crown</strong></li> </ul> <p><strong>Модель вооружена:</strong> lashing warp energies.</p>
+6e1b9cb5|<p>Пока дружественный отряд <strong>HERETIC ASTARTES</strong> в пределах 9" от этого <strong>FORTIFICATION</strong>, улучши его Лидерство на 1.</p>
+411b823c|<ul> <li><strong>1 Kravek Morne – Epic Hero</strong></li> </ul> <p><strong>Модель вооружена:</strong> baleflamer; combi-bolter; servo-harness; Last Argument and power fist.</p>
+b4f879b9|<p>Эту модель можно присоединить к следующим отрядам: <strong>Chaos Terminator Squad, Mutilators, Obliterators.</strong></p>
+a68fcbc3|<p>Каждый раз, когда модель этого отряда атакует ближайший допустимый вражеский отряд, улучшай Бронебойность атаки на 1.</p>
+3b6c1dc1|<p>В начале битвы выбери один отряд армии противника — ненавистного врага этой модели. Каждый раз, когда эта модель атакует ненавистного врага, ты можешь перебросить бросок на ранение. Каждый раз, когда ненавистный враг уничтожен, ты можешь выбрать новый.</p>
+dbbca927|<p>В твоей командной фазе выбери одну из следующих способностей. До начала твоей следующей командной фазы каждый отряд <strong>HERETIC ASTARTES INFANTRY</strong> твоей армии имеет её. В начале каждой фазы, если такой отряд виден дружественной модели <strong>HURON BLACKHEART</strong>, до конца фазы он имеет обе способности.</p><p><strong>Huron’s Elite</strong></p><p>Каждый раз, когда модель этого отряда атакует, прибавляй 1 к броску на попадание.</p><p><strong>Mobile Marauders</strong></p><p>Этот отряд может стрелять и объявлять чардж в ходу, в котором отступил.</p> <p><strong>Примечание разработчиков:</strong> <em>если отряд получил право стрелять и объявлять чардж после отступления, потому что был виден Huron Blackheart, но после отступления больше ему не виден, он не сможет стрелять в твоей фазе стрельбы или объявлять чардж в фазе чарджа, если снова не будет виден в начале соответствующей фазы.</em></p>
+df9daa06|<p>Один отряд <strong>DAMNED</strong> твоей армии.</p>
+b4fe6805|<p>Выбери один из эффектов:</p> <p>• Улучши Навык стрельбы стрелкового оружия моделей этого отряда на 1. • Улучши Атаки оружия Rapid Fire моделей этого отряда на 1. • Улучши Спасбросок моделей этого отряда на 1.</p> <p>До начала твоего следующего хода твой отряд пользуется этим эффектом.</p>
+223af926|<p>Один отряд <strong>HERETIC ASTARTES</strong> твоей армии (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>).</p>
+4d67704f|<p>Этот отряд <strong>HERETIC ASTARTES</strong>.</p>
+dda6cd9b|<p>Твоя фаза движения, сразу после того как отряд <strong>HERETIC ASTARTES</strong> твоей армии (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) выбран для рывка.</p>
+ca8c1016|<p>Не бросай кубик на рывок для твоего отряда. Вместо этого до конца фазы прибавь 6" к Движению его моделей.</p>
+76a27780|<p>Один отряд <strong>HERETIC ASTARTES</strong> твоей армии, сделавший движение чарджа в этом ходу.</p>
+c7f87081|<p>До конца фазы прибавь 1 к Атакам оружия ближнего боя моделей твоего отряда.</p>
+54667071|<p>Один отряд <strong>HERETIC ASTARTES</strong> твоей армии, потерявший одну или несколько ран от этих атак.</p>
+2dde3b9e|<p>Твой отряд может сделать движение Surge. Брось один D6: модели твоего отряда перемещаются на число дюймов до результата, но отряд должен закончить движение как можно ближе к ближайшему вражескому отряду (кроме <strong>AIRCRAFT</strong>). При этом модели могут входить в зону ближнего боя этого отряда.</p>
+43348d27|<p>Один отряд <strong>HERETIC ASTARTES</strong> твоей армии (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) в пределах 6" от одного или нескольких краёв поля боя и не в зоне ближнего боя вражеских отрядов.</p>
+94cae2cf|<p>Только модель <strong>HERETIC ASTARTES</strong> (кроме моделей <strong>DAMNED</strong>). Отряд носителя имеет обе способности из правила детачмента Tyrannical Motivation.</p>
+046063f2|<p>Только модель <strong>HERETIC ASTARTES</strong> (кроме моделей <strong>DAMNED</strong>). Каждый раз, когда отряд носителя выставлен после высадки из <strong>TRANSPORT</strong>, сделавшего обычное движение в этом ходу, отряд носителя всё равно может объявить чардж.</p>
+7da558dd|<p>Только модель <strong>HERETIC ASTARTES</strong> (кроме моделей <strong>DAMNED</strong>). Каждый раз, когда отряд носителя выставлен на поле боя, каждый вражеский отряд в пределах 6" от него (или 12", если он выставлен с помощью Deep Strike) проходит проверку боевого шока.</p>

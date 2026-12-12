@@ -1,0 +1,60 @@
+0b018c03|<p>Heavy Weapons Squad: 50 мм Fire Coordinator: 25 мм</p>
+cfb37946|<ul> <li>Любое количество Heavy Weapons Gunners может заменить lascannon на одно из следующего: ◦ 1 Krieg heavy flamer ◦ 1 twin Krieg heavy stubber</li> </ul>
+b9a2756e|<p>Внутри <strong>TRANSPORT</strong> каждая модель Heavy Weapons Gunner занимает место 2 моделей, а каждое её оружие считается оружием 2 моделей для способности Firing Deck.</p>
+f11a69b9|<p>Пока модель Fire Coordinator на поле боя, каждый раз, когда модель Heavy Weapons Gunner уничтожена, брось один D6: на 3+ не убирай её из игры. Уничтоженная модель может выстрелить после того, как отряд атакующей модели закончит атаки, и только потом убирается из игры.</p>
+2de89c7b|<ul> <li><strong>1 Ogryn Bone ‘ead</strong></li> <li><strong>2-5 Ogryns</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> ripper gun.</p>
+5ff6b772|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по ближайшей допустимой цели, улучшай Бронебойность этой атаки на 1.</p>
+9d61dbd0|<ul> <li><strong>5‐10 Ratlings</strong></li> </ul> <p><strong>Каждая модель вооружена</strong>: sniper rifle; close combat weapon.</p>
+6cce3d2b|<p>Ratlings: 25 мм Ratlings, Tankstopper Rifle: 28,5 мм</p>
+60a2c2f0|<ul> <li>Если в отряде 10 моделей, sniper rifle одной модели можно заменить на 1 tankstopper rifle.</li> </ul>
+87a351c7|<ul> <li>Если в отряде 10 моделей, одна модель может получить demolition gear.</li> </ul>
+40d846b8|<ul> <li>Если в отряде 10 моделей, он может получить одного Ratling Battlemutt.</li> </ul>
+a5d90816|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, если он не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение, как если бы была твоя фаза движения. Тогда до конца хода этот отряд не может объявлять чардж.</p>
+61eeb64d|<p>Один раз за битву, когда этот отряд выбран для стрельбы, он может использовать эту способность. Тогда до конца фазы стрелковое оружие его моделей имеет способность <strong>[LETHAL HITS]</strong>.</p> <p><strong>Примечание разработчиков</strong>: <em>положи рядом с отрядом жетон Ratling Battlemutt и убери его после использования способности.</em></p>
+de1167db|<ul> <li><strong>1 Tempestor Aquilon</strong></li> <li><strong>9 Tempestus Aquilons</strong></li> </ul> <p><strong>Tempestor Aquilon вооружён:</strong> hot‐shot lascarbine; sentry flamer; close combat weapon.</p> <p><strong>Каждый Tempestus Aquilon вооружён:</strong> hot‐shot lascarbine; close combat weapon.</p>
+56c0ef3f|<ul> <li>Sentry flamer у Tempestor Aquilon можно заменить на одно из следующего: ◦ 1 sentry hot‐shot volley gun ◦ 1 sentry grenade launcher</li> </ul>
+79c5e621|<ul> <li>Hot‐shot lascarbine одного Tempestus Aquilon можно заменить на 2 hot‐shot laspistols.</li> </ul>
+271933c8|<ul> <li>Hot‐shot lascarbine у Tempestor Aquilon можно заменить на одно из следующего: ◦ 1 chainsword ◦ 1 power weapon ◦ 1 hot‐shot laspistol</li> </ul>
+617a0b20|<ul> <li>Hot‐shot lascarbine одного Tempestus Aquilon можно заменить на одно из следующего: ◦ 1 melta carbine ◦ 1 plasma carbine</li> </ul>
+745f6619|<ul> <li>Tempestor Aquilon может получить одно из следующего: ◦ 1 bolt pistol ◦ 1 hot‐shot laspistol</li> </ul>
+1ed40a10|<ul> <li>Hot‐shot lascarbine одного Tempestus Aquilon можно заменить на 1 hot‐shot long‐las.</li> </ul>
+c4113846|<ul> <li>До двух Tempestus Aquilons могут заменить hot‐shot lascarbine на 1 hot‐shot laspistol.</li> </ul>
+d0fa2f03|<p>В твоей фазе движения, когда этот отряд выставляется на поле боя с помощью способности Deep Strike, он может совершить точную высадку. Тогда его можно выставить в любом месте поля боя дальше 6" по горизонтали от всех вражеских отрядов, но до конца хода он не может объявлять чардж.</p>
+7f91b41a|<p>Когда этот отряд выставляется на поле боя с помощью способности Deep Strike, Tempestor Aquilon может выстрелить из своего сторожевого оружия (sentry flamer, sentry grenade launcher или sentry hot‐shot volley gun).</p> <p><strong>Примечание разработчиков:</strong> <em>положи рядом с отрядом жетон servo‐sentry для напоминания.</em></p>
+0958df97|<ul> <li><strong>1 Tempestor</strong></li> <li><strong>4-9 Tempestus Scions</strong></li> </ul> <p><strong>Tempestor вооружён:</strong> hot-shot laspistol; chainsword. <strong>Каждый Tempestus Scion вооружён:</strong> hot-shot lasgun; close combat weapon.</p> <p><em>К этому отряду можно присоединить до двух лидеров, если не больше одного из них — отряд</em> <strong>COMMAND SQUAD</strong>. <em>В таком случае, если отряд телохранителей уничтожен, присоединённые лидеры становятся отдельными отрядами со своей исходной начальной численностью.</em></p>
+6a08864c|<ul> <li>Hot-shot laspistol у Tempestor можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 plasma pistol</li> </ul>
+df003b22|<ul> <li>Hot-shot lasgun одного Tempestus Scion можно заменить на 1 hot-shot laspistol и 1 vox-caster.</li> </ul>
+f0917974|<ul> <li> <p>На каждые 5 моделей отряда до двух Tempestus Scions могут заменить hot-shot lasgun на одно из следующего:* ◦ 1 flamer ◦ 1 grenade launcher ◦ 1 hot-shot volley gun ◦ 1 meltagun ◦ 1 plasma gun</p> </li> <li> <p>Нельзя выбирать одно и то же оружие из этого списка больше одного раза на отряд, а если в отряде 10 моделей — больше двух раз.</p> </li> </ul>
+31aeffd4|<ul> <li>Chainsword у Tempestor можно заменить на одно из следующего: ◦ 1 power fist ◦ 1 power weapon</li> </ul>
+2c9d380b|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на ранение, равный 1. Если цель — вражеский отряд в пределах досягаемости маркера цели, вместо этого можешь перебросить бросок на ранение.</p>
+a26603dc|<ul> <li><strong>1 Avenger Strike Fighter</strong></li> </ul> <p><strong>Модель вооружена:</strong> Avenger bolt cannon; heavy stubber; 2 lascannons; armoured hull.</p>
+e159fbb3|<p>Один раз за ход, в фазе стрельбы противника, когда другой дружественный отряд <strong>ASTRA MILITARUM</strong> в пределах 6" от этой модели уничтожен атакой отряда, который может <strong>FLY</strong>, одна модель твоей армии с этой способностью может её использовать. Тогда после того, как атакующий отряд закончит атаки, эта модель может стрелять, как если бы сейчас была твоя фаза стрельбы, но только по этому вражескому отряду (и только если он — допустимая цель).</p>
+c74e05c2|<ul> <li><strong>1 Valkyrie</strong></li> </ul> <p><strong>Модель вооружена:</strong> hellstrike missiles; Militarum multi-laser; armoured hull.</p>
+57bff64e|<ul> <li>Multi-laser этой модели можно заменить на 1 lascannon.</li> </ul>
+745dbfca|<ul> <li>Эта модель может получить 2 heavy bolters.</li> </ul>
+72b48ea8|<ul> <li>Hellstrike missiles этой модели можно заменить на 2 multiple rocket pods.</li> </ul>
+ba677ae7|<p>Вместимость этой модели — 12 моделей <strong>ASTRA MILITARUM INFANTRY</strong>. Каждая модель <strong>OGRYN</strong> занимает место 3 моделей. Нельзя перевозить модели <strong>ARTILLERY</strong>.</p>
+28ae7411|<p>В конце фазы движения противника один или несколько отрядов внутри этого <strong>TRANSPORT</strong> могут высадиться из него.</p>
+881e6727|<ul> <li><strong>1 Baneblade</strong></li> </ul> <p><strong>Модель вооружена:</strong> Baneblade cannon; co-axial autocannon; demolisher cannon; heavy stubber; 2 lascannons; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+4d938ec8|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 lascannons и 2 twin heavy bolters ◦ 2 lascannons и 2 twin heavy flamers</li> </ul>
+76718797|<ul> <li>2 twin heavy flamers этой модели можно заменить на 2 twin heavy bolters.</li> </ul>
+f375c7e1|<p>Каждый раз, когда стрелковая атака распределена на модель <strong>ASTRA MILITARUM</strong> твоей армии, если из-за этой модели <strong>BANEBLADE</strong> она видна не полностью каждой модели атакующего отряда, она получает преимущество укрытия (Benefit of Cover) против этой атаки.</p>
+eb5580af|<ul> <li><strong>1 Banehammer</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; tremor cannon; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+1158d150|<p>Вместимость этой модели — 26 моделей <strong>ASTRA MILITARUM INFANTRY</strong>. Каждая модель <strong>OGRYN</strong> занимает место 3 моделей. Нельзя перевозить модели <strong>ARTILLERY</strong>.</p>
+2d940661|<p>В твоей фазе стрельбы, сразу после выбора цели для tremor cannon этой модели, цель и каждый другой вражеский отряд <strong>INFANTRY</strong> в пределах 3" от неё должны пройти проверку боевого шока.</p>
+bcb7d6bb|<ul> <li><strong>1 Banesword</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; quake cannon; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+e9903562|<p>Каждый раз, когда атака из quake cannon этой модели уничтожает вражескую модель со способностью Deadly Demise, Deadly Demise этой модели наносит смертельные раны на D6 3+ вместо 6.</p>
+fbf42938|<ul> <li><strong>1 Doomhammer</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; magma cannon; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+438499ab|<p>Каждый раз, когда magma cannon этой модели атакует вражеский отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, цель всегда считается в пределах половины дальности этого оружия.</p>
+643ade3e|<ul> <li><strong>1 Hellhammer</strong></li> </ul> <p><strong>Модель вооружена:</strong> coaxial autocannon; demolisher cannon; heavy stubber; Hellhammer cannon; 2 lascannons; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+3d0f781c|<p>Эта модель не получает штраф к броскам на попадание за стрелковые атаки, пока вражеские отряды в её зоне ближнего боя.</p>
+2174d7fb|<ul> <li><strong>1 Shadowsword</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; twin heavy bolter; 2 twin heavy flamers; volcano cannon; armoured tracks.</p>
+9bbde04e|<p>Каждый раз, когда эта модель атакует из volcano cannon отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, атака имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+50dbf43c|<ul> <li><strong>1 Stormlord</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 heavy stubbers; 2 lascannons; twin heavy bolter; 2 twin heavy flamers; vulcan mega-bolter; armoured tracks</p>
+186e830b|<p>Вместимость этой модели — 40 моделей <strong>ASTRA MILITARUM INFANTRY</strong>. Каждая модель <strong>OGRYN</strong> занимает место 3 моделей. Нельзя перевозить модели <strong>ARTILLERY</strong>.</p>
+6fc06c81|<p>В конце фазы движения противника, если внутри этого <strong>TRANSPORT</strong> нет моделей, ты можешь выбрать один дружественный отряд <strong>ASTRA MILITARUM INFANTRY</strong> (кроме отрядов <strong>ARTILLERY</strong>) полностью в пределах 6" от него. Если этот отряд не в зоне ближнего боя вражеских отрядов, он может сесть в этот <strong>TRANSPORT</strong>.</p>
+66069b4a|<ul> <li><strong>1 Stormsword</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; Stormsword siege cannon; twin heavy bolter; 2 twin heavy flamers; armoured tracks.</p>
+75ebf7ab|<p>В твоей фазе стрельбы, сразу после выбора цели для Stormsword siege cannon этой модели, брось по одному D6 за цель и каждый другой отряд в пределах 3" от неё: на 5+ отряд накрывает ударная волна. После того как эта модель закончит атаки по цели в этой фазе, каждый накрытый отряд получает D3 смертельных ран.</p>
+8e737749|<ul> <li><strong>1 Centaur RSV</strong> <strong>Модель вооружена:</strong> 1 pintle‑mounted heavy stubber; 1 armoured hull.</li> </ul>
+7f509a7d|<p>Пока внутри этой модели есть один или несколько отрядов, если она не в боевом шоке, прибавь 1 к её Контролю целей за каждые 3 модели внутри (с округлением вниз).</p>
+fbfbb3a4|<ul> <li><strong>1 Chimera</strong></li> </ul> <p><strong>Модель вооружена:</strong> multi-laser; heavy bolter; lasgun array; armoured tracks.</p>

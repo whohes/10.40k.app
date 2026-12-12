@@ -1,0 +1,65 @@
+e2119b1e|<ul> <li>На каждые 5 моделей в отряде до 2 Plague Marines могут заменить boltgun на 1 heavy plague weapon.</li> </ul>
+393742aa|<ul> <li>Boltgun у Plague Champion можно заменить на одно из следующего: ◦ 1 bolt pistol ◦ 1 plasma gun ◦ 1 plasma pistol</li> </ul>
+0af2e654|<p>В твоей фазе стрельбы каждый раз, когда этот отряд выбран для стрельбы, после того как он выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До начала твоего следующего хода он Поражён.</p>
+194de94a|<p>Пока вражеский отряд в пределах 6" от носителя, ухудши Лидерство его моделей на 1.</p>
+7ef85f53|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца хода каждый раз, когда дружественный отряд <strong>PLAGUE LEGIONS</strong> атакует этот отряд, ты можешь перебросить бросок на ранение.</p>
+1ea5088c|<ul> <li><strong>1 Blightlord Champion</strong></li> <li><strong>2-9 Blightlord Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> combi-bolter; bubotic blade.</p>
+fc2eef14|<ul> <li>На каждые 5 моделей в отряде combi-bolter у 1 Blightlord Terminator можно заменить на 1 blight launcher.</li> </ul>
+a23ce8af|<ul> <li>На каждые 5 моделей в отряде combi-bolter у 1 Blightlord Terminator можно заменить на 1 plague spewer.</li> </ul>
+654331a5|<ul> <li>На каждые 5 моделей в отряде combi-bolter у 1 Blightlord Terminator можно заменить на 1 reaper autocannon.</li> </ul>
+c0940616|<ul> <li>Если в отряде только 3 модели, combi-bolter и bubotic blade у 1 Blightlord Terminator можно заменить на 1 plague spewer и 1 close combat weapon.</li> </ul>
+4c0c13c3|<ul> <li>На каждые 5 моделей в отряде combi-bolter и bubotic blade у 1 Blightlord Terminator можно заменить на 1 flail of corruption.</li> </ul>
+aa791988|<ul> <li>На каждые 5 моделей в отряде до 3 моделей могут заменить combi-bolter на 1 combi-weapon.</li> </ul>
+107b8309|<p>Если исходная начальная численность этого отряда 5 или больше или его возглавляет <strong>CHARACTER</strong>, каждый раз, когда модель этого отряда совершает стрелковую атаку по Поражённому отряду, улучшай Силу и Бронебойность атаки на 1.</p>
+34f5100e|<p>Каждый раз, когда атака ближнего боя распределена на модель этого отряда, после того как атакующий отряд закончит атаки, брось один D6 (максимум шесть D6 на атакующий отряд): за каждый результат 4+ атакующий отряд получает 1 смертельную рану.</p>
+00980556|<ul> <li><strong>1 Deathshroud Champion</strong></li> <li><strong>2-5 Deathshroud Terminators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> plaguespurt gauntlet; manreaper.</p>
+a3e3d4f5|<ul> <li>Deathshroud Champion может получить 1 icon of despair.</li> </ul>
+dc4d0970|<ul> <li>Deathshroud Champion может получить 1 дополнительный plaguespurt gauntlet.</li> </ul>
+46d54cea|<p>В твоей фазе движения, когда этот отряд выставляется на поле боя с помощью Deep Strike, его можно выставить в любом месте дальше 6" по горизонтали от всех Поражённых вражеских отрядов и дальше 9" по горизонтали от всех остальных вражеских отрядов.</p>
+1e0c016f|<p>Пока этот отряд возглавляет модель <strong>CHARACTER</strong>, эта модель имеет способность Feel No Pain 4+.</p>
+c2cac8f4|<ul> <li><strong>10-20 Poxwalkers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> improvised weapon.</p>
+63f33652|<p>Каждый раз, когда атака модели <strong>POXWALKER</strong> этого отряда уничтожает вражескую модель (кроме моделей <strong>MONSTER</strong> и <strong>VEHICLE</strong>), после разрешения атак отряда ты можешь вернуть в него одну уничтоженную модель <strong>POXWALKER</strong>.</p> <p>Пока <strong>TYPHUS</strong> возглавляет этот отряд, вражеские модели, уничтоженные способностью Eater Plague <strong>TYPHUS</strong>, для этой способности считаются уничтоженными атакой модели <strong>POXWALKER</strong> этого отряда.</p>
+99d1a07b|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 дополнительный combi-bolter ◦ 1 combi-weapon</li> </ul>
+48c35588|<p>Вместимость этой модели — 12 моделей <strong>DEATH GUARD INFANTRY</strong>. Она не может перевозить модели <strong>TERMINATOR</strong>.</p>
+4e72175a|<p>Вместимость этой модели — 14 моделей <strong>DEATH GUARD INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+0f4b8a8e|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 lascannons ◦ 2 heavy bolters</li> </ul>
+e36006fb|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 combi-weapon ◦ 1 combi-bolter</li> </ul>
+99192522|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд <strong>MONSTER или VEHICLE</strong>, по которому попала одна или несколько из этих атак. Брось один D6, прибавляя 1, если он Поражён: на 5+ он получает D3 смертельных ран.</p>
+4488c524|<ul> <li><strong>1 Chaos Predator Destructor</strong></li> </ul> <p><strong>Модель вооружена:</strong> predator autocannon; armoured tracks.</p>
+a1c16aa7|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда дружественный отряд <strong>DEATH GUARD</strong> совершает стрелковую атаку по нему, улучшай Бронебойность атаки на 1. Один и тот же вражеский отряд может попасть под эту способность только один раз за фазу.</p>
+2cc38e2e|<ul> <li><strong>1 Foetid Bloat-drone</strong></li> </ul> <p><strong>Модель вооружена:</strong> fleshmower; plague probe.</p>
+d18be8f0|<ul> <li>Fleshmower этой модели можно заменить на 2 plaguespitters.</li> </ul>
+187f116f|<ul> <li><strong>1 Foetid Bloat-drone</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy blight launcher; plague probe.</p>
+d78c6661|<p>В твоей фазе стрельбы каждый раз, когда атака этой модели уничтожает вражеский отряд, до того как убрать его последнюю модель из игры, брось один D6, прибавляя 1, если отряд Поражён: на 5+ каждый вражеский отряд в пределах 6" от этой модели Поражён до начала твоего следующего хода.</p>
+af23ed3a|<ul> <li><strong>1 Helbrute</strong></li> </ul> <p><strong>Модель вооружена:</strong> multi-melta; Helbrute fist; close combat weapon.</p>
+540f1c76|<ul> <li>Один Helbrute fist этой модели можно заменить на 1 missile launcher.</li> </ul>
+d237ed53|<ul> <li>Multi-melta этой модели можно заменить на одно из следующего: ◦ 1 plasma cannon ◦ 1 twin autocannon ◦ 1 twin lascannon ◦ 1 twin heavy bolter ◦ 1 дополнительный Helbrute fist</li> </ul>
+5e4bd7b6|<ul> <li>Один Helbrute fist этой модели можно заменить на одно из следующего: ◦ 1 Helbrute hammer ◦ 1 power scourge</li> </ul>
+a8d76653|<ul> <li> <p>За каждый Helbrute fist модель может получить одно из следующего: ◦ 1 combi-bolter* ◦ 1 heavy flamer*</p> </li> <li> <p><em>Этот Helbrute fist тогда нельзя заменить.</em></p> </li> </ul>
+9f486d2c|<p>Каждый раз, когда эта модель атакует Поражённый отряд, прибавляй 1 к броску на ранение.</p>
+456fd5c3|<ul> <li><strong>1-2 Myphitic Blight-haulers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bile spurt; missile launcher; multi-melta; gnashing maw.</p>
+3d3727dd|<p>В твоей фазе стрельбы каждый раз, когда модель этого отряда атакует отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+9381788c|<ul> <li><strong>1 Plagueburst Crawler</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 entropy cannons; heavy slugger; Plagueburst mortar; armoured tracks.</p>
+f9677314|<ul> <li>Heavy slugger этой модели можно заменить на 1 rothail volley gun.</li> </ul>
+031ba0d2|<ul> <li>2 entropy cannons этой модели можно заменить на 2 plaguespitters.</li> </ul>
+237c9f87|<p>В твоей фазе стрельбы каждый раз, когда ты выбираешь цель для Plagueburst mortar этой модели, брось один D6 за цель и за каждый другой вражеский отряд в пределах 3" от неё, прибавляя 1, если отряд Поражён. На 6+ отряд поражён спорами; после разрешения всех атак этой модели по цели каждый поражённый спорами отряд получает D3 смертельных ран.</p>
+5bd6171c|<ul> <li><strong>1 Miasmic Malignifier</strong></li> </ul> <p><strong>Модель вооружена:</strong> miasmic gouts.</p>
+ea511171|<p>В начале боевого раунда выбери несколько вражеских отрядов дальше 12" от всех моделей твоей армии на поле боя. До конца боевого раунда эти отряды Поражены. Максимум зависит от размера битвы.</p><p>Incursion — 1 отряд. Strike Force — 2 отряда. Onslaught — 3 отряда.</p>
+e55456cb|<p>Один отряд <strong>DEATH GUARD VEHICLE</strong> твоей армии.</p>
+c90bf47d|<p>Выбери один элемент местности в пределах 24" от твоего отряда и видимый ему. До начала твоего следующего хода вражеские отряды в пределах 3" от него Поражены.</p>
+4f6ddf09|<p>Один отряд <strong>DEATH GUARD VEHICLE</strong> твоей армии, который ещё не выбирали для движения или чарджа в этой фазе.</p>
+418fdc99|<p>Один отряд <strong>DEATH GUARD</strong> твоей армии, который ещё не выбирали для стрельбы в этой фазе.</p>
+d61124b8|<p>До конца фазы каждый раз, когда модель твоего отряда атакует видимый вражеский отряд (кроме <strong>AIRCRAFT</strong>) в зоне развёртывания противника, ты можешь перебросить бросок на попадание.</p>
+869fef1e|<p>Один отряд <strong>DEATH GUARD VEHICLE</strong> твоей армии, который ещё не выбирали для стрельбы в этой фазе.</p>
+67c3bdbe|<p>До конца фазы стрелковое оружие моделей твоего отряда имеет способность <strong>[ASSAULT]</strong>.</p>
+4e94cbd7|<p>Выбери один маркер цели, видимый одной или нескольким моделям твоего отряда. Каждый Поражённый вражеский отряд в пределах его досягаемости должен пройти проверку боевого шока. Вражеским отрядам, затронутым этой стратагемой, не нужно проходить другие проверки боевого шока в той же фазе.</p>
+7622a01a|<p>Только модель <strong>DEATH GUARD</strong>. Стрелковое оружие моделей отряда носителя имеет способность <strong>[IGNORES COVER]</strong> при атаке Поражённого вражеского отряда.</p>
+4b80c96f|<p>Только <strong>MALIGNANT PLAGUECASTER</strong>. В начале твоей фазы стрельбы до конца фазы прибавь 12" к Дальности Plague Wind носителя.</p>
+8733dda9|<p>Только модель <strong>DEATH GUARD</strong>. Один раз за боевой раунд ты можешь выбрать отряд носителя целью стратагемы Fire Overwatch за 0CP.</p>
+86b6b48b|<p>Только <strong>LORD OF VIRULENCE</strong>. Пока носитель в пределах 3" от одного или нескольких дружественных отрядов <strong>DEATH GUARD VEHICLE</strong>, он имеет способность Lone Operative, и каждый раз, когда один из этих отрядов <strong>VEHICLE</strong> совершает стрелковую атаку по вражескому отряду, видимому носителю, перебрасывай бросок на ранение, равный 1.</p>
+edc4c63b|<p>Отряды <strong>DEATH GUARD INFANTRY</strong> твоей армии (кроме отрядов <strong>POXWALKERS</strong>), не находящиеся в <strong>TRANSPORT</strong>, имеют способности Scouts 5" и Stealth.</p>
+482d697c|<p>Один отряд <strong>DEATH GUARD INFANTRY</strong> твоей армии в зоне ближнего боя одного или нескольких вражеских отрядов.</p>
+32cf8110|<p>Выбери один вражеский отряд в зоне ближнего боя твоего отряда. Он должен пройти проверку боевого шока с −1.</p>
+9fed560c|<p>Один отряд <strong>DEATH GUARD INFANTRY</strong> твоей армии, который ещё не выбирали для боя в этой фазе.</p>
+e0bc91db|<p>До конца фазы каждый раз, когда модель этого отряда делает сближение или закрепление, она может переместиться до 6" вместо 3".</p>
+23b1b19f|<p>Один отряд <strong>DEATH GUARD INFANTRY</strong> твоей армии, который ещё не выбирали для стрельбы в этой фазе.</p>

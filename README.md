@@ -2,7 +2,12 @@
 
 **Карманный справочник для Warhammer 40,000 (10-я редакция).** Собираешь свою армию, и все её датащиты, стратагемы и правила детача открываются в один тап. Без регистрации, без рекламы, работает без интернета.
 
-Пока есть **Некроны**, **Тысяча Сынов** и **Эльдары**.
+Есть все 28 фракций, с правилами на русском и английском:
+
+- **Империум:** Adepta Sororitas, Adeptus Custodes, Adeptus Mechanicus, Adeptus Titanicus, Agents of the Imperium, Astra Militarum, Imperial Knights.
+- **Космодесант:** Space Marines, Black Templars, Blood Angels, Dark Angels, Grey Knights, Space Wolves.
+- **Хаос:** Chaos Space Marines, Chaos Daemons, Chaos Knights, Death Guard, Emperor's Children, Thousand Sons, World Eaters.
+- **Ксеносы:** Aeldari, Drukhari, Genestealer Cults, Leagues of Votann, Necrons, Orks, T'au Empire, Tyranids.
 
 **[→ Открыть приложение](https://whohes.github.io/10.40k.app/)**
 

@@ -1,0 +1,66 @@
+d0f19135|<p>В твоей командной фазе, если носитель не уничтожен, ты можешь вернуть в его отряд 1 уничтоженную модель (кроме <strong>CHARACTERS</strong>).</p>
+1fc9ab0f|<ul> <li><strong>1 Justicar</strong></li> <li><strong>4-9 Grey Knights</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> storm bolter; Nemesis force weapon.</p>
+9bc23738|<ul> <li>На каждые 5 моделей в отряде у 1 Grey Knight storm bolter и Nemesis force weapon можно заменить на одно из следующего: ◦ 1 incinerator и 1 close combat weapon ◦ 1 psilencer и 1 close combat weapon ◦ 1 psycannon и 1 close combat weapon</li> </ul>
+97d1eee3|<ul> <li><strong>1 Interceptor Justicar</strong></li> <li><strong>4-9 Interceptors</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> storm bolter; Nemesis force weapon.</p>
+2ffa3fd4|<ul> <li>На каждые 5 моделей в отряде у 1 Interceptor storm bolter и Nemesis force weapon можно заменить на одно из следующего: ◦ 1 incinerator и 1 close combat weapon ◦ 1 psilencer и 1 close combat weapon ◦ 1 psycannon и 1 close combat weapon</li> </ul>
+e8334156|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, если он не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до 6", как если бы была твоя фаза движения. Тогда до конца хода он не может объявлять чардж.</p>
+5970de2e|<ul> <li><strong>1 Paragon</strong></li> <li><strong>4-9 Paladins</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> storm bolter; Nemesis force weapon.</p>
+f4bce94f|<ul> <li>1 Paladin может заменить storm bolter на 1 Apothecary’s narthecium.</li> </ul>
+10663393|<ul> <li>На каждые 5 моделей в отряде до 2 Paladins могут заменить storm bolter на одно из следующего: ◦ 1 incinerator ◦ 1 psilencer ◦ 1 psycannon</li> </ul>
+866a725f|<ul> <li>Storm bolter у 1 Paladin можно заменить на одно из следующего: ◦ 1 incinerator и 1 Ancient’s banner ◦ 1 psilencer и 1 Ancient’s banner ◦ 1 psycannon и 1 Ancient’s banner ◦ 1 storm bolter и 1 Ancient’s banner* *<em>Storm bolter этой модели нельзя заменить</em>.</li> </ul>
+0fa99f18|<p>Каждый раз, когда этот отряд делает движение чарджа, до конца хода прибавь 1 к Урону оружия ближнего боя моделей <strong>PALADIN SQUAD</strong> этого отряда</p>
+268e3cf9|<ul> <li><strong>1 Purgator Justicar</strong></li> <li><strong>4-9 Purgators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> storm bolter; Nemesis force weapon.</p>
+9ffa28b5|<ul> <li>До 4 Purgators могут заменить storm bolter и Nemesis force weapon на одно из следующего: ◦ 1 incinerator и 1 close combat weapon ◦ 1 psilencer и 1 close combat weapon ◦ 1 psycannon и 1 close combat weapon</li> </ul>
+42cd0da3|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько из этих атак: до начала твоего следующего хода он прижат (pinned). Пока отряд прижат, вычитай 2 из его Движения и 2 из его бросков на чардж.</p>
+ab4ad99c|<ul> <li><strong>1 Knight of the Flame</strong></li> <li><strong>4-9 Purifiers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Purifying Flame; storm bolter; Nemesis force weapon.</p>
+58ed96e6|<ul> <li>На каждые 5 моделей в отряде до 2 Purifiers могут заменить storm bolter и Nemesis force weapon на одно из следующего: ◦ 1 incinerator и 1 close combat weapon ◦ 1 psilencer и 1 close combat weapon ◦ 1 psycannon и 1 close combat weapon</li> </ul>
+64a60209|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на ранение, равный 1. Если цель в пределах досягаемости маркера цели, вместо этого ты можешь перебросить бросок на ранение.</p>
+5859a926|<ul> <li><strong>1 Grey Knights Thunderhawk Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 lascannons; Thunderhawk heavy cannon; 4 twin heavy bolters; armoured hull; Thunderhawk cluster bombs.</p>
+84fcd88e|<p>Вместимость этой модели — 30 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+37b51317|<ul> <li><strong>1 Stormhawk Interceptor</strong></li> </ul> <p><strong>Модель вооружена:</strong> las-talon; skyhammer missile launcher; twin assault cannon; armoured hull.</p>
+abbdef48|<ul> <li>Las-talon этой модели можно заменить на 1 icarus stormcannon.</li> </ul>
+6389fdd3|<p>Вместимость этой модели — 12 моделей <strong>GREY KNIGHTS INFANTRY</strong> и 1 модель <strong>GREY KNIGHTS VENERABLE DREADNOUGHT</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+2087df00|<p>Вместимость этой модели — 6 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Она не может перевозить модели <strong>TERMINATOR</strong>.</p>
+edda5579|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца хода каждый раз, когда дружественная модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот отряд, улучшай Бронебойность атаки на 1. На один вражеский отряд эта способность действует только один раз за ход.</p>
+96f54b91|<ul> <li>Эта модель может получить 1 дополнительный storm bolter.</li> </ul>
+8c46ff37|<p>Вместимость этой модели — 12 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Она не может перевозить модели <strong>TERMINATOR</strong>.</p>
+32174783|<p>Пока дружественный отряд <strong>GREY KNIGHTS</strong> полностью в пределах 6" от этого отряда, его модели имеют способность Feel No Pain 6+ против смертельных ран.</p>
+3c76a6b1|<ul> <li><strong>1 Land Raider</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 godhammer lascannons; twin heavy bolter; armoured tracks.</p>
+124e21e0|<p>Вместимость этой модели — 12 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+c735c25c|<p>Вместимость этой модели — 16 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+ce314159|<p>Вместимость этой модели — 14 моделей <strong>GREY KNIGHTS INFANTRY</strong>. Каждая модель <strong>TERMINATOR</strong> занимает место 2 моделей.</p>
+9944d16e|<ul> <li><strong>1 Nemesis Dreadknight</strong></li> </ul> <p><strong>Модель вооружена:</strong> dreadfists.</p>
+dcca9a53|<ul> <li>Dreadfists этой модели можно заменить на одно из следующего: ◦ 1 Nemesis daemon greathammer ◦ 1 Nemesis greatsword</li> </ul>
+43851149|<ul> <li>Эта модель может получить до двух из следующего, без повторов: ◦ 1 gatling psilencer ◦ 1 heavy incinerator ◦ 1 heavy psycannon</li> </ul>
+2d9d252f|<p>Эта модель может стрелять и объявлять чардж в ходу, в котором сделала рывок или отступила.</p>
+684c5a24|<p>Отряды <strong>GREY KNIGHTS TERMINATOR</strong> твоей армии могут стрелять и объявлять чардж в ходу, в котором отступили.</p>
+cafb0f20|<p>Один отряд <strong>GREY KNIGHTS TERMINATOR</strong> твоей армии, который ещё не выбирали для боя в этой фазе.</p>
+d0cef751|<p>До конца фазы прибавь 1 к Атакам оружия ближнего боя моделей твоего отряда.</p>
+e3837598|<p>Один отряд <strong>GREY KNIGHTS INFANTRY</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда.</p>
+e83758da|<p>Фаза стрельбы противника или фаза боя, сразу после того как вражеский отряд выбрал цели.</p>
+1a66e867|<p>До конца фазы каждый раз, когда модель твоего отряда уничтожена, если она ещё не стреляла и не сражалась в этой фазе, брось один D6. На 4+ не убирай её из игры; она может выстрелить или сразиться после того, как атакующий отряд закончит атаки, и затем убирается из игры.</p>
+f48e0d33|<p>Один отряд <strong>GREY KNIGHTS INFANTRY</strong> твоей армии, который ещё не выбирали для стрельбы в этой фазе.</p>
+a4847c73|<p>До конца фазы storm bolter моделей твоего отряда имеет способности <strong>[PISTOL]</strong> и <strong>[TWIN-LINKED]</strong>.</p>
+2203c781|<p>Этот отряд <strong>GREY KNIGHTS</strong>.</p>
+8605eb80|<p>Твоя фаза чарджа, сразу после того как отряд <strong>GREY KNIGHTS TERMINATOR</strong> твоей армии закончил движение чарджа.</p>
+cbcf7bfe|<p>Выбери один вражеский отряд в зоне ближнего боя твоего отряда и брось один D6 за каждую модель твоего отряда в зоне ближнего боя этого отряда: за каждый результат 4+ он получает 1 смертельную рану (максимум 6 смертельных ран).</p>
+ad661992|<p>Один отряд <strong>GREY KNIGHTS INFANTRY</strong> твоей армии в пределах 9" от этого вражеского отряда и не в зоне ближнего боя вражеских отрядов.</p>
+667a9af0|<p>Только модель <strong>GREY KNIGHTS</strong>. Один раз за боевой раунд носитель может использовать это улучшение. Тогда ты можешь выбрать отряд носителя целью стратагемы Fire Overwatch или Heroic Intervention за 0CP, даже если в этом ходу уже выбирал ею другой отряд.</p>
+c241429c|<p>Только модель <strong>GREY KNIGHTS</strong>. Каждый раз, когда вражеский отряд в зоне ближнего боя отряда носителя отступает, носитель может использовать это улучшение. Тогда брось один D6: на 2-5 этот отряд получает D3 смертельных ран; на 6 — D3+3 смертельных ран. Эти смертельные раны — психические атаки.</p>
+1431c738|<p>Только модель <strong>GREY KNIGHTS TERMINATOR</strong>. Прибавь 3 к Атакам оружия ближнего боя носителя.</p>
+61ca0e52|<p>Только модель <strong>GREY KNIGHTS TERMINATOR</strong>. Каждый раз, когда ты выбираешь отряд носителя целью стратагемы Fire Overwatch, при её разрешении попадания засчитываются на немодифицированных бросках 5+.</p>
+9d92cba2|<p>Каждый раз, когда отряд твоей армии выставлен с помощью способности Deep Strike, до конца хода каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</p>
+ce598b21|<p>Один отряд <strong>GREY KNIGHTS INFANTRY</strong> твоей армии, который ещё не выбирали для боя в этой фазе.</p>
+f96cbcd1|<p>До конца фазы психическое оружие моделей твоего отряда имеет способность <strong>[DEVASTATING WOUNDS]</strong>,</p>
+f5ecc9da|<p>Один отряд <strong>GREY KNIGHTS</strong> твоей армии, который прибывает в этой фазе с помощью способности Deep Strike.</p>
+c2ffc7ff|<p>Выставь свой отряд в любом месте поля боя дальше 3" по горизонтали от всех вражеских отрядов, но до конца хода он не может объявлять чардж.</p>
+ec2825ac|<p>Один отряд <strong>GREY KNIGHTS</strong> твоей армии, выставленный в этом ходу с помощью Deep Strike и ещё не выбранный для стрельбы в этой фазе.</p>
+7aef5ce3|<p>Один из этих отрядов <strong>GREY KNIGHTS</strong>, который не в зоне ближнего боя вражеских отрядов.</p>
+0ab3cf96|<p>Фаза движения противника, сразу после того как вражеский отряд в зоне ближнего боя одного или нескольких отрядов <strong>GREY KNIGHTS</strong> твоей армии отступил.</p>
+4655fe9f|<p>Если у твоего отряда есть способность Deep Strike, его можно поместить в стратегический резерв.</p>
+f789880c|<p>Один отряд <strong>GREY KNIGHTS</strong>, выбранный целью одной или нескольких атак атакующего отряда.</p>
+af174b86|<p>До конца фазы твой отряд имеет способность Stealth.</p>
+3e3994c9|<p>Один отряд <strong>GREY KNIGHTS PSYKER INFANTRY</strong> твоей армии.</p>
+0b91167f|<p>Если у каждой модели твоего отряда есть способность Deep Strike, убери отряд с поля боя и помести в стратегический резерв.</p> <p><strong>Примечание разработчиков:</strong> <em>эта стратагема позволяет убрать отряд сверх убранных по правилу Gate of Infinity, в том числе отряд в зоне ближнего боя одного или нескольких вражеских отрядов.</em></p>
+c04ff9de|<p>Только модель <strong>GREY KNIGHTS</strong>. Каждый раз, когда отряд носителя выставлен с помощью Deep Strike, брось один D6 за каждый вражеский отряд в пределах 12" от носителя: на 2-5 он получает 1 смертельную рану; на 6 — D3 смертельных ран.</p>
+ffb54df9|<p>Только модель <strong>GREY KNIGHTS</strong>. Каждый раз, когда отряд носителя выставлен с помощью Deep Strike, до конца хода вражеские отряды не могут использовать стратагему Fire Overwatch для стрельбы по нему.</p>

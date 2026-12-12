@@ -1,0 +1,64 @@
+0de5c70a|<ul> <li>Monstrous bonesword and lash whip этой модели можно заменить на одно из следующего: ◦ 1 heavy venom cannon ◦ 1 stranglethorn cannon ◦ 1 monstrous scything talons</li> </ul>
+97250987|<p>Один раз за боевой раунд одна модель твоей армии с этой способностью может использовать её, когда дружественный отряд <strong>TYRANIDS</strong> в пределах 12" от неё выбран целью стратагемы. Тогда уменьши стоимость этого использования стратагемы на 1CP.</p>
+de279e66|<p>Пока дружественный отряд <strong>TYRANIDS</strong> в пределах 6" от этой модели, стрелковое оружие его моделей имеет способности <strong>[ASSAULT]</strong> и <strong>[LETHAL HITS]</strong>.</p>
+6da5e709|<ul> <li><strong>1 Ravener Prime</strong></li> <li><strong>4 Raveners</strong></li> </ul> <p><strong>Ravener Prime вооружён:</strong> Prime claws and talons. <strong>3 Raveners вооружены:</strong> Ravener heavy claws and talons. <strong>1 Ravener вооружён:</strong> venom bolt; Ravener heavy claws and talons.</p>
+814e7278|<p>Этот отряд можно присоединить к следующим отрядам:</p> <ul> <li><strong>RAVENERS</strong></li> </ul>
+11d6ea15|<p>Один раз за боевой раунд ты можешь выбрать этот отряд целью стратагемы Rapid Ingress или Heroic Intervention за 0CP, даже если уже выбирал другой отряд целью этой стратагемы в этом ходу.</p>
+aee2fafc|<p>Оружие моделей этого отряда имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+e2138633|<ul> <li><strong>1 Neurotyrant</strong></li> </ul> <p><strong>Модель вооружена:</strong> Psychic Scream; Neurotyrant claws and lashes.</p>
+58391272|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>NEUROGAUNTS</strong></li> <li><strong>TYRANT GUARD</strong></li> <li><strong>ZOANTHROPES</strong></li> </ul>
+a500ddaf|<p>Если при высвобождении Тени в варпе на поле боя есть один или несколько Neurotyrant твоей армии, вычитай 1 из проверки боевого шока, которую из-за этого проходит каждый вражеский отряд на поле боя.</p>
+cd25cc4e|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда атакует, прибавляй 1 к броску на попадание. Если цель в боевом шоке, прибавляй также 1 к броску на ранение.</p>
+3338ac92|<p>В твоей командной фазе ты можешь выбрать до двух дружественных отрядов <strong>TYRANIDS</strong> в пределах 18" от отряда этой модели. До начала твоей следующей командной фазы выбранные отряды всегда считаются в радиусе Синапса твоей армии.</p> <p><em><strong>Примечание разработчиков</strong>: положи жетон Neuroloid рядом с каждым выбранным отрядом для памяти.</em></p>
+24cf1d45|<ul> <li><strong>1 Parasite of Mortrex</strong></li> </ul> <p><strong>Модель вооружена:</strong> barbed ovipositor; clawed limbs.</p>
+deda96df|<p>В начале фазы боя выбери один вражеский отряд в зоне ближнего боя этой модели. Он должен пройти проверку боевого шока.</p>
+dc23f9e8|<p>Каждый раз, когда модель <strong>INFANTRY</strong> уничтожена атакой barbed ovipositor этой модели, после того как эта модель закончит атаки, ты можешь добавить в армию новый отряд <strong>RIPPER SWARMS</strong> из D3 моделей и выставить его в пределах 3" от этой модели. Этот отряд <strong>RIPPER SWARMS</strong> можно выставить в зоне ближнего боя отряда уничтоженной модели (но не в зоне ближнего боя других вражеских отрядов).</p>
+8861810b|<ul> <li><strong>1 Tervigon</strong></li> </ul> <p><strong>Модель вооружена:</strong> stinger salvoes; massive scything talons.</p>
+62497990|<ul> <li>Massive scything talons этой модели можно заменить на 1 massive crushing claws.</li> </ul>
+85aa545a|<p>Пока дружественный отряд <strong>TERMAGANTS</strong> в пределах 6" от этой модели, стрелковое оружие его моделей имеет способность <strong>[LETHAL HITS]</strong>.</p>
+c702617d|<p>В твоей командной фазе ты можешь выбрать один дружественный отряд <strong>TERMAGANTS</strong> в пределах 6" от этой модели и вернуть в него до D3+3 уничтоженных моделей. Отряд <strong>TERMAGANTS</strong> нельзя выбрать этой способностью больше одного раза за фазу.</p>
+c1d9487f|<ul> <li><strong>1 Tyranid Prime with Lash Whip</strong></li> </ul> <p><strong>Модель вооружена:</strong> 1 rending claw; 1 lash whip; 1 scything talons</p>
+33c37e71|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>HORMAGAUNTS</strong></li> <li><strong>TERMAGANTS</strong></li> <li><strong>TYRANID WARRIORS WITH MELEE BIO‑WEAPONS</strong></li> <li><strong>TYRANID WARRIORS WITH RANGED BIO‑WEAPONS</strong></li> </ul>
+f27c38be|<p>В фазе стрельбы противника каждый раз, когда вражеский отряд выстрелил, если этими атаками уничтожены модели этого отряда, он может сделать движение Surge. Для этого брось один D6: модели этого отряда перемещаются на расстояние до выпавшего числа дюймов, но отряд должен закончить движение как можно ближе к ближайшему вражескому отряду (кроме <strong>AIRCRAFT</strong>). При этом модели могут войти в зону ближнего боя этого отряда. Отряд не может делать движение Surge в боевом шоке или в зоне ближнего боя вражеских отрядов, и только одно движение Surge за фазу.</p>
+a402138e|<p>Оружие моделей отряда этой модели имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+2567aa54|<ul> <li><strong>1 Winged Hive Tyrant</strong></li> </ul> <p><strong>Модель вооружена:</strong> monstrous bonesword and lash whip; Tyrant talons.</p>
+d2d78c41|<p>В начале фазы боя ты можешь выбрать один вражеский отряд в пределах 12" от этой модели и видимый ей и бросить один D6: на 1 этот <strong>PSYKER</strong> получает D3 смертельных ран; на 2+ до конца фазы вычитай 1 из Атак оружия моделей этого отряда.</p>
+4475b7b7|<ul> <li><strong>1 Winged Tyranid Prime</strong></li> </ul> <p><strong>Модель вооружена:</strong> Prime talons.</p>
+956c8a9a|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>GARGOYLES</strong></li> <li><strong>TYRANID WARRIORS WITH MELEE BIO-WEAPONS</strong></li> <li><strong>TYRANID WARRIORS WITH RANGED BIO-WEAPONS</strong></li> </ul>
+e786c2f4|<p>Если эта модель уничтожена атакой ближнего боя и ещё не сражалась в этой фазе, брось один D6: на 4+ не убирай её из игры. Уничтоженная модель может сразиться после того, как отряд атакующей модели закончит атаки, и затем убирается из игры.</p>
+d45394bd|<ul> <li><strong>10-20 Gargoyles</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> fleshborer; blinding venom.</p>
+aafeadb2|<ul> <li><strong>10-20 Hormagaunts</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Hormagaunt talons.</p>
+ac0f85a1|<ul> <li><strong>10-20 Termagants</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> fleshborer; chitinous claws and teeth.</p>
+9acdb20c|<ul> <li>На каждые 10 моделей в отряде стрелковое оружие 1 модели можно заменить на 1 spike rifle.</li> </ul>
+83b9f4f8|<ul> <li>Все модели этого отряда могут заменить fleshborer на 1 Termagant devourer каждая.</li> </ul>
+58e41829|<ul> <li>Все модели этого отряда могут заменить fleshborer на 1 Termagant spinefists каждая.</li> </ul>
+3b351929|<ul> <li>На каждые 10 моделей в отряде стрелковое оружие 1 модели можно заменить на 1 shardlauncher.</li> </ul>
+139c6cd9|<ul> <li>На каждые 10 моделей в отряде стрелковое оружие 1 модели можно заменить на 1 strangleweb.</li> </ul>
+75b6ee4f|<ul> <li><strong>5-10 Barbgaunts</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> barblauncher; chitinous claws and teeth.</p>
+69a872b1|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд <strong>INFANTRY</strong>, по которому попала одна или несколько из этих атак. До конца следующего хода противника он дезорганизован. Пока отряд дезорганизован, вычитай 2 из его Движения и 2 из его бросков на рывок и чардж.</p>
+709a5036|<ul> <li><strong>1-3 Biovores</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Spore Mine launcher; chitin-barbed limbs.</p>
+124299a4|<p>Один раз за ход, в твоей фазе стрельбы, когда отряд с этой способностью выбран для стрельбы, он может использовать её вместо любых атак стрелковым оружием. Тогда ты можешь добавить в армию новый отряд <strong>SPORE MINES</strong> и выставить его в любом месте поля боя полностью в пределах 48" от этого отряда и дальше 9" по горизонтали от всех вражеских отрядов. В этом отряде <strong>SPORE MINES</strong> по 1 модели за каждую модель этого отряда.</p>
+a362d46a|<ul> <li><strong>5-10 Genestealers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Genestealer claws and talons.</p>
+72addd9b|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1. Если цель в пределах досягаемости одного или нескольких маркеров цели, перебрасывай также бросок на ранение, равный 1.</p>
+00ac22f7|<ul> <li><strong>3-6 Hive Guard</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> shockcannon; chitinous claws and teeth.</p>
+da62fa1a|<ul> <li>Любое количество моделей может заменить shockcannon на 1 impaler cannon каждая.</li> </ul>
+c90b34c9|<p>Каждый раз, когда ты выбираешь этот отряд целью стратагемы Fire Overwatch, при её разрешении попадания засчитываются на немодифицированные 5+, или на немодифицированные 4+, если этот отряд в пределах досягаемости маркера цели под твоим контролем.</p>
+c6390d2e|<ul> <li><strong>1 Lictor</strong></li> </ul> <p><strong>Модель вооружена:</strong> Lictor claws and talons.</p>
+9ec5a2eb|<p>Один раз за боевой раунд ты можешь выбрать одну модель с этой способностью целью стратагемы Rapid Ingress за 0CP.</p>
+dac6ac61|<ul> <li><strong>1-2 Mucolid Spores</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> ничем.</p>
+95292075|<p>Каждый раз, когда этот отряд или вражеский отряд заканчивает движение, за каждую модель этого отряда в пределах 3” от одного или нескольких вражеских отрядов выбери один из этих отрядов. Эта модель уничтожается, затем брось один D6: на 2-5 этот вражеский отряд получает D3 смертельных ран; на 6 — D6 смертельных ран.</p>
+3c762dc1|<p>Вражеские отряды не могут начинать или заканчивать рывок в пределах 6" от этого отряда.</p>
+c752eb43|<ul> <li><strong>1-2 Neurogaunt Nodebeasts</strong>*</li> <li><strong>10-20 Neurogaunts</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> chitinous claws and teeth.</p> <ul> <li><em>В отряде может быть 2 Neurogaunt Nodebeasts, только если в нём 20 Neurogaunts.</em></li> </ul>
+ad7e3208|<p>Neurogaunts: 25 мм; Nodebeast: 28,5 мм</p>
+6e8f7c66|<p>Пока этот отряд в радиусе Синапса дружественного отряда <strong>TYRANIDS</strong> (кроме отрядов <strong>NEUROGAUNT</strong>), он имеет ключевое слово <strong>SYNAPSE</strong>.</p>
+f35fab9e|<ul> <li><strong>1 Neurolictor</strong></li> </ul> <p><strong>Модель вооружена:</strong> piercing claws and talons.</p>
+5236d70c|<p>Пока вражеский отряд в пределах 12" от этой модели, если он в боевом шоке:</p> <ul> <li>Каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</li> <li>Каждый раз, когда дружественная модель <strong>TYRANIDS</strong> атакует этот отряд, прибавляй 1 к броску на ранение.</li> </ul>
+be81f717|<p>В твоей командной фазе выбери один вражеский отряд в пределах 12" от этой модели. Он должен пройти проверку боевого шока.</p>
+4297de68|<ul> <li><strong>1-3 Pyrovores</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> flamespurt; chitin-barbed limbs.</p>
+217bb706|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы он не может получать преимущество укрытия.</p>
+205b888f|<ul> <li><strong>5 Raveners</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Ravener claws and talons.</p>
+0d254f22|<ul> <li><strong>1-3 Ripper Swarms</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> chitinous claws and teeth.</p>
+ddfdbd19|<ul> <li>Все модели этого отряда могут получить по 1 spinemaws.</li> </ul>
+421e7896|<p>Пока вражеский отряд в зоне ближнего боя этого отряда, уменьши вдвое Контроль целей его моделей.</p>
+484abf3a|<ul> <li><strong>3-6 Spore Mines</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> ничем.</p>
+0d01f92c|<p>Каждый раз, когда этот отряд или вражеский отряд заканчивает движение, за каждую модель этого отряда в пределах 3" от одного или нескольких вражеских отрядов выбери один из этих отрядов. Эта модель уничтожается, затем брось один D6: на 2-5 этот вражеский отряд получает 1 смертельную рану; на 6 — D3 смертельных ран.</p>

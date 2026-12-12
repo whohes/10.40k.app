@@ -1,0 +1,64 @@
+73369d2c|<p>Если отряд <strong>CHARACTER</strong> твоей армии можно присоединить к отряду <strong>SKITARII RANGERS</strong>, его можно вместо этого присоединить к этому отряду.</p>
+fb2cefda|<p>Каждый раз, когда модель этого отряда атакует из eradication caster отряд (кроме отрядов <strong>MONSTER</strong> и <strong>VEHICLE</strong>), атака имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+3ae70dd4|<ul> <li>1 Hastarii Fusilier Alpha</li> <li>4 Hastarii Fusiliers</li> </ul> <p><strong>Hastarii Fusilier Alpha вооружён:</strong> neutron fusil; Hastarii phosphor blaster; power weapon. <strong>Каждый Hastarii Fusilier вооружён:</strong> neutron fusil; Hastarii phosphor blaster; close combat weapon</p>
+88fc0a30|<p>Каждый раз, когда модель этого отряда атакует из neutron fusil отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, атака имеет способность <strong>[IGNORES COVER]</strong>.</p>
+316582d1|<ul> <li><strong>3-6 Kataphron Breachers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy arc rifle; arc claw.</p>
+3677aeb2|<ul> <li>Любое количество моделей может заменить heavy arc rifle на 1 torsion cannon.</li> </ul>
+55f7bc54|<ul> <li>Любое количество моделей может заменить arc claw на 1 hydraulic claw.</li> </ul>
+d1597f71|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1. Пока этот отряд в пределах 6" от одного или нескольких дружественных отрядов <strong>ADEPTUS MECHANICUS BATTLELINE</strong>, вместо этого можешь перебросить бросок на попадание.</p>
+993b7beb|<ul> <li><strong>3-6 Kataphron Destroyers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> heavy grav-cannon; phosphor blaster; close combat weapon.</p>
+f7faf061|<ul> <li>Любое количество моделей может заменить phosphor blaster на 1 cognis flamer.</li> </ul>
+d4878e13|<ul> <li>Любое количество моделей может заменить heavy grav-cannon на 1 Kataphron plasma culverin.</li> </ul>
+cbd7e3db|<p>Каждый раз, когда ты выбираешь этот отряд целью стратагемы Fire Overwatch, при её разыгрывании попадания засчитываются на немодифицированный бросок 5+.</p>
+74cba85c|<ul> <li><strong>1 Pteraxii Skystalker Alpha</strong></li> <li><strong>4-9 Pteraxii Skystalkers</strong></li> </ul> <p><strong>Pteraxii Skystalker Alpha вооружён:</strong> flechette blaster; taser goad.</p> <p><strong>Каждый Pteraxii Skystalker вооружён:</strong> flechette carbine; close combat weapon.</p>
+bb342fc0|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, если он не в зоне ближнего боя вражеских отрядов, он может сделать одно из следующего:</p> <ul> <li>Сделать обычное движение до 6".</li> <li>Сделать обычное движение до 12", если каждая его модель заканчивает его полностью в пределах 6" от одного или нескольких дружественных отрядов <strong>ADEPTUS MECHANICUS BATTLELINE</strong>.</li> </ul> <p>В любом случае после этого до конца хода отряд не может объявлять чардж.</p>
+e5f6963e|<ul> <li><strong>1 Pteraxii Sterylizor Alpha</strong></li> <li><strong>4-9 Pteraxii Sterylizors</strong></li> </ul> <p><strong>Pteraxii Sterylizor Alpha вооружён:</strong> flechette blaster; Pteraxii talons; taser goad.</p> <p><strong>Каждый Pteraxii Sterylizor вооружён:</strong> phosphor torch; Pteraxii talons.</p>
+f32aa1ca|<p>Каждый раз, когда модель этого отряда атакует из phosphor torch вражеский отряд в пределах досягаемости маркера цели, перебрасывай бросок на ранение, равный 1. Если этот отряд также в пределах 6" от одного или нескольких дружественных отрядов <strong>ADEPTUS MECHANICUS BATTLELINE</strong>, вместо этого при такой атаке можешь перебросить бросок на ранение.</p>
+f4d8e2fb|<ul> <li><strong>1 Servitor Underseer</strong></li> <li><strong>2 Gun Servitors</strong></li> <li><strong>6 Combat Servitors</strong></li> </ul> <p><strong>Servitor Underseer вооружён:</strong> Mechanicus pistol; dataspikes. <strong>1 Gun Servitor вооружён:</strong> heavy arc rifle; servo-claw. <strong>1 Gun Servitor вооружён:</strong> heavy bolter; servo-claw. <strong>Каждый Combat Servitor вооружён:</strong> phosphor blaster; servo-claw.</p>
+63374a5d|<p>Servitor Underseer, Gun Servitors: 32 мм Combat Servitors: 25 мм</p>
+09663e71|<ul> <li>До 3 Combat Servitors могут заменить 1 phosphor blaster на 1 incendine igniter.</li> </ul>
+bc57ed02|<ul> <li>1 Combat Servitor может заменить 1 phosphor blaster на 1 meltagun.</li> </ul>
+899775c4|<p>Если отряд <strong>CHARACTER</strong> твоей армии со способностью Leader можно присоединить к отряду <strong>KATAPHRON BREACHERS</strong>, его можно вместо этого присоединить к этому отряду.</p>
+910b9d04|<p>Пока в этом отряде есть одна или несколько моделей <strong>TECH-PRIEST</strong>, этот отряд:</p> <ul> <li>Может выполнять действие (Action) в ходу, в котором сделал рывок.</li> <li>Может стрелять в ходу, в котором начал действие (Action).</li> </ul>
+bd565c81|<ul> <li><strong>1 Sicarian Infiltrator Princeps</strong></li> <li><strong>4-9 Sicarian Infiltrators</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> stubcarbine; power weapon.</p>
+a1fa66b8|<ul> <li>Любое количество моделей может заменить stubcarbine и power weapon на 1 flechette blaster и 1 taser goad.</li> </ul>
+1830961b|<p>Пока вражеский отряд в пределах 6" от этого отряда, каждый раз, когда тот проходит проверку боевого шока или Лидерства, вычитай 1 из неё. Пока этот отряд в пределах 6" от одного или нескольких дружественных отрядов <strong>ADEPTUS MECHANICUS BATTLELINE</strong>, вместо этого вычитай 2.</p>
+41687758|<ul> <li><strong>1 Sicarian Ruststalker Princeps</strong></li> <li><strong>4-9 Sicarian Ruststalkers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> transonic razor and chordclaw.</p>
+0d3cd9cd|<ul> <li>Любое количество Sicarian Ruststalkers может заменить transonic razor and chordclaw на 1 transonic blades.</li> </ul>
+afcbbd90|<ul> <li>Transonic razor and chordclaw у Sicarian Ruststalker Princeps можно заменить на 1 transonic blades and chordclaw.</li> </ul>
+d5f65dcf|<p>Прибавляй 1 к броскам на рывок и на чардж этого отряда. Пока этот отряд в пределах 6" от одного или нескольких дружественных отрядов <strong>ADEPTUS MECHANICUS BATTLELINE</strong>, вместо этого прибавляй 2.</p>
+691355f5|<ul> <li><strong>1 Archaeopter Fusilave</strong></li> </ul> <p><strong>Модель вооружена:</strong> cognis heavy stubber array; armoured hull; command uplink.</p>
+12d0a723|<ul> <li>Command uplink этой модели можно заменить на 1 chaff launcher.</li> </ul>
+1e852019|<p>Каждый раз, когда эта модель заканчивает обычное движение, ты можешь выбрать один вражеский отряд, над которым она прошла, и бросить шесть D6: за каждый результат 4+ этот отряд получает 1 смертельную рану.</p>
+dc7ec89f|<p>Носитель имеет ключевое слово <strong>SMOKE</strong>.</p>
+b17fa17c|<ul> <li><strong>1 Archaeopter Stratoraptor</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 cognis heavy stubbers; 2 heavy phosphor blasters; twin cognis lascannon; armoured hull; command uplink.</p>
+7fd63e0b|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, который не может <strong>FLY</strong>, прибавляй 1 к броску на попадание.</p>
+37ca495b|<ul> <li><strong>1 Archaeopter Transvector</strong></li> </ul> <p><strong>Модель вооружена:</strong> cognis heavy stubber array; armoured hull; command uplink.</p>
+0c216f62|<p>Вместимость этой модели — 11 моделей <strong>SKITARII INFANTRY</strong> или <strong>TECH-PRIEST INFANTRY</strong>. Нельзя перевозить модели <strong>JUMP PACK</strong>, <strong>KATAPHRON</strong> и <strong>SYDONIAN SKATROS</strong>.</p>
+35f91149|<p>Если эта модель начинает игру в режиме зависания (Hover) и в стратегическом резерве, её можно выставить на шаге подкреплений твоей первой, второй или третьей фазы движения, независимо от правил миссии.</p>
+c2697bd7|<ul> <li><strong>1 Skorpius Dunerider</strong></li> </ul> <p><strong>Модель вооружена:</strong> cognis heavy stubber array; armoured hull.</p>
+2d500576|<p>Вместимость этой модели — 12 моделей <strong>ADEPTUS MECHANICUS INFANTRY</strong>. Нельзя перевозить модели <strong>JUMP PACK,</strong> <strong>KATAPHRON</strong> и <strong>SYDONIAN SKATROS</strong>.</p>
+6e2bea0b|<p>Каждый раз, когда ты выбираешь эту модель целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+5173459b|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому она попала в этой фазе. До конца фазы каждый раз, когда дружественная модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот вражеский отряд, ты можешь перебросить бросок на ранение.</p>
+8c2f75ed|<ul> <li><strong>1-3 Ironstrider Ballistarii</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> twin cognis autocannon; Ironstrider feet.</p>
+99d00268|<ul> <li>Любое количество моделей может заменить twin cognis autocannon на 1 twin cognis lascannon.</li> </ul>
+711a0080|<p>Каждый раз, когда ты выбираешь этот отряд целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+c620f1c5|<p>Этот отряд может стрелять в ходу, в котором он отступил или сделал рывок, и ты можешь перебрасывать проверки отчаянного бегства (Desperate Escape) его моделей.</p>
+3180b096|<ul> <li><strong>2-4 Kastelan Robots</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> incendine combustor; twin Kastelan fist.</p>
+95b6f8be|<ul> <li>Любое количество моделей может заменить twin Kastelan fist на одно из следующего: ◦ 1 Kastelan phosphor blaster и 1 Kastelan fist ◦ 1 twin Kastelan phosphor blaster и 1 close combat weapon</li> </ul>
+7df42a9d|<ul> <li>Любое количество моделей может заменить incendine combustor на 1 heavy phosphor blaster.</li> </ul>
+ac5e01ab|<p>Пока этот отряд возглавляет модель <strong>CYBERNETICA DATASMITH</strong>, эта модель имеет способность Feel No Pain 4+.</p>
+bb037475|<p>Каждый раз, когда стрелковая атака распределена на модель <strong>KASTELAN ROBOT</strong> этого отряда, при немодифицированном спасброске 6 атакующий отряд получает 1 смертельную рану после того, как закончит атаки.</p>
+7060ef78|<ul> <li><strong>1 Onager Dunecrawler</strong></li> </ul> <p><strong>Модель вооружена:</strong> eradication beamer; Dunecrawler legs.</p>
+493e3cd8|<ul> <li>Эта модель может получить 1 дополнительный cognis heavy stubber.</li> </ul>
+1e4d2d25|<ul> <li>Eradication beamer этой модели можно заменить на одно из следующего: ◦ 1 daedalus missile launcher и 1 Icarus array ◦ 1 neutron laser и 1 cognis heavy stubber ◦ 1 twin Onager heavy phosphor blaster</li> </ul>
+85a5d68a|<ul> <li>Эта модель может получить 1 broad spectrum data-tether.</li> </ul>
+41406c3e|<p>Пока дружественная модель <strong>ADEPTUS MECHANICUS BATTLELINE</strong> полностью в пределах 6" от этой модели, у неё инвульнерабельный спасбросок 4+ против стрелковых атак.</p>
+79ffc985|<p>Каждый раз, когда эта модель делает обычное движение, рывок или отступление, она может проходить сквозь дружественные модели <strong>MONSTER</strong> и <strong>VEHICLE</strong> и сквозь части элементов местности высотой 4" или меньше.</p>
+f94e7ae4|<p>Носитель теряет ключевое слово <strong>SMOKE</strong>, но каждый раз, когда ты выбираешь носителя целью стратагемы, брось один D6: на 5+ ты получаешь 1CP.</p>
+8e99cbbf|<ul> <li><strong>1 Skorpius Disintegrator</strong></li> </ul> <p><strong>Модель вооружена:</strong> belleros energy cannon; 3 cognis heavy stubbers; disruptor missile launcher; armoured hull.</p>
+63783748|<ul> <li>Belleros energy cannon этой модели можно заменить на 1 ferrumite cannon.</li> </ul>
+4fac313b|<p>Каждый раз, когда эта модель атакует из belleros energy cannon отряд <strong>INFANTRY</strong>, прибавляй 1 к броску на попадание. Каждый раз, когда она атакует из ferrumite cannon отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание.</p>
+818b20e0|<ul> <li><strong>1-3 Sydonian Dragoons</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> phosphor serpenta; radium jezzail; Ironstrider feet.</p>
+44b5ae36|<p>В начале битвы выбери один отряд армии противника. До конца битвы каждый раз, когда модель этого отряда атакует выбранный отряд, ты можешь перебросить бросок на попадание.</p>
+d7748960|<ul> <li><strong>1-3 Sydonian Dragoons</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> phosphor serpenta; taser lance.</p>

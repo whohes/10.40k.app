@@ -1,0 +1,64 @@
+93c58d46|<p>Один раз за битву, в начале фазы боя, эта модель может использовать эту способность. Тогда до конца фазы улучши Силу, Атаки, Бронебойность и Урон её оружия ближнего боя на 1.</p>
+9f5653a2|<ul> <li><strong>1 Chaos Lord in Terminator Armour</strong></li> </ul> <p><strong>Модель вооружена:</strong> combi-bolter; exalted weapon.</p>
+efce1f6b|<ul> <li>Exalted weapon этой модели можно заменить на одно из следующего: ◦ 1 chainfist ◦ 1 power fist</li> </ul>
+f7fbf19f|<ul> <li>Combi-bolter этой модели можно заменить на 1 combi-weapon.</li> </ul>
+ae69d22b|<ul> <li>Combi-bolter и exalted weapon этой модели можно заменить на 1 paired accursed weapons.</li> </ul>
+0aeeb9fd|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>CHAOS TERMINATOR SQUAD</strong></li> </ul>
+df4ca1d3|<ul> <li><strong>1 Chaos Lord with Jump Pack</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; accursed weapon.</p>
+80e1ceb7|<ul> <li>Bolt pistol и accursed weapon этой модели можно заменить на 1 twin lightning claws.</li> </ul>
+342c9712|<ul> <li>Accursed weapon этой модели можно заменить на 1 power fist.</li> </ul>
+7f7c8991|<p>Пока эта модель возглавляет отряд, каждый раз, когда этот отряд делает сближение или закрепление, каждая его модель может переместиться до 6" вместо 3".</p>
+fbd60d37|<ul> <li><strong>1 Cultist Firebrand</strong></li> </ul> <p><strong>Модель вооружена:</strong> balefire pike; close combat weapon.</p>
+7dca9be5|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>ACCURSED CULTISTS</strong></li> <li><strong>CULTIST MOB</strong></li> </ul>
+3d88f33f|<p>Пока эта модель возглавляет отряд, ты можешь перебрасывать его проверки Лидерства.</p>
+70218163|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд <strong>INFANTRY</strong>, по которому попала одна или несколько из этих атак. Он должен пройти проверку боевого шока.</p>
+16a99b66|<ul> <li><strong>1 Dark Apostle</strong></li> <li><strong>2 Dark Disciples</strong></li> </ul> <p><strong>Dark Apostle вооружён:</strong> bolt pistol; accursed crozius. <strong>Каждый Dark Disciple вооружён:</strong> close combat weapon.</p>
+62fd3c92|<p>Dark Apostle: 40 мм; Dark Disciple: 25 мм</p>
+100d4b76|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>ACCURSED CULTISTS</strong></li> <li><strong>CHOSEN</strong></li> <li><strong>CULTIST MOB</strong></li> <li><strong>LEGIONARIES</strong></li> </ul>
+8eef027a|<p>Один раз за битву, в начале любой фазы, ты можешь выбрать один дружественный отряд <strong>HERETIC ASTARTES</strong> в боевом шоке в пределах 12" от модели <strong>DARK APOSTLE</strong> этого отряда. Он больше не в боевом шоке.</p>
+c4e8e41c|<p>В начале фазы боя, если в этом отряде есть одна или несколько моделей Dark Disciple, ты можешь выбрать одну из них и один вражеский отряд в зоне ближнего боя этого отряда, затем бросить один D6: на 2-5 этот отряд получает 1 смертельную рану; на 6 — D3 смертельных ран. Затем эта модель Dark Disciple уничтожается.</p>
+4a73fc75|<p>Пока этот отряд возглавляет отряд и в нём есть модель <strong>DARK APOSTLE</strong>, каждый раз, когда модель возглавляемого отряда совершает атаку ближнего боя, прибавляй 1 к броску на ранение.</p>
+b1449816|<ul> <li><strong>1 Cult Demagogue</strong></li> <li><strong>1 Mindwitch</strong></li> <li><strong>1 Iconarch</strong></li> <li><strong>2 Blessed Blades</strong></li> </ul> <p><strong>Cult Demagogue вооружён:</strong> autopistol; Commune stave. <strong>Mindwitch вооружена:</strong> Warp Curse; close combat weapon. <strong>Iconarch вооружён:</strong> autopistol; close combat weapon; Chaos icon. <strong>Каждый Blessed Blade вооружён:</strong> Commune blade.</p>
+6860108f|<p>Cult Demagogue, Mindwitch, Iconarch: 32 мм; Blessed Blade: 28,5 мм</p>
+9d0ee649|<p>Этот отряд можно присоединить к следующим отрядам:</p> <ul> <li><strong>ACCURSED CULTISTS</strong></li> <li><strong>CULTIST MOB</strong></li> </ul>
+a3c3c182|<p>Пока этот отряд возглавляет отряд и в нём есть модель <strong>CULT DEMAGOGUE</strong>, модели возглавляемого отряда имеют инвульнерабельный спасбросок 5+.</p>
+7c9223c6|<p>Один раз за битву, в твоей командной фазе, если в этом отряде есть модель <strong>CULT DEMAGOGUE</strong>, он может использовать эту способность. Тогда до конца хода этот отряд может объявлять чардж в ходу, в котором сделал рывок, и каждый раз, когда его модель атакует, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+76c7ef24|<p>Каждый раз, когда отряд носителя проходит проверку Лидерства для способности Dark Pacts, ты можешь её перебросить.</p>
+56e62500|<ul> <li><strong>1 Heretic Astartes Daemon Prince</strong></li> </ul> <p><strong>Модель вооружена:</strong> infernal cannon; hellforged weapons.</p>
+b8ac0273|<p>Когда ты включаешь эту модель в армию, выбери одно из ключевых слов ниже. До конца битвы модель имеет это ключевое слово и соответствующий модификатор характеристики:</p> <ul> <li><strong>KHORNE</strong>: прибавь 2 к Силе её hellforged weapons.</li> <li><strong>TZEENTCH</strong>: прибавь 3 к Атакам её infernal cannon.</li> <li><strong>NURGLE</strong>: прибавь 1 к её Стойкости.</li> <li><strong>SLAANESH</strong>: прибавь 2" к её Движению.</li> </ul>
+aab32729|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>HERETIC ASTARTES INFANTRY</strong>, она имеет способность Lone Operative.</p>
+5346562d|<p>Каждый раз, когда эта модель стреляет или сражается, при разрешении атак ты можешь перебросить один бросок на попадание и один бросок на ранение.</p>
+6a44c2c4|<p>Пока дружественный отряд <strong>HERETIC ASTARTES INFANTRY</strong> в пределах 6" от этой модели, каждый раз, когда стрелковая атака распределена на модель этого отряда, модель имеет преимущество укрытия (Benefit of Cover) против неё.</p>
+16f407a7|<ul> <li><strong>1 Heretic Astartes Daemon Prince with Wings</strong></li> </ul> <p><strong>Модель вооружена:</strong> infernal cannon; hellforged weapons.</p>
+2790e281|<p>Каждый раз, когда эта модель заканчивает движение чарджа, выбери один вражеский отряд в её зоне ближнего боя и брось по одному D6 за каждую её оставшуюся рану: за каждый результат 4+ этот отряд получает 1 смертельную рану (максимум 6 смертельных ран).</p>
+9615c162|<p>Каждый раз, когда эта модель заканчивает обычное движение или рывок, выбери один вражеский отряд, над которым она пролетела во время движения. Он должен пройти проверку боевого шока.</p>
+f060ec0c|<ul> <li><strong>1 Lord Discordant on Helstalker</strong></li> </ul> <p><strong>Модель вооружена</strong>: bolt pistol; Helstalker autocannon; techno-virus injector; bladed limbs; impaler chainglaive.</p>
+a60cc8df|<ul> <li>Helstalker autocannon этой модели можно заменить на 1 baleflamer.</li> </ul>
+bf0fbb3e|<ul> <li>Techno-virus injector этой модели можно заменить на 1 magma cutter.</li> </ul>
+c527422a|<p>В начале твоей фазы стрельбы выбери один видимый вражеский отряд <strong>VEHICLE</strong> в пределах 12" от этой модели и брось один D6: на 2-3 он получает D3 смертельных ран; на 4-5 — 3 смертельные раны; на 6 — D3+3 смертельных ран.</p>
+694836a9|<p>В начале твоей фазы стрельбы выбери один видимый вражеский отряд <strong>VEHICLE</strong>. До конца фазы каждый раз, когда дружественная модель <strong>HERETIC ASTARTES</strong> атакует этот отряд, перебрасывай бросок на ранение, равный 1.</p>
+30dea213|<ul> <li><strong>1 Master of Executions</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; axe of dismemberment.</p>
+9289aa94|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>CHOSEN</strong></li> <li><strong>LEGIONARIES</strong></li> </ul> <p><em>Ты можешь присоединить эту модель к одному из этих отрядов, даже если к нему уже присоединена другая модель</em> <strong>CHARACTER</strong> <em>(к отряду нельзя присоединить двух</em> <strong>MASTERS OF EXECUTIONS</strong><em>). Если ты так сделал и отряд телохранителей уничтожен, присоединённые к нему лидеры становятся отдельными отрядами со своей исходной начальной численностью.</em></p>
+590ccdb2|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда совершает атаку ближнего боя по отряду ниже исходной начальной численности, ты можешь перебросить бросок на попадание. Если тот отряд ниже половины численности, ты можешь перебросить также бросок на ранение.</p>
+f78a846c|<ul> <li><strong>1 Master of Possession</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; Rite of Possession; staff of possession.</p>
+0b4e6e40|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>CHOSEN</strong></li> <li><strong>LEGIONARIES</strong></li> <li><strong>POSSESSED</strong></li> </ul>
+f4044a75|<p>Пока эта модель возглавляет отряд, прибавляй 1 к его броскам на рывок и на чардж.</p>
+124def86|<p>Один раз за фазу, когда эта модель выбрана для стрельбы или боя, она может использовать эту способность. Тогда её отряд получает 1 смертельную рану, и до конца фазы каждый раз, когда эта модель совершает психическую атаку, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+27d47a5d|<ul> <li><strong>1 Red Corsairs Reave-Captain</strong> </li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; power sword.</p>
+ae908f02|<ul> <li>Эта модель может получить 1 plasma pistol</li> </ul>
+0c732e8c|<ul> <li>Power sword этой модели можно заменить на 1 power maul</li> </ul>
+7f732453|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>CHOSEN</strong></li> <li><strong>LEGIONARIES</strong></li> <li><strong>RED CORSAIRS RAIDERS</strong></li> </ul>
+1ed0bc57|<p>Каждый раз, когда отряд этой модели заканчивает движение чарджа, до конца хода прибавь 1 к Силе её оружия ближнего боя и улучши его Бронебойность на 1.</p>
+a9729e47|<p>Каждый раз, когда этот отряд объявляет чардж против одного или нескольких отрядов в пределах досягаемости маркера цели, ты можешь перебросить бросок на чардж.</p>
+8216c28e|<ul> <li><strong>1 Sorcerer</strong></li> </ul> <p><strong>Модель вооружена:</strong> bolt pistol; Infernal Gaze; force weapon.</p>
+188213a0|<p>Каждый раз, когда эта модель выбрана для стрельбы или боя, после разрешения атак выбери один вражеский отряд, по которому попала одна или несколько из этих атак со способностью <strong>[PSYCHIC]</strong>. Он должен пройти проверку Лидерства: при провале он получает D3 смертельных ран.</p>
+8a67cd3d|<ul> <li><strong>1 Sorcerer in Terminator Armour</strong></li> </ul> <p><strong>Модель вооружена:</strong> combi-bolter; Infernal Gaze; force weapon.</p>
+37f6a4c5|<ul> <li>Эта модель может получить 1 Chaos familiar.</li> </ul>
+c1a6a69f|<p>В начале твоей фазы стрельбы один <strong>PSYKER</strong> с этой способностью может её использовать. Тогда выбери один вражеский отряд в пределах 12" от этого <strong>PSYKER</strong> и видимый ему и брось один D6: на 1 отряд этого <strong>PSYKER</strong> получает D3 смертельных ран; на 2+ до начала твоей следующей фазы движения каждый раз, когда этот вражеский отряд атакуют, улучшай Бронебойность атаки на 1.</p>
+6ca12548|<p>Пока эта модель возглавляет отряд, ты можешь перебрасывать его броски на рывок и на чардж.</p>
+2add04f4|<p>Один раз за битву, когда атака распределена на носителя, ты можешь изменить её Урон на 0.</p>
+9b17873c|<ul> <li><strong>1 Traitor Enforcer</strong></li> <li><strong>1 Traitor Ogryn</strong></li> </ul> <p><strong>Traitor Enforcer вооружён:</strong> bolt pistol; power fist. <strong>Traitor Ogryn вооружён:</strong> Ogryn weapons.</p>
+f6059d20|<p>Traitor Enforcer: 32 мм; Traitor Ogryn: 40 мм</p>
+7811599e|<p>Этот отряд можно присоединить к следующему отряду:</p> <ul> <li><strong>TRAITOR GUARDSMEN SQUAD</strong></li> </ul>
+f75a7815|<p>Пока в этом отряде есть модель Traitor Ogryn, модели <strong>CHARACTER</strong> этого отряда имеют способность Feel No Pain 4+.</p>
+ca990f7b|<p>Один раз за ход, пока этот отряд возглавляет отряд и в нём есть модель <strong>TRAITOR ENFORCER</strong>, ты можешь выбрать возглавляемый отряд целью стратагемы Fire Overwatch за 0CP, даже если в этом ходу уже выбирал ею другой отряд своей армии. Каждый раз при использовании этой способности одна модель телохранителей этого отряда уничтожается.</p>

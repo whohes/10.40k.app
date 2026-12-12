@@ -28,7 +28,7 @@ const I = {
 /* ---------------- интерфейс RU/EN ---------------- */
 const UI = {
   ru: {
-    faction: 'Фракция', factionLocked: 'Сначала убери юниты, чтобы сменить фракцию', armies: 'Армии', units: 'Юниты', rules: 'Правила', newArmy: 'Новая армия', add: 'Добавить', create: 'Создать',
+    faction: 'Фракция', factionLocked: 'Сначала убери юниты, чтобы сменить фракцию', loading: 'Загрузка…', loadFail: 'Не удалось загрузить фракцию. Проверь подключение.', armies: 'Армии', units: 'Юниты', rules: 'Правила', newArmy: 'Новая армия', add: 'Добавить', create: 'Создать',
     name: 'Название', limit: 'Лимит очков', detachment: 'Детачмент', noArmies: 'Пока нет ни одной армии',
     noArmiesHint: 'Создай ростер, чтобы держать под рукой датащиты, стратагемы и детач.',
     pts: 'оч.', unitsCount: n => `${n} ${plural(n, 'юнит', 'юнита', 'юнитов')}`, empty: 'В армии пока пусто',
@@ -57,7 +57,7 @@ const UI = {
     },
   },
   en: {
-    faction: 'Faction', factionLocked: 'Remove units first to change the faction', armies: 'Armies', units: 'Units', rules: 'Rules', newArmy: 'New army', add: 'Add', create: 'Create',
+    faction: 'Faction', factionLocked: 'Remove units first to change the faction', loading: 'Loading…', loadFail: 'Could not load the faction. Check your connection.', armies: 'Armies', units: 'Units', rules: 'Rules', newArmy: 'New army', add: 'Add', create: 'Create',
     name: 'Name', limit: 'Points limit', detachment: 'Detachment', noArmies: 'No armies yet',
     noArmiesHint: 'Create a roster to keep datasheets, stratagems and your detachment at hand.',
     pts: 'pts', unitsCount: n => `${n} unit${n === 1 ? '' : 's'}`, empty: 'This army is empty',
@@ -119,7 +119,17 @@ const facColor = id => (FACTIONS.find(x => x.id === id) || {}).color || '#5fd396
 const facOf = d => (FACTIONS.find(f => DB[f.id] === d) || {}).id;
 function useFaction(id) { DATA = DB[id] || DB[FACTIONS[0].id]; return DATA; }
 /** находит фракцию, где есть юнит/детач с таким id */
-function findFaction(kind, id) { return FACTIONS.map(f => DB[f.id]).find(d => d[kind].some(x => x.id === id)); }
+function findFaction(kind, id) { return FACTIONS.map(f => DB[f.id]).find(d => d && d[kind].some(x => x.id === id)); }
+/** данные фракции грузятся по требованию: при 29 фракциях качать всё при старте слишком тяжело */
+const LOADING = {};
+function loadFaction(id) {
+  if (DB[id]) return Promise.resolve(DB[id]);
+  const f = FACTIONS.find(x => x.id === id); if (!f) return Promise.resolve(null);
+  return LOADING[id] || (LOADING[id] = fetch(f.file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+    DB[id] = d; Object.assign(TEXTS, d.texts); Object.assign(GLOSS, d.glossary); return d;
+  }).finally(() => { delete LOADING[id]; }));
+}
+const validFac = id => FACTIONS.some(f => f.id === id);
 const store = {
   get(k, d) { try { const v = localStorage.getItem('10k.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem('10k.' + k, JSON.stringify(v)); } catch { toast('Не удалось сохранить'); } },
@@ -341,9 +351,12 @@ function armyForm(a) {
 const detOpts = a => DB[a.faction].detachments.map(d => `<button class="opt ${a.det === d.id ? 'on' : ''}" data-v="${d.id}">${esc(d.name)}</button>`).join('');
 function bindArmyForm(a, locked) {
   const bindDet = () => $$('#fDet .opt').forEach(b => b.onclick = () => { a.det = b.dataset.v; $$('#fDet .opt').forEach(x => x.classList.toggle('on', x === b)); });
-  $$('#fFaction .opt').forEach(b => b.onclick = () => {
+  $$('#fFaction .opt').forEach(b => b.onclick = async () => {
     if (locked && b.dataset.v !== a.faction) return toast(L().factionLocked);
     a.faction = b.dataset.v; a.det = null; $$('#fFaction .opt').forEach(x => x.classList.toggle('on', x === b));
+    $('#fDet').innerHTML = '<span class="note">…</span>';
+    try { await loadFaction(a.faction); } catch { return toast(L().loadFail); }
+    if (a.faction !== b.dataset.v) return;
     $('#fDet').innerHTML = detOpts(a); bindDet();
   });
   $$('#fLimit .opt').forEach(b => b.onclick = () => { a.limit = +b.dataset.v; $('#fLimitCustom').value = ''; $$('#fLimit .opt').forEach(x => x.classList.toggle('on', x === b)); });
@@ -723,10 +736,11 @@ function viewSettings() {
   const payload = () => JSON.stringify({ app: '10k.app', v: 1, armies });
   $('#expAll').onclick = () => copy(payload());
   $('#dlAll').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([payload()], { type: 'application/json' })); a.download = `10k-armies-${new Date().toISOString().slice(0, 10)}.json`; a.click(); };
-  const doImport = txt => {
+  const doImport = async txt => {
     try {
       const j = JSON.parse(txt); const list = Array.isArray(j) ? j : j.armies || (j.units ? [j] : []);
       let n = 0;
+      await Promise.all([...new Set(list.map(a => a && a.faction).filter(validFac))].map(loadFaction));
       list.forEach(a => { if (!a || !Array.isArray(a.units)) return; a.id = uid(); a.faction = DB[a.faction] ? a.faction : 'necrons'; useFaction(a.faction); a.limit = +a.limit || 2000; a.units = a.units.filter(e => unitById(e.id)).map(e => ({ uid: uid(), id: e.id, size: +e.size || 0, enh: e.enh || null, warlord: !!e.warlord })); armies.unshift(a); n++; });
       if (!n) throw 0; saveArmies(); toast(L().imported(n)); $('#impText').value = '';
     } catch { toast(L().importBad); }
@@ -738,6 +752,13 @@ function viewSettings() {
 /* ---------------- роутер ---------------- */
 function render(keepScroll) {
   if (!DATA) return;
+  // нужные фракции: выбранная и все, из которых собраны армии (карточки армий считают очки)
+  const need = [...new Set([ui.faction, ...armies.map(a => a.faction)])].filter(id => validFac(id) && !DB[id]);
+  if (need.length) {
+    $('#view').innerHTML = `<div class="empty">${L().loading}</div>`;
+    Promise.all(need.map(loadFaction)).then(() => render(keepScroll), () => { $('#view').innerHTML = `<div class="empty">${L().loadFail}</div>`; });
+    return;
+  }
   const y = window.scrollY;
   closeSheet(true);
   window.onscroll = null;
@@ -768,15 +789,14 @@ function render(keepScroll) {
 window.addEventListener('hashchange', () => { if (!history.state || !history.state.inApp) history.replaceState({ inApp: true }, ''); render(); });
 window.addEventListener('popstate', () => { if ($('.sheet') && !(history.state && history.state.sheet)) closeSheet(true); });
 
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.4.0';
 async function boot() {
   document.documentElement.lang = lang;
   history.replaceState({ inApp: false }, '');
   try {
     FACTIONS = (await (await fetch('data/index.json')).json()).factions;
-    await Promise.all(FACTIONS.map(async f => { DB[f.id] = await (await fetch(f.file)).json(); }));
-    FACTIONS.forEach(f => { Object.assign(TEXTS, DB[f.id].texts); Object.assign(GLOSS, DB[f.id].glossary); });
-    if (!DB[ui.faction]) ui.faction = FACTIONS[0].id;
+    if (!validFac(ui.faction)) ui.faction = FACTIONS[0].id;
+    await loadFaction(ui.faction);
     useFaction(ui.faction);
     let migrated = false;
     armies.forEach(a => { if (!a.faction) { a.faction = 'necrons'; migrated = true; } });

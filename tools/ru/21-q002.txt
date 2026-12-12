@@ -1,0 +1,62 @@
+7722a5b7|<ul> <li>1 Sanctifier может заменить 1 Sanctifier melee weapon на 1 Ministorum hand flamer и 1 close combat weapon.</li> </ul>
+9dab0a37|<ul> <li>1 Missionary может заменить 1 plasma gun на 1 meltagun.</li> </ul>
+a14cb3d4|<p>Если <strong>MINISTORUM PRIEST</strong> твоей армии со способностью Leader можно присоединить к <strong>BATTLE SISTERS SQUAD</strong>, его можно вместо этого присоединить к этому отряду. Если <strong>MINISTORUM PRIEST</strong> присоединён к этому отряду на шаге объявления боевых построений (Declare Battle Formations), он получает способность Scouts 6".</p>
+4a246427|<p>Пока в этом отряде есть <strong>MINISTORUM PRIEST</strong>, оружие ближнего боя моделей этого отряда имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+aff6dd16|<p>В твоей командной фазе, если носитель на поле боя, ты можешь вернуть в этот отряд до D3 уничтоженных моделей (кроме моделей <strong>CHARACTER</strong>).</p>
+31e8f41a|<ul> <li><strong>1 Seraphim Superior</strong></li> <li><strong>4-9 Seraphim</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 2 bolt pistols; close combat weapon.</p>
+090c1f74|<ul> <li>На каждые 5 моделей отряда до 2 Seraphim могут заменить 2 bolt pistols на одно из следующего: ◦ 2 inferno pistols ◦ 2 Ministorum hand flamers</li> </ul>
+deabdcf0|<ul> <li>2 bolt pistols у Seraphim Superior можно заменить на одно из следующего: ◦ 1 bolt pistol и 1 chainsword ◦ 1 bolt pistol и 1 plasma pistol ◦ 1 bolt pistol и 1 power weapon ◦ 1 plasma pistol и 1 chainsword ◦ 1 plasma pistol и 1 power weapon</li> </ul>
+2f42b23e|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, если он не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до 6". Тогда до конца хода этот отряд не может объявлять чардж.</p>
+6b4d5ef0|<ul> <li><strong>1 Novitiate Superior</strong></li> <li><strong>9 Sisters Novitiate</strong></li> </ul> <p><strong>Novitiate Superior вооружена:</strong> bolt pistol; boltgun; close combat weapon. <strong>Каждая Sister Novitiate вооружена:</strong> autopistol; autogun; close combat weapon.</p>
+59206203|<p>Novitiate Superior: 32 мм Sister Novitiate: 28,5 мм</p>
+caf1ee70|<ul> <li>Autogun одной Sister Novitiate можно заменить на 1 sacred banner.</li> </ul>
+584ef1c5|<ul> <li>До 2 Sisters Novitiate могут заменить autogun на 1 Ministorum flamer.</li> </ul>
+b20c632f|<ul> <li>Любое количество Sisters Novitiate может заменить autogun и close combat weapon на 1 Novitiate melee weapons.</li> </ul>
+64260488|<ul> <li>Bolt pistol и boltgun у Novitiate Superior можно заменить на одно из следующего: ◦ 1 bolt pistol и 1 power weapon ◦ 1 plasma pistol и 1 power weapon</li> </ul>
+59dc854b|<ul> <li>Autogun одной Sister Novitiate можно заменить на 1 simulacrum imperialis.</li> </ul>
+be1803d4|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1. Если цель атаки — вражеский отряд в пределах досягаемости маркера цели, вместо этого можешь перебросить бросок на попадание.</p>
+8a94f2e4|<ul> <li><strong>1 Zephyrim Superior</strong></li> <li><strong>4-9 Zephyrim</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; power weapon.</p>
+d3e45fcd|<ul> <li>Bolt pistol у Zephyrim Superior можно заменить на 1 plasma pistol.</li> </ul>
+bd8a2e42|<ul> <li>Zephyrim Superior может получить 1 sacred banner.</li> </ul>
+6773f154|<p>Каждый раз, когда этот отряд выбран для боя, выбери одну из способностей ниже для оружия ближнего боя его моделей до конца фазы:</p> <ul> <li><strong>[SUSTAINED HITS 1]</strong></li> <li><strong>[LETHAL HITS]</strong></li> </ul> <p>Если в этом ходу отряд сделал движение чарджа, до конца фазы оружие ближнего боя его моделей получает обе способности.</p>
+aa5c7b2c|<ul> <li><strong>1 Immolator</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy bolter; immolation flamers; armoured tracks.</p>
+eecfec05|<ul> <li>Эта модель может получить 1 hunter-killer missile.</li> </ul>
+b2651c54|<ul> <li>Immolation flamers этой модели можно заменить на одно из следующего: ◦ 1 twin heavy bolter ◦ 1 twin multi-melta</li> </ul>
+e41d7792|<p>Вместимость этой модели — 6 моделей <strong>ADEPTA SORORITAS INFANTRY</strong>. Нельзя перевозить модели <strong>JUMP PACK</strong> и <strong>TRIUMPH OF SAINT KATHERINE</strong>.</p> <p>В начале шага объявления боевых построений (Declare Battle Formations) ты можешь выбрать один <strong>BATTLE SISTERS SQUAD</strong>, <strong>DOMINION SQUAD</strong> или <strong>SISTERS NOVITIATE SQUAD</strong> своей армии. Тогда этот отряд делится на два отряда с как можно более равным числом моделей (запиши, какие модели входят в каждый новый отряд; если у делимого отряда есть способность Cherub, использовать её в битве может только один из новых отрядов — запиши, какой). Один из этих отрядов должен начать битву в этом <strong>TRANSPORT</strong>; другой может начать битву в другом <strong>TRANSPORT</strong> или быть выставлен как отдельный отряд.</p>
+6fefc70c|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы этот вражеский отряд не может получать преимущество укрытия (Benefit of Cover).</p>
+2b7c4a39|<ul> <li><strong>1 Sororitas Rhino</strong></li> </ul> <p><strong>Модель вооружена:</strong> storm bolter; armoured tracks.</p>
+317b1dda|<p>Вместимость этой модели — 12 моделей <strong>ADEPTA SORORITAS INFANTRY</strong>. Нельзя перевозить модели <strong>JUMP PACK</strong> и <strong>TRIUMPH OF SAINT KATHERINE.</strong></p>
+f9d43b4d|<p>В начале твоей командной фазы эта модель восстанавливает 1 потерянную рану.</p>
+53ed377b|<ul> <li><strong>1 Castigator</strong></li> </ul> <p><strong>Модель вооружена:</strong> Castigator autocannons; 3 heavy bolters; armoured tracks.</p>
+e9f98bf0|<ul> <li>Castigator autocannons этой модели можно заменить на 1 Castigator battle cannon.</li> </ul>
+7fc2fb17|<ul> <li>Эта модель может получить 1 storm bolter.</li> </ul>
+bbcd5157|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца хода каждый раз, когда дружественный отряд <strong>ADEPTA SORORITAS</strong> совершает стрелковую атаку по этому вражескому отряду, улучшай характеристику Бронебойности этой атаки на 1. На один и тот же вражеский отряд эта способность может действовать только один раз за ход.</p>
+45a37902|<ul> <li><strong>1 Exorcist</strong></li> </ul> <p><strong>Модель вооружена:</strong> Exorcist missile launcher; heavy bolter; armoured tracks.</p>
+0c559937|<ul> <li>Exorcist missile launcher этой модели можно заменить на 1 Exorcist conflagration rockets.</li> </ul>
+2e16c32d|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если одна или несколько атак оружием Indirect Fire попали во вражеский отряд, этот отряд должен пройти проверку боевого шока. Каждый раз, когда такая атака уничтожает вражескую модель со способностью Deadly Demise, её Deadly Demise наносит смертельные раны на 5+ на D6 вместо 6.</p>
+1a020e4a|<ul> <li><strong>1-2 Mortifiers</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 2 heavy bolters; twin penitent buzz-blades.</p>
+a4ef371f|<ul> <li>Любое количество моделей может заменить 2 heavy bolters на одно из следующего: ◦ 1 heavy bolter и 1 Mortifier flamer ◦ 2 Mortifier flamers</li> </ul>
+d5d03a61|<ul> <li>1 модель может получить 1 anchorite sarcophagus.</li> </ul>
+8153d179|<ul> <li>Любое количество моделей может заменить twin penitent buzz-blades на одно из следующего: ◦ 1 twin penitent flails ◦ 1 penitent buzz-blade и 1 penitent flail</li> </ul>
+be9ffb8f|<p>Каждый раз, когда модель этого отряда уничтожена атакой ближнего боя, если в этой фазе она ещё не сражалась, брось один D6. На 2+ не убирай её из игры: уничтоженная модель может сразиться после того, как атакующий отряд закончит свои атаки, и только потом убирается из игры.</p>
+ce8d07d4|<p>Характеристика Движения носителя равна 7", а Спасбросок — 3+.</p>
+0fe13bf5|<ul> <li><strong>1 Paragon Superior</strong></li> <li><strong>2 Paragons</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> bolt pistol; heavy bolter; Paragon storm bolters; Paragon war blade.</p>
+2082cd4a|<ul> <li>Любое количество моделей может заменить Paragon war blade на 1 Paragon war mace.</li> </ul>
+bb654c95|<ul> <li>Любое количество моделей может заменить Paragon storm bolters на 1 Paragon grenade launchers.</li> </ul>
+ddfcdfe4|<ul> <li>Любое количество моделей может заменить heavy bolter на одно из следующего: ◦ 1 Ministorum heavy flamer ◦ 1 multi-melta</li> </ul>
+81e50e4c|<p>Каждый раз, когда модель этого отряда атакует отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание и 1 к броску на ранение.</p>
+f4071362|<ul> <li><strong>1-2 Penitent Engines</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> penitent flamers; twin penitent buzz-blades.</p>
+6775a637|<ul> <li>Любое количество моделей может заменить twin penitent buzz-blades на одно из следующего: ◦ 1 penitent buzz-blade и 1 penitent flail ◦ 1 twin penitent flails</li> </ul>
+6021133e|<p>Этот отряд может объявить чардж в ходу, в котором он сделал рывок.</p>
+cbfceac5|<p>Каждый отряд <strong>ADEPTA SORORITAS</strong> твоей армии может совершать до двух Acts of Faith за фазу вместо одного.</p>
+e7322469|<p>Этот отряд <strong>ADEPTA SORORITAS</strong> или один дружественный отряд <strong>ADEPTA SORORITAS JUMP PACK</strong> в пределах 3" от него.</p>
+a1f1f42f|<p>Любая фаза, сразу после того как отряд <strong>ADEPTA SORORITAS</strong> твоей армии получил смертельную рану.</p>
+07607f81|<p>До конца фазы модели твоего отряда имеют способность Feel No Pain 5+ против смертельных ран. Если целью этой стратагемы был отряд <strong>ADEPTA SORORITAS JUMP PACK</strong> твоей армии, то до конца фазы, пока дружественный отряд <strong>ADEPTA SORORITAS</strong> в пределах 3" от твоего отряда, модели того отряда имеют способность Feel No Pain 5+ против смертельных ран.</p>
+232235a9|<p>Один отряд <strong>ADEPTA SORORITAS</strong> твоей армии.</p>
+de8fe29c|<p>До конца хода твой отряд благословлён. Благословлённый отряд может игнорировать любые модификаторы: характеристик профиля его моделей; Навыка ближнего боя или Навыка стрельбы оружия его моделей; любых бросков и проверок за него (кроме модификаторов спасбросков). Если у твоего отряда есть ключевое слово <strong>JUMP PACK</strong>, до конца хода, пока дружественный отряд <strong>ADEPTA SORORITAS</strong> в пределах 3" от твоего отряда, тот отряд тоже благословлён.</p>
+f9b49ad3|<p>Один отряд <strong>ADEPTA SORORITAS</strong> твоей армии, который ещё не выбирали для боя в этой фазе.</p>
+a56da76a|<p>До конца фазы оружие ближнего боя моделей твоего отряда имеет способность <strong>[LANCE]</strong>. Если в результате атак твоего отряда в этой фазе уничтожена одна или несколько вражеских моделей, ты получаешь 1 кубик чуда.</p>
+f74a0265|<p>Один отряд <strong>ADEPTA SORORITAS</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда, или один дружественный отряд <strong>ADEPTA SORORITAS JUMP PACK</strong> в пределах 3" от такого отряда.</p>
+af286bf1|<p>До конца фазы каждый раз, когда твой отряд атакуют, вычитай 1 из броска на попадание. Если целью этой стратагемы был отряд <strong>ADEPTA SORORITAS JUMP PACK</strong> твоей армии, то до конца фазы, пока дружественный отряд <strong>ADEPTA SORORITAS</strong> в пределах 3" от твоего отряда, каждый раз, когда тот отряд атакуют, вычитай 1 из броска на попадание.</p>
+30a923c9|<p>Один отряд <strong>ADEPTA SORORITAS</strong> твоей армии, который ещё не выбирали для стрельбы или боя в этой фазе.</p>
+19d97888|<p>До конца фазы каждый раз, когда модель твоего отряда атакует, улучшай характеристику Бронебойности этой атаки на 1. Если в результате любой из этих атак уничтожена одна или несколько вражеских моделей, ты получаешь 1 кубик чуда.</p>

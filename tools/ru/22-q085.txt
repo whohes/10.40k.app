@@ -1,0 +1,72 @@
+07ca4bb5|<ul> <li>Любое количество моделей может получить до двух из следующего, можно повторять: ◦ 1 gun drone ◦ 1 marker drone ◦ 1 missile drone ◦ 1 shield drone</li> </ul>
+6b0c3b00|<p>Модели этого отряда имеют способность Feel No Pain 4+ против смертельных ран.</p>
+99661a39|<ul> <li><strong>1 Crisis Fireknife Shas’vre</strong></li> <li><strong>2 Crisis Fireknife Shas’ui</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> plasma rifle; missile pod; battlesuit fists.</p>
+b9ebc510|<ul> <li>Любое количество моделей может заменить plasma rifle на 1 missile pod каждая.</li> </ul>
+3714601b|<ul> <li>Любое количество моделей может заменить missile pod на 1 plasma rifle каждая.</li> </ul>
+94ff22a2|<ul> <li>Любое количество моделей может получить до двух из следующего, без повторов: ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+eeeb02ca|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, ты можешь игнорировать любые модификаторы броска на попадание.</p>
+85e86ab9|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку, перебрасывай бросок на попадание, равный 1. Если цель в исходной начальной численности, вместо этого ты можешь перебросить бросок на попадание.</p>
+2e69ee5a|<ul> <li><strong>1 Crisis Starscythe Shas’vre</strong></li> <li><strong>2 Crisis Starscythe Shas’ui</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> burst cannon; T’au flamer; battlesuit fists.</p>
+4d73d0df|<ul> <li>Любое количество моделей может заменить T’au flamer на 1 burst cannon каждая.</li> </ul>
+5f0a0e89|<ul> <li>Любое количество моделей может заменить burst cannon на 1 T’au flamer каждая.</li> </ul>
+15ef726a|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку (кроме атак по <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), улучшай Бронебойность атаки на 1.</p>
+b0c67cc5|<ul> <li><strong>1 Crisis Sunforge Shas’vre</strong></li> <li><strong>2 Crisis Sunforge Shas’ui</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 2 fusion blasters; battlesuit fists.</p>
+23a8689d|<ul> <li>Любое количество моделей может получить до двух из следующего, без повторов: ◦ 1 gun drone ◦ 1 marker drone ◦ 1 shield drone</li> </ul>
+0bc2136a|<p>Каждый раз, когда модель этого отряда совершает стрелковую атаку по отряду <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на ранение и бросок на урон.</p>
+af214f2a|<ul> <li><strong>1 Ghostkeel Battlesuit</strong></li> </ul> <p><strong>Модель вооружена:</strong> fusion collider; twin T’au flamer; Ghostkeel fists.</p>
+0df830a3|<ul> <li>Эта модель может получить один battlesuit support system.</li> </ul>
+5cb175de|<ul> <li>Twin T’au flamer этой модели можно заменить на одно из следующего: ◦ 1 twin fusion blaster ◦ 1 twin burst cannon</li> </ul>
+121498d4|<ul> <li>Fusion collider этой модели можно заменить на 1 cyclic ion raker.</li> </ul>
+9c2307f3|<p>Дважды за битву, после того как атака распределена на эту модель, ты можешь изменить Урон этой атаки на 0.</p> <p><em><strong>Примечание разработчиков</strong>: положи рядом с отрядом два жетона Stealth Drone и убирай по одному при каждом использовании.</em></p>
+2c8ed995|<p>Носитель может стрелять в ходу, в котором отступил, но теряет ключевое слово <strong>SMOKE</strong>.</p>
+aa656194|<ul> <li><strong>1 Hammerhead Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 1 railgun; 2 twin pulse carbines; armoured hull.</p>
+18dd00cd|<ul> <li>Railgun этой модели можно заменить на 1 ion cannon.</li> </ul>
+ac364f3d|<ul> <li>2 twin pulse carbines этой модели можно заменить на одно из следующего: ◦ 2 accelerator burst cannons ◦ 2 smart missile systems</li> </ul>
+28f7b8ef|<p>Каждый раз, когда эта модель атакует <strong>MONSTER</strong> или <strong>VEHICLE</strong>, прибавляй 1 к броску на попадание.</p>
+14b1d4ef|<p>Каждый раз, когда эта модель выбрана для стрельбы, при разрешении этих атак ты можешь перебросить один бросок на попадание или один бросок на ранение.</p>
+c86e633f|<ul> <li><strong>1-3 Piranhas</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> Piranha burst cannon; 2 twin pulse carbines; armoured hull.</p>
+d495f77e|<ul> <li>Любое количество моделей может заменить Piranha burst cannon на 1 Piranha fusion blaster каждая.</li> </ul>
+686d50ee|<ul> <li>Любое количество моделей может получить до 2 seeker missiles каждая.</li> </ul>
+22eb3bd1|<p>В конце твоей фазы движения выбери один вражеский отряд в пределах 12" от этого отряда; он должен пройти проверку боевого шока.</p>
+e562c4d6|<ul> <li><strong>1 Riptide Battlesuit</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy burst cannon; twin plasma rifle; Riptide fists.</p>
+b435fa8f|<ul> <li>Heavy burst cannon этой модели можно заменить на 1 ion accelerator.</li> </ul>
+53de5896|<ul> <li>Эта модель может получить до 2 missile drones.</li> </ul>
+4fce59ef|<ul> <li>Twin plasma rifles этой модели можно заменить на одно из следующего: ◦ 1 twin fusion blaster ◦ 1 twin smart missile system</li> </ul>
+74ee93c1|<p>Один раз за битву, когда этот отряд выбран для стрельбы в твоей фазе стрельбы, выбери одно стрелковое оружие этой модели. До конца фазы оно имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+fba5e85b|<ul> <li><strong>1 Sky Ray Gunship</strong></li> </ul> <p><strong>Модель вооружена:</strong> 1 seeker missile rack; 2 twin pulse carbines; armoured hull.</p>
+cf11225d|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду, умеющему <strong>FLY</strong>, ты можешь перебросить бросок на попадание.</p>
+004918d2|<ul> <li><strong>1 Tidewall Droneport</strong></li> </ul> <p><strong>Модель вооружена:</strong> drone defenders.</p>
+6cf5e535|<p>Вместимость этой модели — 11 моделей <strong>T’AU EMPIRE INFANTRY</strong>. Она не может перевозить модели <strong>BATTLESUIT</strong>, <strong>KROOT</strong> и <strong>VESPID STINGWINGS</strong>.</p>
+4455d2af|<p>Каждый раз, когда этот <strong>FORTIFICATION</strong> выбран для стрельбы, его оружие drone defenders атакует каждый вражеский отряд, являющийся для него допустимой целью.</p>
+b288c8dd|<ul> <li><strong>1 Tidewall Gunrig</strong></li> </ul> <p><strong>Модель вооружена:</strong> supremacy railgun.</p>
+0e191471|<ul> <li><strong>1 Tidewall Shieldline</strong></li> </ul>
+bee52a2c|<ul> <li>Эта модель может получить 1 Tidewall defence platform.</li> </ul>
+fb41324f|<p>Вместимость этой модели — 11 моделей <strong>T’AU EMPIRE INFANTRY</strong>. Она не может перевозить модели <strong>BATTLESUIT</strong>, <strong>KROOT</strong> и <strong>VESPID STINGWINGS</strong>. Если у неё есть Tidewall defence platform, вместимость — 22 модели <strong>T’AU INFANTRY</strong>.</p>
+c030eeb7|<p>Если у этого <strong>FORTIFICATION</strong> есть Tidewall defence platform, его Раны — 15.</p>
+d75fb949|<p>Каждый раз, когда модель <strong>KROOT</strong> твоей армии атакует, прибавляй 1 к броску на попадание, если цель ниже исходной начальной численности, и ещё 1 к броску на ранение, если цель ниже половины численности.</p>
+40a9b1c6|<p>Модели <strong>Kroot</strong> твоей армии имеют инвульнерабельный спасбросок 6+ против атак ближнего боя и 5+ против стрелковых атак.</p>
+1b8c656c|<p>Если ты выбрал этот детачмент, отряды <strong>KROOT CARNIVORE</strong> твоей армии имеют ключевое слово <strong>BATTLELINE</strong>.</p>
+5b4b7313|<p>Один отряд <strong>KROOT INFANTRY</strong> или <strong>KROOT HOUNDS</strong> твоей армии, который только что уничтожен. Ты можешь использовать эту стратагему на отряд, даже если он только что уничтожен.</p>
+83b6eca4|<p>Один отряд <strong>KROOT</strong> твоей армии, который ещё не выбирали для стрельбы или боя в этой фазе.</p>
+9bae82eb|<p>После того как твой отряд разрешил атаки в этой фазе, выбери один вражеский отряд, по которому попала одна или несколько из них. До конца фазы каждый раз, когда модель <strong>KROOT</strong> твоей армии атакует этот отряд, если атакующий отряд не в боевом шоке, улучшай Бронебойность атаки на 1.</p>
+64887544|<p>Один отряд <strong>KROOT GRENADES</strong> твоей армии в пределах 8" от этого вражеского отряда <strong>VEHICLE</strong>.</p>
+3152408a|<p>Фаза стрельбы противника или фаза боя, сразу после того как вражеский отряд <strong>VEHICLE</strong> выбран для стрельбы или боя.</p>
+02cce0bf|<p>До конца фазы ухудши Навык ближнего боя и Навык стрельбы оружия этого вражеского отряда <strong>VEHICLE</strong> на 1.</p>
+05bdde34|<p>Один отряд <strong>KROOT</strong> твоей армии, уничтоживший один или несколько вражеских отрядов в этой фазе.</p>
+a3b32f75|<p>Этот отряд <strong>KROOT</strong>.</p>
+ac23d7b7|<p>Твоя фаза движения, сразу после того как отряд <strong>KROOT</strong> твоей армии отступил.</p>
+4d4f2e98|<p>До конца хода твой отряд может стрелять и объявлять чардж.</p>
+1d8845c1|<p>Один отряд <strong>KROOT</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда.</p>
+a281f34f|<p>Только модель <strong>KROOT</strong>. Стрелковое оружие моделей отряда носителя имеет способность <strong>[IGNORES COVER]</strong>, а вражеские отряды, выставляемые как подкрепление, нельзя выставлять в пределах 12" по горизонтали от носителя.</p>
+e3af7c88|<p>Только модель <strong>KROOT TRAIL SHAPER</strong>. Пока носитель возглавляет отряд, прибавь 3" к Движению его моделей, а их стрелковое оружие имеет способность <strong>[ASSAULT]</strong>.</p>
+b258ce92|<p>Только модель <strong>KROOT WAR SHAPER</strong>. Всё оружие носителя имеет способности <strong>[PRECISION]</strong> и <strong>[DEVASTATING WOUNDS]</strong>.</p>
+07bd6ea4|<p>Только <strong>KROOT FLESH SHAPER</strong>. Пока носитель возглавляет отряд, каждый раз, когда модель этого отряда совершает атаку ближнего боя, немодифицированный бросок на попадание 5+ — критическое попадание.</p>
+2ce4a30d|<p>Отряды <strong>KROOT</strong> и <strong>VESPID STINGWINGS</strong> твоей армии имеют следующую способность:</p> <p><strong>Targeting Triangulation (Aura)</strong>: пока вражеский отряд в пределах 9" от этого отряда и видим ему, каждый раз, когда дружественная модель <strong>T’AU EMPIRE</strong> (кроме моделей <strong>KROOT</strong>, <strong>VESPID STINGWINGS</strong> и <strong>TITANIC</strong>) совершает по нему стрелковую атаку, улучшай Бронебойность атаки на 1.</p> <p>Отряды <strong>T’AU EMPIRE</strong> твоей армии (кроме отрядов <strong>KROOT</strong> и <strong>VESPID STINGWINGS</strong>) имеют следующую способность:</p> <p><strong>Localised Stealth Projectors (Aura)</strong>: пока дружественный отряд <strong>KROOT</strong> или <strong>VESPID STINGWINGS</strong> полностью в пределах 6" от этого отряда и видим ему, его можно выбрать целью стрелковой атаки, только если атакующая модель в пределах 18".</p>
+d42b3d8c|<p>Один отряд <strong>KROOT</strong> или <strong>VESPID STINGWINGS</strong> твоей армии, который ещё не выбирали для стрельбы или боя в этой фазе.</p>
+9e70736d|<p>До конца фазы улучши Бронебойность оружия моделей твоего отряда на 1.</p>
+582c99ec|<p>Один отряд <strong>T’AU EMPIRE</strong> твоей армии, который ещё не выбирали для стрельбы или боя в этой фазе.</p>
+906337d3|<p>До конца фазы каждый раз, когда модель твоего отряда атакует, перебрасывай бросок на ранение, равный 1. Если это отряд <strong>KROOT</strong> или <strong>VESPID STINGWINGS</strong>, вместо этого ты можешь перебросить бросок на ранение.</p>
+4814f4ac|<p>Один отряд <strong>T’AU EMPIRE</strong> твоей армии, который мог сражаться в этой фазе.</p>
+1b5526a2|<p>Если твой отряд не в зоне ближнего боя вражеских отрядов, он может сделать обычное движение до 6". Иначе он может отступить. Он не может погрузиться в <strong>TRANSPORT</strong> в конце этого движения, если высадился из <strong>TRANSPORT</strong> в этом ходу.</p>
+c157da01|<p>Один отряд <strong>KROOT</strong> или <strong>VESPID STINGWINGS</strong> твоей армии, который ещё не выбирали для движения в этой фазе.</p>
+9895d00a|<p>До конца фазы каждый раз, когда твой отряд делает рывок, не бросай кубик на рывок. Вместо этого до конца фазы прибавь 6" к Движению моделей твоего отряда.</p>

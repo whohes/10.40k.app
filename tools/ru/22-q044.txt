@@ -1,0 +1,67 @@
+a448604c|<p>Пока эта модель возглавляет отряд, модели этого отряда имеют способность Feel No Pain 4+ против смертельных ран и психических атак.</p>
+5280e61f|<ul> <li><strong>1 Daemon Prince of Chaos</strong></li> </ul> <p><strong>Модель вооружена:</strong> infernal cannon; hellforged weapons.</p>
+c32de1e9|<p>Когда ты включаешь эту модель в армию, выбери для неё одно из ключевых слов:</p> <ul> <li><strong>KHORNE</strong></li> <li><strong>TZEENTCH</strong></li> <li><strong>NURGLE</strong></li> <li><strong>SLAANESH</strong></li> </ul> <p>Выбранное слово влияет и на некоторые характеристики модели.</p> <p><strong>Daemon Prince of Khorne</strong>: если у модели есть ключевое слово <strong>KHORNE</strong>, прибавь 2 к Силе её hellforged weapons.</p> <p><strong>Daemon Prince of Tzeentch</strong>: если у модели есть ключевое слово <strong>TZEENTCH</strong>, прибавь 3 к Атакам её infernal cannon.</p> <p><strong>Daemon Prince of Nurgle</strong>: если у модели есть ключевое слово <strong>NURGLE</strong>, прибавь 1 к её Стойкости.</p> <p><strong>Daemon Prince of Slaanesh</strong>: если у модели есть ключевое слово <strong>SLAANESH</strong>, прибавь 2" к её Движению.</p>
+f38d674c|<p>Пока дружественный отряд <strong>LEGIONES DAEMONICA</strong> в пределах 6" от этой модели, его модели имеют способность Stealth.</p>
+a73feea8|<p>Один раз за битву, в начале любой фазы, эта модель может использовать эту способность. Тогда до конца фазы она имеет инвульнерабельный спасбросок 3+.</p>
+1074afa4|<p>Пока эта модель в пределах 3" от одного или нескольких дружественных отрядов <strong>LEGIONES DAEMONICA INFANTRY</strong>, она имеет способность Lone Operative.</p>
+7afca018|<ul> <li><strong>1 Daemon Prince of Chaos with Wings</strong></li> </ul> <p><strong>Модель вооружена:</strong> infernal cannon; hellforged weapons.</p>
+174035c0|<p>Один раз за битву, в начале фазы боя, эта модель может использовать эту способность. Тогда до конца фазы прибавь 3 к Атакам её hellforged weapons.</p>
+f4c24f36|<p>Каждый раз, когда эта модель выбрана для боя, выбери одну из способностей. До конца фазы её hellforged weapons имеют эту способность:</p> <ul> <li><strong>[LETHAL HITS]</strong></li> <li><strong>[PRECISION]</strong></li> <li><strong>[SUSTAINED HITS 1]</strong></li> </ul>
+6ff81ea3|<ul> <li><strong>1 Exalted Flamer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Fire of Tzeentch; Flamer mouths.</p>
+60bb6e51|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>FLAMERS</strong></li> </ul>
+78c8cec5|<p>Эта модель не может быть твоим <strong>WARLORD</strong>, и ей нельзя давать улучшения.</p>
+180646b3|<p>Пока эта модель возглавляет отряд, стрелковое оружие моделей этого отряда имеет способность <strong>[ASSAULT]</strong>.</p>
+74935758|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько из этих атак, и брось один D6. На 4+ до конца следующего хода противника этот отряд охвачен пламенем. Пока отряд охвачен пламенем, вычитай 2" из его Движения и 2 из его бросков на рывок и на чардж.</p>
+4e8f7c14|<ul> <li><strong>1 Fateskimmer</strong></li> </ul> <p><strong>Модель вооружена:</strong> Arcane Fireball; Herald combat weapon; Screamer bites.</p>
+3e4d8ab5|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>SCREAMERS</strong></li> </ul>
+7963f9ee|<p>Один раз за битву, в конце хода противника, если отряд этой модели не в зоне ближнего боя вражеских отрядов, ты можешь убрать его с поля боя и поместить в стратегический резерв.</p>
+cf1271fe|<ul> <li><strong>1 Fluxmaster</strong></li> </ul> <p><strong>Модель вооружена:</strong> Arcane Fireball; Herald combat weapon.</p>
+1619b8cd|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>PINK HORRORS</strong></li> <li><strong>BLUE HORRORS</strong></li> </ul>
+1638e53b|<p>Пока эта модель возглавляет отряд, каждый раз, когда этот отряд атакуют, вычитай 1 из броска на попадание.</p>
+53c87a19|<p>Один раз за боевой раунд, после броска на попадание, на ранение или спасброска этой модели, ты можешь изменить результат на немодифицированную 6.</p>
+2218c9eb|<ul> <li><strong>1 Great Unclean One</strong></li> </ul> <p><strong>Модель вооружена:</strong> plague flail; putrid vomit; bilesword.</p>
+1b1808c2|<ul> <li>Bilesword этой модели можно заменить на 1 doomsday bell.</li> </ul>
+7d15c40c|<ul> <li>Plague flail этой модели можно заменить на 1 bileblade.</li> </ul>
+62bf3340|<p>Пока дружественный отряд <strong>NURGLE LEGIONES DAEMONICA</strong> в пределах 6" от этой модели, прибавь 1 к Стойкости его моделей.</p>
+65a04a40|<p>В конце твоей фазы движения ты можешь выбрать один вражеский отряд в пределах 12" от этой модели. До начала твоей следующей фазы движения вычитай 1 из Стойкости его моделей.</p>
+58e948b1|<ul> <li><strong>1 Infernal Enrapturess</strong></li> </ul> <p><strong>Модель вооружена:</strong> heartstring lyre; ravaging claws.</p>
+5c05dcbb|<p>Пока вражеский отряд <strong>PSYKER</strong> в пределах 12" от этой модели, психическое оружие его моделей имеет способность <strong>[HAZARDOUS]</strong>.</p>
+c65d0feb|<p>Пока эта модель возглавляет отряд, в твоей командной фазе ты можешь вернуть в него D3 уничтоженных моделей телохранителей.</p>
+e8362a59|<ul> <li><strong>1 Keeper of Secrets</strong></li> </ul> <p><strong>Модель вооружена:</strong> Phantasmagoria; snapping claws; witstealer sword.</p>
+bd8c009a|<ul> <li>Эта модель может получить одно из следующего: ◦ Living whip ◦ Ritual knife ◦ Shining aegis</li> </ul>
+f8070f35|<p>Каждый раз, когда эту модель атакуют, вычитай 1 из броска на попадание.</p>
+c891fc5f|<p>Пока дружественный отряд <strong>SLAANESH LEGIONES DAEMONICA</strong> в пределах 6" от этой модели, улучши Бронебойность оружия ближнего боя этого отряда на 1.</p>
+3e33d356|<p>Спасбросок носителя — 3+.</p>
+dbd1e65d|<p>Пока дружественный отряд <strong>TZEENTCH LEGIONES DAEMONICA</strong> в пределах 6" от этой модели, каждый раз, когда модель этого отряда совершает стрелковую атаку, прибавляй 1 к Силе атаки.</p>
+0553a0a7|<ul> <li><strong>1 Poxbringer</strong></li> </ul> <p><strong>Модель вооружена:</strong> foul balesword.</p>
+b2816770|<p>Пока вражеский отряд в пределах 6" от этой модели, каждый раз, когда он проходит проверку боевого шока, вычитай 1 из проверки.</p>
+01b9e65c|<p>Пока эта модель возглавляет отряд, каждый раз, когда модель этого отряда атакует, успешный немодифицированный бросок на попадание 5+ — критическое попадание.</p>
+ac0a75e5|<ul> <li><strong>1 Rendmaster on Blood Throne</strong></li> </ul> <p><strong>Модель вооружена:</strong> attendants’ hellblades; blade of blood.</p>
+778f952a|<p>Каждый раз, когда эта модель совершает атаку ближнего боя по отряду <strong>CHARACTER</strong> или <strong>MONSTER</strong>, ты можешь перебросить бросок на ранение. Каждый раз, когда эта модель уничтожает вражеский отряд <strong>CHARACTER</strong> или <strong>MONSTER</strong>, она восстанавливает до D6 потерянных ран.</p>
+6f580b54|<p>В начале фазы боя выбери один вражеский отряд в пределах 18" от этой модели и видимый ей. До конца фазы каждый раз, когда дружественный отряд <strong>KHORNE LEGIONES DAEMONICA</strong> атакует этот отряд, улучшай Силу, Бронебойность и Урон атаки на 1.</p>
+688f3d07|<ul> <li><strong>1 Skullmaster</strong></li> </ul> <p><strong>Модель вооружена:</strong> blade of blood; Juggernaut’s bladed horn.</p>
+ece8a9d8|<p>Эту модель можно присоединить к следующим отрядам:</p> <ul> <li><strong>BLOODCRUSHERS</strong></li> </ul>
+ecb13c28|<p>Пока эта модель возглавляет отряд, каждый раз, когда этот отряд заканчивает движение чарджа, до конца хода Juggernaut’s bladed horns его моделей имеют способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+b124b336|<p>Каждый раз, когда отряд этой модели заканчивает движение чарджа, каждый вражеский отряд в его зоне ближнего боя должен пройти проверку боевого шока.</p>
+b6b5aa27|<ul> <li><strong>1 Sloppity Bilepiper</strong></li> </ul> <p><strong>Модель вооружена:</strong> marotter.</p>
+94232d3d|<p>В начале фазы боя каждый вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) в пределах 6" от этой модели должен пройти проверку боевого шока.</p>
+4583ad92|<p>Пока эта модель возглавляет отряд, прибавь 1 к Движению его моделей, и ты можешь перебрасывать его броски на рывок.</p>
+de74a80b|<ul> <li><strong>1 Spoilpox Scrivener</strong></li> </ul> <p><strong>Модель вооружена:</strong> disgusting sneezes; plaguesword and distended maw.</p>
+56e24ba1|<ul> <li><strong>1 Tormentbringer</strong></li> </ul> <p><strong>Модель вооружена:</strong> lashes of torment; Seeker tongues; slashing claws.</p>
+b6b634d6|<p>Эту модель можно присоединить к следующему отряду:</p> <ul> <li><strong>HELLFLAYERS</strong></li> </ul>
+62993dea|<p>Пока дружественный отряд <strong>SLAANESH LEGIONES DAEMONICA</strong> в пределах 6" от этой модели, оружие ближнего боя этого отряда имеет способность <strong>[SUSTAINED HITS 1]</strong>.</p>
+1142129b|<p>Каждый раз, когда модель отряда этой модели уничтожена, если она ещё не сражалась в этой фазе, не убирай её из игры. Уничтоженная модель может сразиться после того, как атакующий отряд закончит атаки, и затем убирается из игры.</p>
+ede1424a|<ul> <li><strong>1 Tranceweaver</strong></li> </ul> <p><strong>Модель вооружена:</strong> ravaging claws.</p>
+b0a84855|<p>Каждый раз, когда модель этого отряда атакует, перебрасывай бросок на попадание, равный 1. Если цель в пределах досягаемости маркера цели, вместо этого ты можешь перебросить бросок на попадание.</p>
+22fe54ae|<p>В конце твоей фазы движения ты можешь выбрать один вражеский отряд в боевом шоке в пределах 12" от этой модели. До конца хода каждый раз, когда модель <strong>SLAANESH LEGIONES DAEMONICA</strong> твоей армии атакует этот отряд, ты можешь перебросить бросок на попадание и бросок на ранение.</p>
+3ab9cd10|<ul> <li><strong>1 Bloodreaper</strong></li> <li><strong>9 Bloodletters</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> hellblade.</p>
+21b499d5|<ul> <li>1 Bloodletter без instrument of Chaos может получить 1 daemonic icon.</li> </ul>
+dd6bd6dc|<ul> <li>1 Bloodletter без daemonic icon может получить 1 instrument of Chaos.</li> </ul>
+e817f67f|<p>Каждый раз, когда вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>) в зоне ближнего боя одного или нескольких отрядов твоей армии с этой способностью отступает, его модели должны пройти проверки отчаянного бегства (Desperate Escape). Если этот отряд также в боевом шоке, вычитай 1 из каждой проверки.</p>
+ad24d02e|<ul> <li><strong>10 Blue Horrors</strong></li> </ul> <p><strong>Каждый Blue Horror вооружён:</strong> Coruscating Blue Flames; blue claws. <strong>Каждый Brimstone Horror, добавленный в отряд способностью Split, вооружён:</strong> Coruscating Yellow Flames; yellow claws.</p>
+484eea28|<ul> <li><strong>1 Alluress</strong></li> <li><strong>9 Daemonettes</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> slashing claws.</p>
+339d735a|<ul> <li>1 Daemonette без daemonic icon может получить 1 instrument of Chaos.</li> </ul>
+ec3f484e|<ul> <li>1 Daemonette без instrument of Chaos может получить 1 daemonic icon.</li> </ul>
+8fcd85aa|<p>В начале фазы боя каждый вражеский отряд в зоне ближнего боя одного или нескольких отрядов твоей армии с этой способностью должен пройти проверку боевого шока, с −1, если он ниже половины численности.</p>
+f4ae9511|<ul> <li><strong>3-6 Nurgling Swarms</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> diseased claws and teeth.</p>
+398b4bcf|<p>Каждый раз, когда вражеский отряд (кроме отрядов <strong>TITANIC</strong>) в зоне ближнего боя одного или нескольких отрядов с этой способностью выбран для боя, до конца фазы каждый раз, когда его модель совершает атаку ближнего боя, вычитай 1 из броска на попадание.</p>

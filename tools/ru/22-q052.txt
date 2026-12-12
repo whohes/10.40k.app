@@ -1,0 +1,61 @@
+0ff07bc0|<ul> <li><strong>1 Knight Despoiler</strong></li> </ul> <p><strong>Модель вооружена:</strong> daemonbreath meltagun; reaper chainsword; titanic feet; warpstrike claw.</p>
+fbf27593|<ul> <li>Daemonbreath meltagun этой модели можно заменить на 1 diabolus heavy stubber.</li> </ul>
+4b841899|<ul> <li>Warpstrike claw этой модели можно заменить на одно из следующего: ◦ 1 daemonbreath thermal cannon ◦ 1 despoiler gatling cannon и 1 heavy darkflamer ◦ 1 despoiler battle cannon и 1 diabolus heavy stubber</li> </ul>
+41bd9bb8|<ul> <li>Reaper chainsword этой модели можно заменить на одно из следующего: ◦ 1 daemonbreath thermal cannon ◦ 1 despoiler gatling cannon и 1 heavy darkflamer ◦ 1 despoiler battle cannon и 1 diabolus heavy stubber</li> </ul>
+e9c35b22|<ul> <li>Эта модель может получить одно из следующего: ◦ 1 havoc missile pod ◦ 1 ruinspear rocket pod ◦ 1 hellstorm autocannons</li> </ul>
+e5d98dd6|<p>Каждый раз, когда этот отряд выбран для стрельбы или боя, при разрешении атак ты можешь перебросить один бросок на попадание или один бросок на ранение.</p>
+6f761c34|<p>Пока дружественная модель <strong>WAR DOG</strong> в пределах 9" от этой модели, улучши её Лидерство и Контроль целей на 1.</p>
+ff59e934|<ul> <li><strong>1 Knight Rampager</strong></li> </ul> <p><strong>Модель вооружена:</strong> diabolus heavy stubber; reaper chainsword; warpstrike claw.</p>
+c8d63aab|<p>Пока дружественная модель <strong>WAR DOG</strong> в пределах 9" от этой модели, каждый раз, когда она совершает атаку ближнего боя, перебрасывай бросок на попадание, равный 1.</p>
+abd9cfbd|<p>Каждый раз, когда эта модель делает движение чарджа, до конца хода её оружие ближнего боя имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+fd74be3a|<ul> <li><strong>1 Knight Ruinator</strong></li> </ul> <p><strong>Модель вооружена:</strong> darkflame lance; terrorpulse missiles; fellbore.</p>
+0154813a|<p>Пока дружественная модель <strong>WAR DOG</strong> в пределах 9" от этой модели, каждый раз, когда она атакует ближайшую допустимую цель, улучшай Бронебойность атаки на 1.</p>
+6795c55b|<p>В начале первого боевого раунда выбери один отряд армии противника — жертву этой модели. Каждый раз, когда эта модель атакует жертву, ты можешь перебросить бросок на ранение. Каждый раз, когда жертва уничтожена, выбери новый вражеский отряд жертвой.</p>
+2b931dca|<ul> <li><strong>1 Knight Tyrant</strong></li> </ul> <p><strong>Модель вооружена:</strong> brimstone volcano lance; ectoplasma decimator; 2 gheiststrike missile launchers; 2 twin daemonbreath meltaguns; twin Desecrator cannon; titanic feet.</p>
+58b8da68|<ul> <li>2 gheiststrike missile launchers и twin Desecrator cannon этой модели можно заменить на 1 gheiststrike missile launcher и 2 twin desecrator cannons.</li> </ul>
+3a317400|<ul> <li>Brimstone volcano lance и ectoplasma decimator этой модели можно заменить на 1 darkflame cannon и 1 warpshock harpoon.</li> </ul>
+72071d55|<p>Пока дружественный отряд <strong>WAR DOG</strong> в пределах 6" от этой модели, каждый раз, когда его атакуют, его модели имеют преимущество укрытия (Benefit of Cover) против этой атаки.</p>
+a29a2ce4|<ul> <li><strong>1 Chaos Acastus Knight Asterius</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Asterius volkite culverins; karacnos mortar battery; 2 twin conversion beam cannons; titanic feet.</p>
+9ae723ff|<ul> <li><strong>1 Chaos Acastus Knight Porphyrion</strong></li> </ul> <p><strong>Модель вооружена:</strong> 2 Acastus autocannons; Acastus ironstorm missile pod; 2 twin magna lascannons; titanic feet.</p>
+c22291cd|<p>Пока у этой модели осталось 1-5 ран, вычитай 3 из её Контроля целей, и каждый раз, когда она атакует, вычитай 1 из броска на попадание.</p>
+b3eff706|<ul> <li><strong>1 War Dog Brigand</strong></li> </ul> <p><strong>Модель вооружена:</strong> avenger chaincannon; daemonbreath spear; diabolus heavy stubber; armoured feet.</p>
+e8f1faf0|<ul> <li>Diabolus heavy stubber этой модели можно заменить на 1 havoc multi-launcher.</li> </ul>
+02742808|<p>Каждый раз, когда эта модель совершает стрелковую атаку по отряду в пределах досягаемости одного или нескольких маркеров цели, атака имеет способность <strong>[IGNORES COVER]</strong>.</p>
+a35edadf|<ul> <li><strong>1 War Dog Executioner</strong></li> </ul> <p><strong>Модель вооружена:</strong> diabolus heavy stubber; 2 War Dog autocannons; armoured feet.</p>
+106e24e0|<ul> <li>Diabolus heavy stubber этой модели можно заменить на 1 daemonbreath meltagun.</li> </ul>
+8f3a21a0|<p>Каждый раз, когда эта модель атакует отряд ниже половины численности, прибавляй 1 к броску на попадание. Каждый раз, когда вражеский отряд уничтожен атаками этой модели, до того как убрать его последнюю модель с поля боя, каждый другой отряд армии противника в пределах 3" от неё должен пройти проверку боевого шока.</p>
+50a16113|<ul> <li><strong>1 War Dog Huntsman</strong></li> </ul> <p><strong>Модель вооружена:</strong> daemonbreath spear; diabolus heavy stubber; reaper chaintalon.</p>
+ed2baf1e|<p>Каждый раз, когда эта модель атакует отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на ранение.</p>
+4462ea82|<ul> <li><strong>1 War Dog Karnivore</strong></li> </ul> <p><strong>Модель вооружена:</strong> diabolus heavy stubber; reaper chaintalon; slaughterclaw.</p>
+89520a13|<p>Ты можешь перебрасывать броски на рывок и на чардж этого отряда.</p>
+5002f4a1|<ul> <li><strong>1 War Dog Moirax</strong></li> </ul> <p><strong>Модель вооружена:</strong> graviton pulsar; volkite veuglaire; armoured feet.</p>
+470e2dd3|<ul> <li><strong>1 War Dog Stalker</strong></li> </ul> <p><strong>Модель вооружена:</strong> avenger chaincannon; diabolus heavy stubber; slaughterclaw.</p>
+b8a08d04|<ul> <li>Avenger chaincannon этой модели можно заменить на 1 daemonbreath spear.</li> </ul>
+4282922e|<ul> <li>Slaughterclaw этой модели можно заменить на 1 reaper chaintalon.</li> </ul>
+51838e29|<p>Каждый раз, когда эта модель атакует вражеский отряд, если в пределах 6" от цели нет других отрядов армии противника, прибавляй 1 к броску на ранение.</p>
+b6fa7753|<p>В начале первого боевого раунда, после выбора активных способностей Ужаса, ты можешь выбрать ещё одну дополнительную способность Ужаса (её нельзя выбирать случайно).</p>
+b062cbdf|<p>Один отряд <strong>CHAOS KNIGHTS</strong> твоей армии в пределах 12" от этого вражеского отряда.</p>
+36a13601|<p>Любая фаза, сразу после того как вражеский отряд провалил проверку боевого шока.</p>
+7dd20c5c|<p>Брось шесть D6. За каждый результат 4+ этот вражеский отряд получает 1 смертельную рану, а одна модель твоего отряда восстанавливает до 1 потерянной раны.</p>
+b527db46|<p>Одна модель <strong>CHAOS KNIGHTS</strong> твоей армии, сделавшая движение чарджа в этом ходу и ещё не выбранная для боя в этой фазе.</p>
+71baf682|<p>До конца фазы улучши Бронебойность оружия ближнего боя твоей модели на 1. После того как она закончит атаки в этой фазе, если она уничтожила один или несколько вражеских отрядов, каждый вражеский отряд в пределах 6" от неё должен пройти проверку боевого шока.</p>
+38349681|<p>Один отряд <strong>CHAOS KNIGHTS</strong> твоей армии, выбранный целью одной или нескольких атак атакующего отряда.</p>
+be61f25b|<p>До конца фазы твоя модель имеет способность Feel No Pain 6+, а против атак моделей в боевом шоке — Feel No Pain 5+.</p>
+fadf1d2a|<p>Одна модель <strong>ABHORRENT</strong> твоей армии и до двух дружественных отрядов <strong>WAR DOG</strong>.</p>
+a0dbfcfc|<p>До начала твоей следующей командной фазы эти отряды <strong>WAR DOG</strong> считаются в пределах дальности всех способностей Aura твоего отряда <strong>ABHORRENT</strong>.</p>
+4df450c1|<p>До двух отрядов <strong>WAR DOG</strong> или один отряд <strong>TITANIC CHAOS KNIGHTS</strong> твоей армии.</p>
+75df3762|<p>До конца фазы каждый раз, когда модель одного из твоих отрядов делает обычное движение, рывок, отступление или движение чарджа, она может проходить сквозь модели и элементы местности. При этом она может входить в зону ближнего боя таких моделей, но, если это не движение чарджа, не может закончить в ней движение, а любые проверки отчаянного бегства проходятся автоматически (способность Super-heavy Walker не действует при использовании этой стратагемы).</p>
+e8808e38|<p>До конца фазы модели твоего отряда имеют способность Stealth, и каждый раз, когда его атакуют, его модели имеют преимущество укрытия против этой атаки.</p>
+0c32f41f|<p>Только модель <strong>CHAOS KNIGHTS</strong>. В начале фазы боя каждый вражеский отряд в зоне ближнего боя носителя должен пройти проверку боевого шока.</p>
+93389ec2|<p>Только модель <strong>CHAOS KNIGHTS</strong>. В конце твоей командной фазы выбери один маркер цели под твоим контролем, в пределах досягаемости которого находится носитель. Маркер остаётся под твоим контролем, пока уровень контроля противника не станет больше твоего в конце какой-либо фазы. Кроме того, пока ты не потерял контроль над ним, он имеет способность Deathly Terror, как если бы был моделью <strong>CHAOS KNIGHTS</strong> твоей армии.</p>
+507cf765|<p>Только модель <strong>CHAOS KNIGHTS</strong>. Каждый раз, когда ты бросаешь кубики для случайного выбора способностей Ужаса, если носитель на поле боя, ты можешь перебросить один или оба результата.</p>
+254977ab|<p>Только модель <strong>CHAOS KNIGHTS</strong>. Носитель имеет инвульнерабельный спасбросок 4+ против стрелковых атак и 5+ против атак ближнего боя.</p>
+5c9b52b2|<p>Отряды <strong>TITANIC CHAOS KNIGHTS</strong> твоей армии имеют следующие способности:</p> <p><strong>Dread Tyrants (Aura)</strong>: пока дружественный отряд <strong>DAMNED</strong> в пределах 9" от этого отряда, каждый раз, когда его модель атакует, перебрасывай бросок на попадание, равный 1, и бросок на ранение, равный 1.</p> <p>Отряды <strong>CHAOS KNIGHTS</strong> твоей армии имеют следующие способности:</p> <p><strong>Dark Sacrifice</strong>: каждый раз, когда отряд <strong>CHAOS KNIGHTS</strong> с этой способностью выбран для стрельбы или боя, он может принести Тёмную жертву. Тогда выбери один дружественный отряд <strong>DAMNED</strong> в пределах 6". Он проходит проверку Лидерства: при успехе уничтожь D3 его модели; при провале — D3+3 модели. В любом случае затем выбери одну способность, которую оружие твоего отряда <strong>CHAOS KNIGHTS</strong> имеет до конца фазы: <strong>[LETHAL HITS]</strong>; <strong>[SUSTAINED HITS 1]</strong>.</p>
+d4172457|<p>Ты можешь включать в армию отряды <strong>DAMNED</strong> (см. <em>Codex: Chaos Space Marines</em>). Их суммарная стоимость зависит от размера битвы:</p> <ul> <li><strong>Incursion</strong>: до 250 очков</li> <li><strong>Strike Force</strong>: до 500 очков</li> <li><strong>Onslaught</strong>: до 750 очков</li> </ul> <p>Ни одна модель <strong>DAMNED</strong> твоей армии не может быть твоим <strong>WARLORD</strong>.</p>
+956e79c9|<p>Один отряд <strong>CHAOS KNIGHTS</strong> твоей армии, только что уничтоженный. Ты можешь использовать эту стратагему на нём, хотя он только что уничтожен.</p>
+1d61ddcf|<p>До конца битвы вражеский отряд, уничтоживший твой отряд, Отмечен (Marked). Каждый раз, когда модель <strong>DAMNED</strong> твоей армии атакует Отмеченный отряд, атака имеет способность <strong>[LETHAL HITS]</strong>.</p>
+ce9c3cfd|<p>Один отряд <strong>DAMNED</strong> (кроме <strong>ACCURSED CULTISTS</strong>) твоей армии, только что уничтоженный. Ты можешь использовать эту стратагему на нём, хотя он только что уничтожен.</p>
+e231b302|<p>Эту стратагему можно использовать только один раз за битву. Её нельзя использовать, чтобы вернуть уничтоженные отряды <strong>CHARACTER</strong> в присоединённые отряды.</p>
+7deaeaf8|<p>Этот отряд <strong>CHAOS KNIGHTS</strong>.</p>
+d5a6afad|<p>Фаза боя, сразу после того как отряд <strong>CHAOS KNIGHTS</strong> твоей армии сразился.</p>
+2998930e|<p>Если этими атаками уничтожены одна или несколько моделей, твой отряд восстанавливает до D3 потерянных ран. Если уничтожены одна или несколько моделей из отрядов в боевом шоке, вместо этого он восстанавливает до D3+2 потерянных ран.</p>

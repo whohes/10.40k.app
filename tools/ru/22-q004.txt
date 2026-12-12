@@ -1,0 +1,60 @@
+be84ac53|<ul> <li> <p>Multi-laser этой модели можно заменить на одно из следующего: ◦ 1 heavy bolter* ◦ 1 heavy flamer*</p> </li> <li> <p><em>Это оружие нельзя заменить.</em></p> </li> </ul>
+2bfc8e06|<p>В твоей командной фазе одна модель <strong>OFFICER</strong> внутри этого <strong>TRANSPORT</strong> может отдавать приказы, хотя её нет на поле боя. При этом расстояния меряются от этого <strong>TRANSPORT</strong>.</p>
+435b3833|<ul> <li><strong>1 Taurox</strong></li> </ul> <p><strong>Модель вооружена:</strong> twin autocannon; armoured tracks.</p>
+59876965|<ul> <li><strong>1 Taurox Prime</strong></li> </ul> <p><strong>Модель вооружена:</strong> Taurox battle cannon; twin Taurox hot-shot volley gun; armoured tracks.</p>
+1d682a6e|<ul> <li>Twin Taurox hot-shot volley gun этой модели можно заменить на 1 twin autocannon.</li> </ul>
+bd6c7161|<ul> <li>Taurox battle cannon этой модели можно заменить на одно из следующего: ◦ 1 Taurox gatling cannon ◦ 1 Taurox missile launcher</li> </ul>
+e1549005|<p>Вместимость этой модели — 12 моделей <strong>MILITARUM TEMPESTUS INFANTRY</strong> или <strong>ASTRA MILITARUM INFANTRY CHARACTER</strong>.</p>
+e34e4755|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До конца фазы каждый раз, когда модель, высадившаяся из этого <strong>TRANSPORT</strong> в этом ходу, атакует этот отряд, ты можешь перебросить бросок на попадание.</p>
+34614fdc|<ul> <li><strong>1-2 Armoured Sentinels</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> multi-laser; close combat weapon.</p>
+eae77243|<ul> <li>Любое количество моделей может получить 1 hunter-killer missile.</li> </ul>
+37f24399|<ul> <li>Любое количество моделей может получить 1 Sentinel chainsaw.</li> </ul>
+1ab05922|<ul> <li>Любое количество моделей может заменить multi-laser на одно из следующего: ◦ 1 autocannon ◦ 1 heavy flamer ◦ 1 lascannon ◦ 1 missile launcher ◦ 1 plasma cannon</li> </ul>
+e44ac477|<p>Каждый раз, когда модель этого отряда атакует отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на ранение.</p>
+e25dbdb7|<ul> <li><strong>1 Basilisk</strong></li> </ul> <p><strong>Модель вооружена:</strong> earthshaker cannon; heavy bolter; armoured tracks.</p>
+53b7896f|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, если одна или несколько атак earthshaker cannon попали по вражескому отряду Infantry, до начала твоей следующей фазы стрельбы этот отряд потрясён. Пока отряд потрясён, вычитай 2" из его Движения и 2 из его бросков на чардж.</p>
+185bc690|<ul> <li><strong>1 Cyclops Demolition Vehicle</strong></li> </ul> <p><strong>Модель вооружена:</strong> ничем.</p>
+3e621934|<p>Эта модель может садиться в модель <strong>ASTRA MILITARUM TRANSPORT</strong>, как если бы она была моделью <strong>INFANTRY</strong>. При этом она занимает место 7 моделей.</p>
+2b95dae7|<p>При броске для способности Deadly Demise этой модели отряды в пределах 6" получают смертельные раны на 4+, а не на 6.</p>
+e2b80acb|<p>Каждый раз, когда эта модель или вражеский отряд заканчивает движение, если эта модель в пределах 3" от одного или нескольких вражеских отрядов, выбери один из них. Эта модель уничтожена, но вместо броска для Deadly Demise брось один D6: на 2-5 этот отряд получает D3 смертельных ран; на 6 — D6 смертельных ран.</p>
+1d3f820b|<ul> <li><strong>1 Deathstrike</strong></li> </ul> <p><strong>Модель вооружена:</strong> Deathstrike missile; heavy bolter; armoured tracks.</p>
+b24d549b|<p>В твоей фазе стрельбы каждый раз, когда эта модель выбрана для стрельбы, если в этой битве она ещё не стреляла Deathstrike missile, в дополнение к её стрелковым атакам ты можешь сделать одно из следующего:</p> <ul> <li> <p><strong>Designate Target:</strong> если у этой модели нет маркера Deathstrike Target на поле боя, положи уникальный маркер Deathstrike Target этой модели в любом месте поля боя.</p> </li> <li> <p><strong>Adjust Target:</strong> если у этой модели есть маркер Deathstrike Target на поле боя, перемести его в любое другое место поля боя.</p> </li> </ul>
+02014d8f|<ul> <li><strong>1 Hellhound</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy flamer; inferno cannon; armoured tracks.</p>
+6e7ad6ac|<ul> <li>Heavy flamer этой модели можно заменить на одно из следующего: ◦ 1 heavy bolter ◦ 1 multi-melta</li> </ul>
+cad26e98|<ul> <li>Inferno cannon этой модели можно заменить на одно из следующего: ◦ 1 chem cannon ◦ 1 melta cannon</li> </ul>
+1a91f47a|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько из этих атак. До начала твоей следующей фазы стрельбы этот отряд рассеян. Пока отряд рассеян, он не может получать преимущество укрытия (Benefit of Cover).</p>
+bffaaea1|<ul> <li><strong>1‑2 Hippogriff AFV</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> 1 vigilator cannon; 1 heavy stubber; 1 armoured hull.</p>
+ba1d6213|<ul> <li>Любое количество моделей может заменить heavy stubber на 1 meltagun.</li> </ul>
+12322d83|<ul> <li>Любое количество моделей может заменить vigilator cannon на одно из следующего: ◦ 1 chiron gatling cannon ◦ 1 melta cannon ◦ 1 heavy lascannon</li> </ul>
+02527214|<p>В твоей фазе стрельбы, после того как этот отряд выстрелил, он может сделать обычное движение до D6". Тогда до конца хода он не может объявлять чардж.</p>
+641fe681|<ul> <li><strong>1 Hydra</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy bolter; Hydra autocannon; armoured tracks.</p>
+591d80e3|<p>Каждый раз, когда эта модель атакует отряд, который может <strong>FLY</strong>, ты можешь перебросить бросок на попадание.</p>
+28a374ef|<ul> <li><strong>1 Leman Russ Battle Tank</strong></li> </ul> <p><strong>Модель вооружена:</strong> lascannon; Leman Russ battle cannon; armoured tracks.</p>
+dc51bebe|<p>Каждый раз, когда эта модель атакует вражеский отряд, перебрасывай бросок на попадание, равный 1, а если этот отряд в пределах досягаемости маркера цели, который ты не контролируешь, вместо этого можешь перебросить бросок на попадание.</p>
+38071709|<ul> <li><strong>1 Leman Russ Demolisher</strong></li> </ul> <p><strong>Модель вооружена:</strong> demolisher battle cannon; lascannon; armoured tracks.</p>
+6b41c148|<p>Стреляя из demolisher battle cannon, эта модель может выбирать целью вражеские отряды в своей зоне ближнего боя (если в зоне ближнего боя этого отряда нет других дружественных отрядов). Кроме того, при стрелковых атаках эта модель не получает штраф к броскам на попадание за нахождение в зоне ближнего боя вражеских отрядов.</p>
+b2480deb|<ul> <li><strong>1 Leman Russ Eradicator</strong></li> </ul> <p><strong>Модель вооружена:</strong> eradicator nova cannon; lascannon; armoured tracks.</p>
+866f7774|<p>Каждый раз, когда эту модель атакуют стрелковой атакой, если у неё есть преимущество укрытия (Benefit of Cover) против этой атаки, вычитай 1 из Урона этой атаки.</p>
+06365409|<ul> <li><strong>1 Leman Russ Executioner</strong></li> </ul> <p><strong>Модель вооружена:</strong> executioner plasma cannon; lascannon; armoured tracks.</p>
+fb2ac201|<p>Каждый раз, когда эта модель атакует из executioner plasma cannon отряд ниже половины численности (Below Half-strength), прибавляй 1 к броску на попадание.</p>
+73768322|<ul> <li><strong>1 Leman Russ Exterminator</strong></li> </ul> <p><strong>Модель вооружена:</strong> exterminator autocannon; lascannon; armoured tracks.</p>
+c3b10b8c|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд, по которому попала одна или несколько атак её exterminator autocannon. До конца фазы каждый раз, когда дружественный отряд <strong>ASTRA MILITARUM</strong> атакует этот отряд, улучшай Бронебойность этой атаки на 1. На один и тот же вражеский отряд эта способность может действовать только один раз за фазу.</p>
+747a22d5|<ul> <li><strong>1 Leman Russ Punisher</strong></li> </ul> <p><strong>Модель вооружена:</strong> lascannon; punisher gatling cannon; armoured tracks.</p>
+83bfdb56|<p>Каждый раз, когда эта модель атакует из punisher gatling cannon вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), атака имеет способность <strong>[DEVASTATING WOUNDS]</strong>.</p>
+895af6dc|<ul> <li><strong>1 Leman Russ Vanquisher</strong></li> </ul> <p><strong>Модель вооружена:</strong> lascannon; vanquisher battle cannon; armoured tracks.</p>
+3d57f13d|<p>Каждый раз, когда эта модель атакует из vanquisher battle cannon отряд <strong>MONSTER</strong> или <strong>VEHICLE</strong>, ты можешь перебросить бросок на ранение.</p>
+b2eb1106|<ul> <li><strong>1 Manticore</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy bolter; storm eagle rockets; armoured tracks.</p>
+180bfe48|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько атак её storm eagle rockets. До начала твоей следующей фазы стрельбы этот отряд ошеломлён. Пока отряд ошеломлён, вычитай 1 из Контроля целей его моделей (минимум 1).</p>
+d616f043|<ul> <li><strong>1 Rogal Dorn Battle Tank</strong></li> </ul> <p><strong>Модель вооружена:</strong> castigator gatling cannon; heavy stubber; twin battle cannon; armoured tracks.</p>
+2d5c2793|<ul> <li>Эта модель может получить одно из следующего: ◦ 2 heavy bolters ◦ 2 multi-meltas</li> </ul>
+b3950538|<ul> <li>Twin battle cannon этой модели можно заменить на 1 oppressor cannon и 1 co-axial autocannon.</li> </ul>
+e07f720a|<p>Один раз за битву, когда атака распределена на эту модель, ты можешь изменить Урон этой атаки на 0.</p>
+324af70a|<ul> <li><strong>1-2 Scout Sentinels</strong></li> </ul> <p><strong>Каждая модель вооружена:</strong> multi-laser; close combat weapon.</p>
+5b118f85|<p>В начале твоей фазы стрельбы выбери один вражеский отряд в пределах 18" от этого отряда и видимый ему. До конца фазы каждый раз, когда дружественная модель <strong>ASTRA MILITARUM</strong> атакует этот отряд, перебрасывай бросок на попадание, равный 1.</p>
+37dd69fd|<ul> <li><strong>1 Wyvern</strong></li> </ul> <p><strong>Модель вооружена:</strong> heavy bolter; Wyvern quad stormshard mortar; armoured tracks.</p>
+f77592dd|<p>В твоей фазе стрельбы, после того как эта модель выстрелила, выбери один вражеский отряд (кроме <strong>MONSTERS</strong> и <strong>VEHICLES</strong>), по которому попала одна или несколько атак её Wyvern quad stormshard mortar. До начала твоей следующей фазы стрельбы этот отряд подавлен. Пока отряд подавлен, каждый раз, когда его модель атакует, вычитай 1 из броска на попадание.</p>
+a3fbcb1b|<ul> <li><strong>1 Aegis Defence Line</strong></li> </ul>
+09b9c2f2|<p>При выставлении эта модель состоит из 1 секции платформы, до 5 секций щитов, до 2 секций разбитых щитов и до 2 концевых секций. Все секции должны соединяться в непрерывную линию обороны; 2 секции разбитых щитов можно ставить в конце линии или в середине так, чтобы они были в пределах ½" друг от друга (тогда они считаются соединёнными). Все выставленные секции по всем правилам считаются одной моделью.</p>
+26041349|<p>Дружественные модели <strong>ASTRA MILITARUM INFANTRY</strong> можно выставлять или заканчивать любое движение на секции платформы этой <strong>FORTIFICATION</strong>.</p>
+fc51c315|<p>Пока модель <strong>ASTRA MILITARUM INFANTRY</strong> имеет преимущество укрытия (Benefit of Cover) благодаря этому элементу местности (см. выше), у неё инвульнерабельный спасбросок 4+.</p>
+fca4fb0d|<p>Каждый раз, когда отряд <strong>SQUADRON</strong> твоей армии делает рывок, бросок на рывок не делается: до конца фазы прибавь 6" к Движению его моделей, и при этом рывке отряд может заходить в зону ближнего боя вражеских моделей, но не может в ней заканчивать движение.</p>
